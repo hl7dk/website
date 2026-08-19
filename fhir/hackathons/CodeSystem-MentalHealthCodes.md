@@ -1,4 +1,4 @@
-# Psykisk helbred koder - Danish Hackathon 2026 v1.0.0
+# Psykisk helbred koder - Danish Hackathon 2026 v1.0.1
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes | *Version*:1.0.0 |
+| *Official URL*:http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes | *Version*:1.0.1 |
 | Active as of 2022-06-17 | *Computable Name*: |
 
  
@@ -16,13 +16,13 @@ CodeSystem indeholdende valgmuligheder i forbindelse med psykisk helbred spørge
 
  This Code system is referenced in the content logical definition of the following value sets: 
 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
+* [Lyst til at være sammen med andre](ValueSet-DesireToBeWithOthersCodes.md)
+* [Oplagthed](ValueSet-EnergyCodes.md)
+* [Venskaber](ValueSet-FriendshipCodes.md)
+* [Kærlighed](ValueSet-LoveCodes.md)
+* [Humør](ValueSet-MoodCodes.md)
+* [Pres](ValueSet-PressureCodes.md)
+* [Arbejde/skole forventning](ValueSet-WorkSchoolExpectationCodes.md)
 
 
 
@@ -33,7 +33,7 @@ CodeSystem indeholdende valgmuligheder i forbindelse med psykisk helbred spørge
   "resourceType" : "CodeSystem",
   "id" : "MentalHealthCodes",
   "url" : "http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes",
-  "version" : "1.0.0",
+  "version" : "1.0.1",
   "title" : "Psykisk helbred koder",
   "status" : "active",
   "date" : "2022-06-17T10:13:23+00:00",

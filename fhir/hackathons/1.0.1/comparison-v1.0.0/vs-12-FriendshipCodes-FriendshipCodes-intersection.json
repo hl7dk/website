@@ -1,0 +1,32 @@
+{
+  "resourceType" : "ValueSet",
+  "id" : "b086e246-1b1f-44a4-b474-648ad910a945-36",
+  "url" : "http://hl7.org/fhir/comparison/ValueSet/b086e246-1b1f-44a4-b474-648ad910a945-36",
+  "name" : "IntersectionnullAndnull",
+  "title" : "Intersection of Venskaber And Venskaber",
+  "status" : "active",
+  "date" : "2026-08-19T15:47:37+02:00",
+  "jurisdiction" : [{
+    "coding" : [{
+      "system" : "urn:iso:std:iso:3166",
+      "code" : "DK",
+      "display" : "Denmark"
+    }]
+  }],
+  "compose" : {
+    "include" : [{
+      "concept" : [{
+        "code" : "60e95414-b97d-4197-af85-d5efc5628e86",
+        "display" : "Jeg føler mig tæt på mine venner"
+      },
+      {
+        "code" : "93105f14-245e-4e66-8db0-86866978de58",
+        "display" : "Jeg har venner, men de er ikke tætte mere"
+      },
+      {
+        "code" : "597872aa-a00e-4de3-b0a3-03dae9fd890a",
+        "display" : "Jeg har ingen venner"
+      }]
+    }]
+  }
+}

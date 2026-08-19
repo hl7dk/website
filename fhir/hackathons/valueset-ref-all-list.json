@@ -1,7 +1,7 @@
 {
   "codeSystems" : [{
     "url" : "http://hl7.dk/fhir/Hackathon-Sep-2022/ValueSet/DesireToBeWithOthersCodes",
-    "version" : "1.0.0",
+    "version" : "1.0.1",
     "status" : "active",
     "name" : null,
     "title" : "Lyst til at være sammen med andre",
@@ -13,7 +13,7 @@
   },
   {
     "url" : "http://hl7.dk/fhir/Hackathon-Sep-2022/ValueSet/EnergyCodes",
-    "version" : "1.0.0",
+    "version" : "1.0.1",
     "status" : "active",
     "name" : null,
     "title" : "Oplagthed",
@@ -25,7 +25,7 @@
   },
   {
     "url" : "http://hl7.dk/fhir/Hackathon-Sep-2022/ValueSet/FriendshipCodes",
-    "version" : "1.0.0",
+    "version" : "1.0.1",
     "status" : "active",
     "name" : null,
     "title" : "Venskaber",
@@ -37,7 +37,7 @@
   },
   {
     "url" : "http://hl7.dk/fhir/Hackathon-Sep-2022/ValueSet/LoveCodes",
-    "version" : "1.0.0",
+    "version" : "1.0.1",
     "status" : "active",
     "name" : null,
     "title" : "Kærlighed",
@@ -49,7 +49,7 @@
   },
   {
     "url" : "http://hl7.dk/fhir/Hackathon-Sep-2022/ValueSet/MoodCodes",
-    "version" : "1.0.0",
+    "version" : "1.0.1",
     "status" : "active",
     "name" : null,
     "title" : "Humør",
@@ -61,7 +61,7 @@
   },
   {
     "url" : "http://hl7.dk/fhir/Hackathon-Sep-2022/ValueSet/PressureCodes",
-    "version" : "1.0.0",
+    "version" : "1.0.1",
     "status" : "active",
     "name" : null,
     "title" : "Pres",
@@ -73,7 +73,7 @@
   },
   {
     "url" : "http://hl7.dk/fhir/Hackathon-Sep-2022/ValueSet/WorkSchoolExpectationCodes",
-    "version" : "1.0.0",
+    "version" : "1.0.1",
     "status" : "active",
     "name" : null,
     "title" : "Arbejde/skole forventning",
@@ -113,7 +113,7 @@
   },
   {
     "url" : "http://hl7.dk/fhir/hackathons/ValueSet/ActivityCodes",
-    "version" : "1.0.0",
+    "version" : "1.0.1",
     "status" : "active",
     "name" : "ActivityCodes",
     "title" : "ObservationCodes",
@@ -125,7 +125,7 @@
   },
   {
     "url" : "http://hl7.dk/fhir/hackathons/ValueSet/ObservationCodesSCT",
-    "version" : "1.0.0",
+    "version" : "1.0.1",
     "status" : "active",
     "name" : "ObservationCodesSCT",
     "title" : "ObservationCodesSCT",
@@ -186,8 +186,8 @@
     "sources" : ["2.16.840.1.113883.4.642.3.141"],
     "uses" : {
     },
-    "StructureDefinition-SleepObservation.html" : "SleepObservation",
-    "StructureDefinition-PhysicalActivityObservation.html" : "PhysicalActivityObservation"
+    "StructureDefinition-PhysicalActivityObservation.html" : "PhysicalActivityObservation",
+    "StructureDefinition-SleepObservation.html" : "SleepObservation"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/data-absent-reason",
@@ -201,8 +201,8 @@
     "sources" : ["2.16.840.1.113883.4.642.3.5"],
     "uses" : {
     },
-    "StructureDefinition-SleepObservation.html" : "SleepObservation",
-    "StructureDefinition-PhysicalActivityObservation.html" : "PhysicalActivityObservation"
+    "StructureDefinition-PhysicalActivityObservation.html" : "PhysicalActivityObservation",
+    "StructureDefinition-SleepObservation.html" : "SleepObservation"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/diagnosis-role",
@@ -288,12 +288,12 @@
     "sources" : ["2.16.840.1.113883.4.642.3.20"],
     "uses" : {
     },
+    "StructureDefinition-PhysicalActivityObservation.html" : "PhysicalActivityObservation",
     "StructureDefinition-TelemedicinePatient.html" : "TelemedicinePatient",
     "StructureDefinition-TelemedicineQuestionnaire.html" : "TelemedicineQuestionnaire",
-    "StructureDefinition-TelemedicineEpisodeOfCare.html" : "TelemedicineEpisodeOfCare",
     "StructureDefinition-SleepObservation.html" : "SleepObservation",
-    "StructureDefinition-TelemedicineQuestionnaireResponse.html" : "TelemedicineQuestionnaireResponse",
-    "StructureDefinition-PhysicalActivityObservation.html" : "PhysicalActivityObservation"
+    "StructureDefinition-TelemedicineEpisodeOfCare.html" : "TelemedicineEpisodeOfCare",
+    "StructureDefinition-TelemedicineQuestionnaireResponse.html" : "TelemedicineQuestionnaireResponse"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/link-type",
@@ -335,8 +335,8 @@
     "sources" : ["2.16.840.1.113883.4.642.3.403"],
     "uses" : {
     },
-    "StructureDefinition-SleepObservation.html" : "SleepObservation",
-    "StructureDefinition-PhysicalActivityObservation.html" : "PhysicalActivityObservation"
+    "StructureDefinition-PhysicalActivityObservation.html" : "PhysicalActivityObservation",
+    "StructureDefinition-SleepObservation.html" : "SleepObservation"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/observation-codes",
@@ -350,8 +350,8 @@
     "sources" : ["2.16.840.1.113883.4.642.3.396"],
     "uses" : {
     },
-    "StructureDefinition-SleepObservation.html" : "SleepObservation",
-    "StructureDefinition-PhysicalActivityObservation.html" : "PhysicalActivityObservation"
+    "StructureDefinition-PhysicalActivityObservation.html" : "PhysicalActivityObservation",
+    "StructureDefinition-SleepObservation.html" : "SleepObservation"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/observation-interpretation",
@@ -365,8 +365,8 @@
     "sources" : ["2.16.840.1.113883.4.642.3.399"],
     "uses" : {
     },
-    "StructureDefinition-SleepObservation.html" : "SleepObservation",
-    "StructureDefinition-PhysicalActivityObservation.html" : "PhysicalActivityObservation"
+    "StructureDefinition-PhysicalActivityObservation.html" : "PhysicalActivityObservation",
+    "StructureDefinition-SleepObservation.html" : "SleepObservation"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/observation-methods",
@@ -380,8 +380,8 @@
     "sources" : ["2.16.840.1.113883.4.642.3.395"],
     "uses" : {
     },
-    "StructureDefinition-SleepObservation.html" : "SleepObservation",
-    "StructureDefinition-PhysicalActivityObservation.html" : "PhysicalActivityObservation"
+    "StructureDefinition-PhysicalActivityObservation.html" : "PhysicalActivityObservation",
+    "StructureDefinition-SleepObservation.html" : "SleepObservation"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/observation-status",
@@ -395,8 +395,8 @@
     "sources" : ["2.16.840.1.113883.4.642.3.400"],
     "uses" : {
     },
-    "StructureDefinition-SleepObservation.html" : "SleepObservation",
-    "StructureDefinition-PhysicalActivityObservation.html" : "PhysicalActivityObservation"
+    "StructureDefinition-PhysicalActivityObservation.html" : "PhysicalActivityObservation",
+    "StructureDefinition-SleepObservation.html" : "SleepObservation"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/publication-status",
@@ -424,8 +424,8 @@
     "sources" : ["2.16.840.1.113883.4.642.3.59"],
     "uses" : {
     },
-    "StructureDefinition-SleepObservation.html" : "SleepObservation",
-    "StructureDefinition-PhysicalActivityObservation.html" : "PhysicalActivityObservation"
+    "StructureDefinition-PhysicalActivityObservation.html" : "PhysicalActivityObservation",
+    "StructureDefinition-SleepObservation.html" : "SleepObservation"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/questionnaire-answers",
@@ -511,8 +511,8 @@
     "sources" : ["2.16.840.1.113883.4.642.3.407"],
     "uses" : {
     },
-    "StructureDefinition-SleepObservation.html" : "SleepObservation",
-    "StructureDefinition-PhysicalActivityObservation.html" : "PhysicalActivityObservation"
+    "StructureDefinition-PhysicalActivityObservation.html" : "PhysicalActivityObservation",
+    "StructureDefinition-SleepObservation.html" : "SleepObservation"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/referencerange-meaning",
@@ -526,8 +526,8 @@
     "sources" : ["2.16.840.1.113883.4.642.3.397"],
     "uses" : {
     },
-    "StructureDefinition-SleepObservation.html" : "SleepObservation",
-    "StructureDefinition-PhysicalActivityObservation.html" : "PhysicalActivityObservation"
+    "StructureDefinition-PhysicalActivityObservation.html" : "PhysicalActivityObservation",
+    "StructureDefinition-SleepObservation.html" : "SleepObservation"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/resource-types",

@@ -1,0 +1,32 @@
+{
+  "resourceType" : "ValueSet",
+  "id" : "3f38baa3-f79f-4f47-9efa-ca895bcb3772-38",
+  "url" : "http://hl7.org/fhir/comparison/ValueSet/3f38baa3-f79f-4f47-9efa-ca895bcb3772-38",
+  "name" : "UnionnullAndnull",
+  "title" : "Union of Kærlighed And Kærlighed",
+  "status" : "active",
+  "date" : "2026-08-19T15:49:49+02:00",
+  "jurisdiction" : [{
+    "coding" : [{
+      "system" : "urn:iso:std:iso:3166",
+      "code" : "DK",
+      "display" : "Denmark"
+    }]
+  }],
+  "compose" : {
+    "include" : [{
+      "concept" : [{
+        "code" : "8270c0ae-2ae5-4204-8c12-bd35e61b7498",
+        "display" : "Jeg føler mig elsket"
+      },
+      {
+        "code" : "2620845c-4831-4291-a02c-b56b2c8908fe",
+        "display" : "Jeg føler mig nogle gange elsket"
+      },
+      {
+        "code" : "1a705260-cf44-4dd8-83fb-994baf656a6a",
+        "display" : "Jeg føler mig ikke elsket"
+      }]
+    }]
+  }
+}

@@ -1,4 +1,4 @@
-# TelemedicineQuestionnaireResponse - Danish Hackathon 2026 v1.0.0
+# TelemedicineQuestionnaireResponse - Danish Hackathon 2026 v1.0.1
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,8 +8,8 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:http://hl7.dk/fhir/hackathons/StructureDefinition/TelemedicineQuestionnaireResponse | *Version*:1.0.0 |
-| Active as of 2026-06-23 | *Computable Name*:TelemedicineQuestionnaireResponse |
+| *Official URL*:http://hl7.dk/fhir/hackathons/StructureDefinition/TelemedicineQuestionnaireResponse | *Version*:1.0.1 |
+| Active as of 2026-08-19 | *Computable Name*:TelemedicineQuestionnaireResponse |
 
  
 FUT like eHealth QuestionnaireResponse 
@@ -37,11 +37,11 @@ Other representations of profile: [CSV](StructureDefinition-TelemedicineQuestion
   "resourceType" : "StructureDefinition",
   "id" : "TelemedicineQuestionnaireResponse",
   "url" : "http://hl7.dk/fhir/hackathons/StructureDefinition/TelemedicineQuestionnaireResponse",
-  "version" : "1.0.0",
+  "version" : "1.0.1",
   "name" : "TelemedicineQuestionnaireResponse",
   "title" : "TelemedicineQuestionnaireResponse",
   "status" : "active",
-  "date" : "2026-06-23T17:17:05+02:00",
+  "date" : "2026-08-19T15:48:50+02:00",
   "publisher" : "HL7 Denmark",
   "contact" : [{
     "name" : "HL7 Denmark",

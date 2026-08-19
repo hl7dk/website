@@ -1,0 +1,44 @@
+{
+  "resourceType" : "ValueSet",
+  "id" : "b086e246-1b1f-44a4-b474-648ad910a945-27",
+  "url" : "http://hl7.org/fhir/comparison/ValueSet/b086e246-1b1f-44a4-b474-648ad910a945-27",
+  "name" : "IntersectionActivityCodesAndActivityCodes",
+  "title" : "Intersection of ObservationCodes And ObservationCodes",
+  "status" : "active",
+  "date" : "2026-08-19T15:47:37+02:00",
+  "jurisdiction" : [{
+    "coding" : [{
+      "system" : "urn:iso:std:iso:3166",
+      "code" : "DK",
+      "display" : "Denmark"
+    }]
+  }],
+  "compose" : {
+    "include" : [{
+      "filter" : [{
+        "property" : "concept",
+        "op" : "is-a",
+        "value" : "418305009"
+      }]
+    },
+    {
+      "filter" : [{
+        "property" : "concept",
+        "op" : "is-a",
+        "value" : "256235009"
+      }]
+    },
+    {
+      "concept" : [{
+        "code" : "129016000"
+      }]
+    },
+    {
+      "filter" : [{
+        "property" : "concept",
+        "op" : "is-a",
+        "value" : "68130003"
+      }]
+    }]
+  }
+}

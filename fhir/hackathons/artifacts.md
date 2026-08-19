@@ -1,4 +1,4 @@
-# Artifacts Summary - Danish Hackathon 2026 v1.0.0
+# Artifacts Summary - Danish Hackathon 2026 v1.0.1
 
 * [**Table of Contents**](toc.md)
 * **Artifacts Summary**

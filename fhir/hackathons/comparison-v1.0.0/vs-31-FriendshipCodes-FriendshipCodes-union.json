@@ -1,0 +1,32 @@
+{
+  "resourceType" : "ValueSet",
+  "id" : "3f38baa3-f79f-4f47-9efa-ca895bcb3772-35",
+  "url" : "http://hl7.org/fhir/comparison/ValueSet/3f38baa3-f79f-4f47-9efa-ca895bcb3772-35",
+  "name" : "UnionnullAndnull",
+  "title" : "Union of Venskaber And Venskaber",
+  "status" : "active",
+  "date" : "2026-08-19T15:49:49+02:00",
+  "jurisdiction" : [{
+    "coding" : [{
+      "system" : "urn:iso:std:iso:3166",
+      "code" : "DK",
+      "display" : "Denmark"
+    }]
+  }],
+  "compose" : {
+    "include" : [{
+      "concept" : [{
+        "code" : "60e95414-b97d-4197-af85-d5efc5628e86",
+        "display" : "Jeg føler mig tæt på mine venner"
+      },
+      {
+        "code" : "93105f14-245e-4e66-8db0-86866978de58",
+        "display" : "Jeg har venner, men de er ikke tætte mere"
+      },
+      {
+        "code" : "597872aa-a00e-4de3-b0a3-03dae9fd890a",
+        "display" : "Jeg har ingen venner"
+      }]
+    }]
+  }
+}

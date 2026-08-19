@@ -1,4 +1,4 @@
-# Kærlighed - Danish Hackathon 2026 v1.0.0
+# Kærlighed - Danish Hackathon 2026 v1.0.1
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,8 +8,8 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:http://hl7.dk/fhir/Hackathon-Sep-2022/ValueSet/LoveCodes | *Version*:1.0.0 |
-| Active as of 2026-06-23 | *Computable Name*: |
+| *Official URL*:http://hl7.dk/fhir/Hackathon-Sep-2022/ValueSet/LoveCodes | *Version*:1.0.1 |
+| Active as of 2026-08-19 | *Computable Name*: |
 
  
 Svarmuligheder for kærlighed i forbindelse med psykisk helbred questionnaire hackathon 2022 
@@ -46,10 +46,10 @@ Svarmuligheder for kærlighed i forbindelse med psykisk helbred questionnaire ha
   "resourceType" : "ValueSet",
   "id" : "LoveCodes",
   "url" : "http://hl7.dk/fhir/Hackathon-Sep-2022/ValueSet/LoveCodes",
-  "version" : "1.0.0",
+  "version" : "1.0.1",
   "title" : "Kærlighed",
   "status" : "active",
-  "date" : "2026-06-23T17:17:05+02:00",
+  "date" : "2026-08-19T15:48:50+02:00",
   "publisher" : "HL7 Denmark",
   "contact" : [{
     "name" : "HL7 Denmark",

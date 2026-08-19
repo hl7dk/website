@@ -1,4 +1,4 @@
-# Arbejde/skole forventning - Danish Hackathon 2026 v1.0.0
+# Arbejde/skole forventning - Danish Hackathon 2026 v1.0.1
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,8 +8,8 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:http://hl7.dk/fhir/Hackathon-Sep-2022/ValueSet/WorkSchoolExpectationCodes | *Version*:1.0.0 |
-| Active as of 2026-06-23 | *Computable Name*: |
+| *Official URL*:http://hl7.dk/fhir/Hackathon-Sep-2022/ValueSet/WorkSchoolExpectationCodes | *Version*:1.0.1 |
+| Active as of 2026-08-19 | *Computable Name*: |
 
  
 Svarmuligheder for arbejde/skole forventning i forbindelse med psykisk helbred questionnaire hackathon 2022 
@@ -46,10 +46,10 @@ Svarmuligheder for arbejde/skole forventning i forbindelse med psykisk helbred q
   "resourceType" : "ValueSet",
   "id" : "WorkSchoolExpectationCodes",
   "url" : "http://hl7.dk/fhir/Hackathon-Sep-2022/ValueSet/WorkSchoolExpectationCodes",
-  "version" : "1.0.0",
+  "version" : "1.0.1",
   "title" : "Arbejde/skole forventning",
   "status" : "active",
-  "date" : "2026-06-23T17:17:05+02:00",
+  "date" : "2026-08-19T15:48:50+02:00",
   "publisher" : "HL7 Denmark",
   "contact" : [{
     "name" : "HL7 Denmark",

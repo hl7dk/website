@@ -7,11 +7,11 @@
 </div></div>
   </text>
   <url value="http://hl7.dk/fhir/hackathons/ImplementationGuide/hl7.fhir.dk.hackathons"/>
-  <version value="1.0.0"/>
+  <version value="1.0.1"/>
   <name value="DKHackathons"/>
   <title value="Danish Hackathon 2026"/>
   <status value="active"/>
-  <date value="2026-06-23T17:17:05+02:00"/>
+  <date value="2026-08-19T15:48:50+02:00"/>
   <publisher value="HL7 Denmark"/>
   <contact>
     <name value="HL7 Denmark"/>
@@ -41,7 +41,7 @@
     </extension>
     <uri value="http://terminology.hl7.org/ImplementationGuide/hl7.terminology"/>
     <packageId value="hl7.terminology.r4"/>
-    <version value="7.2.0"/>
+    <version value="7.3.0"/>
   </dependsOn>
   <dependsOn id="hl7ext">
     <extension url="http://hl7.org/fhir/tools/StructureDefinition/implementationguide-dependency-comment">
@@ -70,7 +70,7 @@
         <valueString value="releaselabel"/>
       </extension>
       <extension url="value">
-        <valueString value="Release"/>
+        <valueString value="release"/>
       </extension>
     </extension>
     <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
@@ -273,7 +273,7 @@
         <valueCode value="releaselabel"/>
       </extension>
       <extension url="value">
-        <valueString value="Release"/>
+        <valueString value="release"/>
       </extension>
     </extension>
     <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
@@ -742,10 +742,10 @@
       </page>
       <page>
         <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-          <valueUrl value="track-3.html"/>
+          <valueUrl value="track-your-health-your-data.html"/>
         </extension>
-        <nameUrl value="track-3.html"/>
-        <title value="Track 3: To be announced"/>
+        <nameUrl value="track-your-health-your-data.html"/>
+        <title value="Track 3: Your Health, Your Data - Building the Personal Health Dataspace"/>
         <generation value="markdown"/>
       </page>
       <page>

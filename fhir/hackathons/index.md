@@ -1,4 +1,4 @@
-# Home - Danish Hackathon 2026 v1.0.0
+# Home - Danish Hackathon 2026 v1.0.1
 
 * [**Table of Contents**](toc.md)
 * **Home**
@@ -7,8 +7,8 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:http://hl7.dk/fhir/hackathons/ImplementationGuide/hl7.fhir.dk.hackathons | *Version*:1.0.0 |
-| Active as of 2026-06-23 | *Computable Name*:DKHackathons |
+| *Official URL*:http://hl7.dk/fhir/hackathons/ImplementationGuide/hl7.fhir.dk.hackathons | *Version*:1.0.1 |
+| Active as of 2026-08-19 | *Computable Name*:DKHackathons |
 
 # Danish Hackathon 2026
 
@@ -18,13 +18,15 @@ The Dk-hackathon is held the day before the Danish e-health conference [eSundhed
 
 This hackathon is part of the [Nordic Health Data Hackathons](https://fhir.fi/hackathon/) series.
 
+[Sign up here](https://medcom.nemtilmeld.dk/99/) for the hackathon. Registration deadline is September 15.
+
 ### Tracks
 
 The hackathon includes three tracks:
 
 1. **[Agentic Patient Access](track-agentic-patient-access.md)**- Led by Jens Villadsen
 1. **[Telemedicin (beginners)](track-telemedicine.md)**- Led by Kirstine Rosenbeck
-1. **[To be announced](track-3.md)**- Led by …
+1. **[Your Health, Your Data – Building the Personal Health Dataspace](track-your-health-your-data.md)**- Led by Jacob Andersen
 
 ### Schedule
 
@@ -40,8 +42,14 @@ The hackathon includes three tracks:
 
 Two preparatory meetings were held before the hackathon:
 
-* **Webinar 1 - September 22, 9-10am**: General introduction, track overview, and homework.
-* **Webinar 2 - Septemer 29, 1 hour for each track from 9-12am**: Track session intro, Q&A and homework
+* **Webinar 1 - September 22, 9-10am**: General introduction, track overview, and homework. 
+* [Join webinar 1](https://teams.microsoft.com/meet/370624882988552?p=WSxdeU6zp2JXwrjjtL)
+ 
+* **Webinar 2 - Septemer 29, 1 hour for each track from 9-12am**: Track session intro, Q&A and homework 
+* [9-10 am: Join webinar 2: Agentic Patient Access](https://teams.microsoft.com/meet/387492151603140?p=t6dNzjL47iEH0PR7xc)
+* [10-11 am: Join webinar 2: Telemedicine (beginners)](https://teams.microsoft.com/meet/346727888188201?p=DbY9axOCNNxP9DNiZe)
+* [11-12 am: Join webinar 2: Your Health, Your Data](https://teams.microsoft.com/meet/329122681328858?p=aPL1oJIi62sUOkZBTU)
+ 
 
 Each session will be recorded.
 
@@ -64,7 +72,7 @@ HL7 Denmark has a pitch session at eSundhedsobservatoriet on October 7. The resu
 
 If you have questions, feedback, or run into issues, please reach out:
 
-* [Discussion on FHIR Zulip](??) - #nordics channel
+* [Discussion on FHIR Zulip](https://chat.fhir.org/#narrow/channel/194447-nordics) - #nordics channel
 * PRs to this IG are welcome at [hl7dk/dk-hackathons](https://github.com/hl7dk/dk-hackathons)
 
 
@@ -76,11 +84,11 @@ If you have questions, feedback, or run into issues, please reach out:
   "resourceType" : "ImplementationGuide",
   "id" : "hl7.fhir.dk.hackathons",
   "url" : "http://hl7.dk/fhir/hackathons/ImplementationGuide/hl7.fhir.dk.hackathons",
-  "version" : "1.0.0",
+  "version" : "1.0.1",
   "name" : "DKHackathons",
   "title" : "Danish Hackathon 2026",
   "status" : "active",
-  "date" : "2026-06-23T17:17:05+02:00",
+  "date" : "2026-08-19T15:48:50+02:00",
   "publisher" : "HL7 Denmark",
   "contact" : [{
     "name" : "HL7 Denmark",
@@ -112,7 +120,7 @@ If you have questions, feedback, or run into issues, please reach out:
     }],
     "uri" : "http://terminology.hl7.org/ImplementationGuide/hl7.terminology",
     "packageId" : "hl7.terminology.r4",
-    "version" : "7.2.0"
+    "version" : "7.3.0"
   },
   {
     "id" : "hl7ext",
@@ -149,7 +157,7 @@ If you have questions, feedback, or run into issues, please reach out:
       },
       {
         "url" : "value",
-        "valueString" : "Release"
+        "valueString" : "release"
       }],
       "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
     },
@@ -428,7 +436,7 @@ If you have questions, feedback, or run into issues, please reach out:
       },
       {
         "url" : "value",
-        "valueString" : "Release"
+        "valueString" : "release"
       }],
       "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
     },
@@ -689,6 +697,10 @@ If you have questions, feedback, or run into issues, please reach out:
       "extension" : [{
         "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
         "valueString" : "ValueSet"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "ValueSet-WorkSchoolExpectationCodes.html"
       }],
       "reference" : {
         "reference" : "ValueSet/WorkSchoolExpectationCodes"
@@ -701,6 +713,10 @@ If you have questions, feedback, or run into issues, please reach out:
       "extension" : [{
         "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
         "valueString" : "EpisodeOfCare"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "EpisodeOfCare-EpisodeOfCareExample.html"
       }],
       "reference" : {
         "reference" : "EpisodeOfCare/EpisodeOfCareExample"
@@ -713,6 +729,10 @@ If you have questions, feedback, or run into issues, please reach out:
       "extension" : [{
         "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
         "valueString" : "ValueSet"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "ValueSet-MoodCodes.html"
       }],
       "reference" : {
         "reference" : "ValueSet/MoodCodes"
@@ -725,6 +745,10 @@ If you have questions, feedback, or run into issues, please reach out:
       "extension" : [{
         "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
         "valueString" : "ValueSet"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "ValueSet-LoveCodes.html"
       }],
       "reference" : {
         "reference" : "ValueSet/LoveCodes"
@@ -737,6 +761,10 @@ If you have questions, feedback, or run into issues, please reach out:
       "extension" : [{
         "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
         "valueString" : "ValueSet"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "ValueSet-DesireToBeWithOthersCodes.html"
       }],
       "reference" : {
         "reference" : "ValueSet/DesireToBeWithOthersCodes"
@@ -749,6 +777,10 @@ If you have questions, feedback, or run into issues, please reach out:
       "extension" : [{
         "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
         "valueString" : "ValueSet"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "ValueSet-ActivityCodes.html"
       }],
       "reference" : {
         "reference" : "ValueSet/ActivityCodes"
@@ -761,6 +793,10 @@ If you have questions, feedback, or run into issues, please reach out:
       "extension" : [{
         "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
         "valueString" : "ValueSet"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "ValueSet-ObservationCodesSCT.html"
       }],
       "reference" : {
         "reference" : "ValueSet/ObservationCodesSCT"
@@ -773,6 +809,10 @@ If you have questions, feedback, or run into issues, please reach out:
       "extension" : [{
         "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
         "valueString" : "ValueSet"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "ValueSet-EnergyCodes.html"
       }],
       "reference" : {
         "reference" : "ValueSet/EnergyCodes"
@@ -785,6 +825,10 @@ If you have questions, feedback, or run into issues, please reach out:
       "extension" : [{
         "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
         "valueString" : "Patient"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Patient-PatientExample.html"
       }],
       "reference" : {
         "reference" : "Patient/PatientExample"
@@ -796,6 +840,10 @@ If you have questions, feedback, or run into issues, please reach out:
       "extension" : [{
         "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
         "valueString" : "StructureDefinition:resource"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "StructureDefinition-PhysicalActivityObservation.html"
       }],
       "reference" : {
         "reference" : "StructureDefinition/PhysicalActivityObservation"
@@ -808,6 +856,10 @@ If you have questions, feedback, or run into issues, please reach out:
       "extension" : [{
         "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
         "valueString" : "Observation"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Observation-PhysicalActivityObservationExample.html"
       }],
       "reference" : {
         "reference" : "Observation/PhysicalActivityObservationExample"
@@ -820,6 +872,10 @@ If you have questions, feedback, or run into issues, please reach out:
       "extension" : [{
         "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
         "valueString" : "ValueSet"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "ValueSet-PressureCodes.html"
       }],
       "reference" : {
         "reference" : "ValueSet/PressureCodes"
@@ -832,6 +888,10 @@ If you have questions, feedback, or run into issues, please reach out:
       "extension" : [{
         "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
         "valueString" : "CodeSystem"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "CodeSystem-MentalHealthCodes.html"
       }],
       "reference" : {
         "reference" : "CodeSystem/MentalHealthCodes"
@@ -844,6 +904,10 @@ If you have questions, feedback, or run into issues, please reach out:
       "extension" : [{
         "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
         "valueString" : "Questionnaire"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Questionnaire-MentalHealthQuestionnaire.html"
       }],
       "reference" : {
         "reference" : "Questionnaire/MentalHealthQuestionnaire"
@@ -856,6 +920,10 @@ If you have questions, feedback, or run into issues, please reach out:
       "extension" : [{
         "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
         "valueString" : "StructureDefinition:resource"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "StructureDefinition-SleepObservation.html"
       }],
       "reference" : {
         "reference" : "StructureDefinition/SleepObservation"
@@ -868,6 +936,10 @@ If you have questions, feedback, or run into issues, please reach out:
       "extension" : [{
         "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
         "valueString" : "Observation"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Observation-SleepObservationExample.html"
       }],
       "reference" : {
         "reference" : "Observation/SleepObservationExample"
@@ -880,6 +952,10 @@ If you have questions, feedback, or run into issues, please reach out:
       "extension" : [{
         "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
         "valueString" : "StructureDefinition:resource"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "StructureDefinition-TelemedicineEpisodeOfCare.html"
       }],
       "reference" : {
         "reference" : "StructureDefinition/TelemedicineEpisodeOfCare"
@@ -892,6 +968,10 @@ If you have questions, feedback, or run into issues, please reach out:
       "extension" : [{
         "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
         "valueString" : "StructureDefinition:resource"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "StructureDefinition-TelemedicinePatient.html"
       }],
       "reference" : {
         "reference" : "StructureDefinition/TelemedicinePatient"
@@ -904,6 +984,10 @@ If you have questions, feedback, or run into issues, please reach out:
       "extension" : [{
         "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
         "valueString" : "StructureDefinition:resource"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "StructureDefinition-TelemedicineQuestionnaire.html"
       }],
       "reference" : {
         "reference" : "StructureDefinition/TelemedicineQuestionnaire"
@@ -916,6 +1000,10 @@ If you have questions, feedback, or run into issues, please reach out:
       "extension" : [{
         "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
         "valueString" : "StructureDefinition:resource"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "StructureDefinition-TelemedicineQuestionnaireResponse.html"
       }],
       "reference" : {
         "reference" : "StructureDefinition/TelemedicineQuestionnaireResponse"
@@ -928,6 +1016,10 @@ If you have questions, feedback, or run into issues, please reach out:
       "extension" : [{
         "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
         "valueString" : "QuestionnaireResponse"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "QuestionnaireResponse-TelemedicineQuestionnaireResponseExample.html"
       }],
       "reference" : {
         "reference" : "QuestionnaireResponse/TelemedicineQuestionnaireResponseExample"
@@ -940,6 +1032,10 @@ If you have questions, feedback, or run into issues, please reach out:
       "extension" : [{
         "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
         "valueString" : "ValueSet"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "ValueSet-FriendshipCodes.html"
       }],
       "reference" : {
         "reference" : "ValueSet/FriendshipCodes"
@@ -995,10 +1091,10 @@ If you have questions, feedback, or run into issues, please reach out:
       {
         "extension" : [{
           "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "track-3.html"
+          "valueUrl" : "track-your-health-your-data.html"
         }],
-        "nameUrl" : "track-3.html",
-        "title" : "Track 3: To be announced",
+        "nameUrl" : "track-your-health-your-data.html",
+        "title" : "Track 3: Your Health, Your Data - Building the Personal Health Dataspace",
         "generation" : "markdown"
       },
       {

@@ -1,4 +1,4 @@
-# hl7.fhir.dk.hackathons#1.0.0: Danish Hackathon 2026
+# hl7.fhir.dk.hackathons#1.0.1: Danish Hackathon 2026
 
 ## Pages
 
@@ -6,7 +6,7 @@
 * [Artifacts Summary](artifacts.md)
 * [Track 2: Telemedicine](track-telemedicine.md)
 * [Results](results.md)
-* [Track 3: To be announced](track-3.md)
+* [Track 3: Your Health, Your Data - Building the Personal Health Dataspace](track-your-health-your-data.md)
 * [Preparation](preparation.md)
 * [Track 1: Agentic Patient Access](track-agentic-patient-access.md)
 
