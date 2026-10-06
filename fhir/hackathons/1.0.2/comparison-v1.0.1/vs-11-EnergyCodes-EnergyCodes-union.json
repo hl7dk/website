@@ -1,0 +1,32 @@
+{
+  "resourceType" : "ValueSet",
+  "id" : "07719743-f860-4aac-806a-57691f8fce72-32",
+  "url" : "http://hl7.org/fhir/comparison/ValueSet/07719743-f860-4aac-806a-57691f8fce72-32",
+  "name" : "UnionnullAndnull",
+  "title" : "Union of Oplagthed And Oplagthed",
+  "status" : "active",
+  "date" : "2026-10-06T07:21:03+02:00",
+  "jurisdiction" : [{
+    "coding" : [{
+      "system" : "urn:iso:std:iso:3166",
+      "code" : "DK",
+      "display" : "Denmark"
+    }]
+  }],
+  "compose" : {
+    "include" : [{
+      "concept" : [{
+        "code" : "a5341a86-677d-4d53-84a1-498dc1a4ed42",
+        "display" : "Jeg føler mig klar og frisk de fleste dage"
+      },
+      {
+        "code" : "ea31af7a-cf51-4b53-b4d2-bef393b42946",
+        "display" : "Jeg har følt mig uoplagt et par gange om ugen"
+      },
+      {
+        "code" : "6f4db47c-cf6a-44c4-b434-aa6edec6e064",
+        "display" : "Jeg er hele tiden træt"
+      }]
+    }]
+  }
+}

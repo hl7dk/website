@@ -1,4 +1,4 @@
-# Psykisk helbred koder - Danish Hackathon 2026 v1.0.1
+# Psykisk helbred koder - Danish Hackathon 2026 v1.0.2
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes | *Version*:1.0.1 |
+| *Official URL*:http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes | *Version*:1.0.2 |
 | Active as of 2022-06-17 | *Computable Name*: |
 
  
@@ -33,7 +33,7 @@ CodeSystem indeholdende valgmuligheder i forbindelse med psykisk helbred spørge
   "resourceType" : "CodeSystem",
   "id" : "MentalHealthCodes",
   "url" : "http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes",
-  "version" : "1.0.1",
+  "version" : "1.0.2",
   "title" : "Psykisk helbred koder",
   "status" : "active",
   "date" : "2022-06-17T10:13:23+00:00",

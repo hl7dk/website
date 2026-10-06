@@ -1,4 +1,4 @@
-# TelemedicineEpisodeOfCare - Danish Hackathon 2026 v1.0.1
+# TelemedicineEpisodeOfCare - Danish Hackathon 2026 v1.0.2
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,8 +8,8 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:http://hl7.dk/fhir/hackathons/StructureDefinition/TelemedicineEpisodeOfCare | *Version*:1.0.1 |
-| Active as of 2026-08-19 | *Computable Name*:TelemedicineEpisodeOfCare |
+| *Official URL*:http://hl7.dk/fhir/hackathons/StructureDefinition/TelemedicineEpisodeOfCare | *Version*:1.0.2 |
+| Active as of 2026-10-06 | *Computable Name*:TelemedicineEpisodeOfCare |
 
  
 FUT like eHealth EpisodeOfCare 
@@ -37,11 +37,11 @@ Other representations of profile: [CSV](StructureDefinition-TelemedicineEpisodeO
   "resourceType" : "StructureDefinition",
   "id" : "TelemedicineEpisodeOfCare",
   "url" : "http://hl7.dk/fhir/hackathons/StructureDefinition/TelemedicineEpisodeOfCare",
-  "version" : "1.0.1",
+  "version" : "1.0.2",
   "name" : "TelemedicineEpisodeOfCare",
   "title" : "TelemedicineEpisodeOfCare",
   "status" : "active",
-  "date" : "2026-08-19T15:48:50+02:00",
+  "date" : "2026-10-06T07:23:01+02:00",
   "publisher" : "HL7 Denmark",
   "contact" : [{
     "name" : "HL7 Denmark",

@@ -1,4 +1,4 @@
-# Home - Danish Hackathon 2026 v1.0.1
+# Home - Danish Hackathon 2026 v1.0.2
 
 * [**Table of Contents**](toc.md)
 * **Home**
@@ -7,8 +7,8 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:http://hl7.dk/fhir/hackathons/ImplementationGuide/hl7.fhir.dk.hackathons | *Version*:1.0.1 |
-| Active as of 2026-08-19 | *Computable Name*:DKHackathons |
+| *Official URL*:http://hl7.dk/fhir/hackathons/ImplementationGuide/hl7.fhir.dk.hackathons | *Version*:1.0.2 |
+| Active as of 2026-10-06 | *Computable Name*:DKHackathons |
 
 # Danish Hackathon 2026
 
@@ -84,11 +84,11 @@ If you have questions, feedback, or run into issues, please reach out:
   "resourceType" : "ImplementationGuide",
   "id" : "hl7.fhir.dk.hackathons",
   "url" : "http://hl7.dk/fhir/hackathons/ImplementationGuide/hl7.fhir.dk.hackathons",
-  "version" : "1.0.1",
+  "version" : "1.0.2",
   "name" : "DKHackathons",
   "title" : "Danish Hackathon 2026",
   "status" : "active",
-  "date" : "2026-08-19T15:48:50+02:00",
+  "date" : "2026-10-06T07:23:01+02:00",
   "publisher" : "HL7 Denmark",
   "contact" : [{
     "name" : "HL7 Denmark",
@@ -120,7 +120,7 @@ If you have questions, feedback, or run into issues, please reach out:
     }],
     "uri" : "http://terminology.hl7.org/ImplementationGuide/hl7.terminology",
     "packageId" : "hl7.terminology.r4",
-    "version" : "7.3.0"
+    "version" : "7.4.0"
   },
   {
     "id" : "hl7ext",

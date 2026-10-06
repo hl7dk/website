@@ -1,4 +1,4 @@
-# Pres - Danish Hackathon 2026 v1.0.1
+# Pres - Danish Hackathon 2026 v1.0.2
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,8 +8,8 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:http://hl7.dk/fhir/Hackathon-Sep-2022/ValueSet/PressureCodes | *Version*:1.0.1 |
-| Active as of 2026-08-19 | *Computable Name*: |
+| *Official URL*:http://hl7.dk/fhir/Hackathon-Sep-2022/ValueSet/PressureCodes | *Version*:1.0.2 |
+| Active as of 2026-10-06 | *Computable Name*: |
 
  
 Svarmuligheder for pres i forbindelse med psykisk helbred questionnaire hackathon 2022 
@@ -46,10 +46,10 @@ Svarmuligheder for pres i forbindelse med psykisk helbred questionnaire hackatho
   "resourceType" : "ValueSet",
   "id" : "PressureCodes",
   "url" : "http://hl7.dk/fhir/Hackathon-Sep-2022/ValueSet/PressureCodes",
-  "version" : "1.0.1",
+  "version" : "1.0.2",
   "title" : "Pres",
   "status" : "active",
-  "date" : "2026-08-19T15:48:50+02:00",
+  "date" : "2026-10-06T07:23:01+02:00",
   "publisher" : "HL7 Denmark",
   "contact" : [{
     "name" : "HL7 Denmark",

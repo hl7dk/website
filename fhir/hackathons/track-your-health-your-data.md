@@ -1,4 +1,4 @@
-# Track 3: Your Health, Your Data - Building the Personal Health Dataspace - Danish Hackathon 2026 v1.0.1
+# Track 3: Your Health, Your Data - Building the Personal Health Dataspace - Danish Hackathon 2026 v1.0.2
 
 * [**Table of Contents**](toc.md)
 * **Track 3: Your Health, Your Data - Building the Personal Health Dataspace**

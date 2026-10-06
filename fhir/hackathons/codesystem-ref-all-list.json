@@ -1,20 +1,20 @@
 {
   "codeSystems" : [{
     "url" : "http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes",
-    "version" : "1.0.1",
+    "version" : "1.0.2",
     "status" : "active",
     "name" : null,
     "title" : "Psykisk helbred koder",
     "description" : "CodeSystem indeholdende valgmuligheder i forbindelse med psykisk helbred spørgeskema til hackathon 2022",
     "uses" : {
     },
-    "ValueSet-DesireToBeWithOthersCodes.html" : "Lyst til at være sammen med andre",
-    "ValueSet-EnergyCodes.html" : "Oplagthed",
-    "ValueSet-MoodCodes.html" : "Humør",
     "ValueSet-FriendshipCodes.html" : "Venskaber",
-    "ValueSet-WorkSchoolExpectationCodes.html" : "Arbejde/skole forventning",
     "ValueSet-PressureCodes.html" : "Pres",
-    "ValueSet-LoveCodes.html" : "Kærlighed"
+    "ValueSet-EnergyCodes.html" : "Oplagthed",
+    "ValueSet-LoveCodes.html" : "Kærlighed",
+    "ValueSet-DesireToBeWithOthersCodes.html" : "Lyst til at være sammen med andre",
+    "ValueSet-WorkSchoolExpectationCodes.html" : "Arbejde/skole forventning",
+    "ValueSet-MoodCodes.html" : "Humør"
   },
   {
     "url" : "http://hl7.dk/fhir/core/CodeSystem/dk-marital-status",
@@ -217,12 +217,12 @@
     "oids" : ["2.16.840.1.113883.6.96"],
     "uses" : {
     },
-    "http://hl7.org/fhir/R4/valueset-referencerange-appliesto.html" : "Observation Reference Range Applies To Codes",
-    "http://hl7.org/fhir/R4/valueset-questionnaire-answers.html" : "Questionnaire Answer Codes",
-    "ValueSet-ActivityCodes.html" : "ObservationCodes",
+    "ValueSet-ObservationCodesSCT.html" : "ObservationCodesSCT",
     "http://hl7.org/fhir/R4/valueset-body-site.html" : "SNOMED CT Body Structures",
     "http://hl7.org/fhir/R4/valueset-observation-methods.html" : "Observation Methods",
-    "ValueSet-ObservationCodesSCT.html" : "ObservationCodesSCT"
+    "http://hl7.org/fhir/R4/valueset-questionnaire-answers.html" : "Questionnaire Answer Codes",
+    "http://hl7.org/fhir/R4/valueset-referencerange-appliesto.html" : "Observation Reference Range Applies To Codes",
+    "ValueSet-ActivityCodes.html" : "ObservationCodes"
   },
   {
     "url" : "http://terminology.hl7.org/CodeSystem/data-absent-reason",

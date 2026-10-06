@@ -1,6 +1,6 @@
 {
   "package": "hl7.fhir.dk.hackathons",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "fhirVersion": "4.0.1",
   "jurisdiction": "DK",
   "extensions": [],

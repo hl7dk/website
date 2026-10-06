@@ -1,7 +1,7 @@
 {
   "codeSystems" : [{
     "url" : "http://hl7.dk/fhir/Hackathon-Sep-2022/ValueSet/DesireToBeWithOthersCodes",
-    "version" : "1.0.1",
+    "version" : "1.0.2",
     "status" : "active",
     "name" : null,
     "title" : "Lyst til at være sammen med andre",
@@ -13,7 +13,7 @@
   },
   {
     "url" : "http://hl7.dk/fhir/Hackathon-Sep-2022/ValueSet/EnergyCodes",
-    "version" : "1.0.1",
+    "version" : "1.0.2",
     "status" : "active",
     "name" : null,
     "title" : "Oplagthed",
@@ -25,7 +25,7 @@
   },
   {
     "url" : "http://hl7.dk/fhir/Hackathon-Sep-2022/ValueSet/FriendshipCodes",
-    "version" : "1.0.1",
+    "version" : "1.0.2",
     "status" : "active",
     "name" : null,
     "title" : "Venskaber",
@@ -37,7 +37,7 @@
   },
   {
     "url" : "http://hl7.dk/fhir/Hackathon-Sep-2022/ValueSet/LoveCodes",
-    "version" : "1.0.1",
+    "version" : "1.0.2",
     "status" : "active",
     "name" : null,
     "title" : "Kærlighed",
@@ -49,7 +49,7 @@
   },
   {
     "url" : "http://hl7.dk/fhir/Hackathon-Sep-2022/ValueSet/MoodCodes",
-    "version" : "1.0.1",
+    "version" : "1.0.2",
     "status" : "active",
     "name" : null,
     "title" : "Humør",
@@ -61,7 +61,7 @@
   },
   {
     "url" : "http://hl7.dk/fhir/Hackathon-Sep-2022/ValueSet/PressureCodes",
-    "version" : "1.0.1",
+    "version" : "1.0.2",
     "status" : "active",
     "name" : null,
     "title" : "Pres",
@@ -73,7 +73,7 @@
   },
   {
     "url" : "http://hl7.dk/fhir/Hackathon-Sep-2022/ValueSet/WorkSchoolExpectationCodes",
-    "version" : "1.0.1",
+    "version" : "1.0.2",
     "status" : "active",
     "name" : null,
     "title" : "Arbejde/skole forventning",
@@ -113,7 +113,7 @@
   },
   {
     "url" : "http://hl7.dk/fhir/hackathons/ValueSet/ActivityCodes",
-    "version" : "1.0.1",
+    "version" : "1.0.2",
     "status" : "active",
     "name" : "ActivityCodes",
     "title" : "ObservationCodes",
@@ -125,7 +125,7 @@
   },
   {
     "url" : "http://hl7.dk/fhir/hackathons/ValueSet/ObservationCodesSCT",
-    "version" : "1.0.1",
+    "version" : "1.0.2",
     "status" : "active",
     "name" : "ObservationCodesSCT",
     "title" : "ObservationCodesSCT",
@@ -289,10 +289,10 @@
     "uses" : {
     },
     "StructureDefinition-PhysicalActivityObservation.html" : "PhysicalActivityObservation",
-    "StructureDefinition-TelemedicinePatient.html" : "TelemedicinePatient",
-    "StructureDefinition-TelemedicineQuestionnaire.html" : "TelemedicineQuestionnaire",
-    "StructureDefinition-SleepObservation.html" : "SleepObservation",
     "StructureDefinition-TelemedicineEpisodeOfCare.html" : "TelemedicineEpisodeOfCare",
+    "StructureDefinition-SleepObservation.html" : "SleepObservation",
+    "StructureDefinition-TelemedicineQuestionnaire.html" : "TelemedicineQuestionnaire",
+    "StructureDefinition-TelemedicinePatient.html" : "TelemedicinePatient",
     "StructureDefinition-TelemedicineQuestionnaireResponse.html" : "TelemedicineQuestionnaireResponse"
   },
   {
@@ -541,7 +541,7 @@
     "sources" : ["2.16.840.1.113883.4.642.3.27"],
     "uses" : {
     },
-    "StructureDefinition-TelemedicinePatient.html" : "TelemedicinePatient",
-    "StructureDefinition-TelemedicineQuestionnaire.html" : "TelemedicineQuestionnaire"
+    "StructureDefinition-TelemedicineQuestionnaire.html" : "TelemedicineQuestionnaire",
+    "StructureDefinition-TelemedicinePatient.html" : "TelemedicinePatient"
   }]
 }

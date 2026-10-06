@@ -1,4 +1,4 @@
-# EpisodeOfCareExample - Danish Hackathon 2026 v1.0.1
+# EpisodeOfCareExample - Danish Hackathon 2026 v1.0.2
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)

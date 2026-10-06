@@ -1,0 +1,44 @@
+{
+  "resourceType" : "ValueSet",
+  "id" : "07719743-f860-4aac-806a-57691f8fce72-26",
+  "url" : "http://hl7.org/fhir/comparison/ValueSet/07719743-f860-4aac-806a-57691f8fce72-26",
+  "name" : "UnionActivityCodesAndActivityCodes",
+  "title" : "Union of ObservationCodes And ObservationCodes",
+  "status" : "active",
+  "date" : "2026-10-06T07:21:03+02:00",
+  "jurisdiction" : [{
+    "coding" : [{
+      "system" : "urn:iso:std:iso:3166",
+      "code" : "DK",
+      "display" : "Denmark"
+    }]
+  }],
+  "compose" : {
+    "include" : [{
+      "filter" : [{
+        "property" : "concept",
+        "op" : "is-a",
+        "value" : "418305009"
+      }]
+    },
+    {
+      "filter" : [{
+        "property" : "concept",
+        "op" : "is-a",
+        "value" : "256235009"
+      }]
+    },
+    {
+      "concept" : [{
+        "code" : "129016000"
+      }]
+    },
+    {
+      "filter" : [{
+        "property" : "concept",
+        "op" : "is-a",
+        "value" : "68130003"
+      }]
+    }]
+  }
+}

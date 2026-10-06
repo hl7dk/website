@@ -1,0 +1,32 @@
+{
+  "resourceType" : "ValueSet",
+  "id" : "07719743-f860-4aac-806a-57691f8fce72-41",
+  "url" : "http://hl7.org/fhir/comparison/ValueSet/07719743-f860-4aac-806a-57691f8fce72-41",
+  "name" : "UnionnullAndnull",
+  "title" : "Union of Humør And Humør",
+  "status" : "active",
+  "date" : "2026-10-06T07:21:03+02:00",
+  "jurisdiction" : [{
+    "coding" : [{
+      "system" : "urn:iso:std:iso:3166",
+      "code" : "DK",
+      "display" : "Denmark"
+    }]
+  }],
+  "compose" : {
+    "include" : [{
+      "concept" : [{
+        "code" : "b9453f69-31a2-4a67-a453-569d7cd9691a",
+        "display" : "Jeg er glad"
+      },
+      {
+        "code" : "18b6720d-8ae2-4abf-87e7-c068efb5346c",
+        "display" : "Jeg er trist det meste af tiden"
+      },
+      {
+        "code" : "f78ce5be-f7d1-4f03-9eed-bd2563466abe",
+        "display" : "Jeg er trist hele tiden og har trang til at græde hver dag"
+      }]
+    }]
+  }
+}

@@ -13,11 +13,11 @@
      fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: ImplementationGuide hl7.fhir.dk.hackathons</b></p><a name=\"hl7.fhir.dk.hackathons\"> </a><a name=\"hchl7.fhir.dk.hackathons\"> </a><h2>DKHackathons</h2><p>The official URL for this implementation guide is: </p><pre>http://hl7.dk/fhir/hackathons/ImplementationGuide/hl7.fhir.dk.hackathons</pre><div><p>A FHIR Implementation Guide for the Danish Hackathons community.</p>\n</div></div>"
   ] ;
   fhir:ImplementationGuide.url [ fhir:value "http://hl7.dk/fhir/hackathons/ImplementationGuide/hl7.fhir.dk.hackathons"] ;
-  fhir:ImplementationGuide.version [ fhir:value "1.0.1"] ;
+  fhir:ImplementationGuide.version [ fhir:value "1.0.2"] ;
   fhir:ImplementationGuide.name [ fhir:value "DKHackathons"] ;
   fhir:ImplementationGuide.title [ fhir:value "Danish Hackathon 2026"] ;
   fhir:ImplementationGuide.status [ fhir:value "active"] ;
-  fhir:ImplementationGuide.date [ fhir:value "2026-08-19T15:48:50+02:00"^^xsd:dateTime] ;
+  fhir:ImplementationGuide.date [ fhir:value "2026-10-06T07:23:01+02:00"^^xsd:dateTime] ;
   fhir:ImplementationGuide.publisher [ fhir:value "HL7 Denmark"] ;
   fhir:ImplementationGuide.contact [
      fhir:index 0 ;
@@ -61,7 +61,7 @@
        fhir:link <http://terminology.hl7.org/ImplementationGuide/hl7.terminology>
      ] ;
      fhir:ImplementationGuide.dependsOn.packageId [ fhir:value "hl7.terminology.r4" ] ;
-     fhir:ImplementationGuide.dependsOn.version [ fhir:value "7.3.0" ]
+     fhir:ImplementationGuide.dependsOn.version [ fhir:value "7.4.0" ]
   ], [
      fhir:index 1 ;
      fhir:Element.id [ fhir:value "hl7ext" ] ;

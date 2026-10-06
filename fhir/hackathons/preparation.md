@@ -1,4 +1,4 @@
-# Preparation - Danish Hackathon 2026 v1.0.1
+# Preparation - Danish Hackathon 2026 v1.0.2
 
 * [**Table of Contents**](toc.md)
 * **Preparation**

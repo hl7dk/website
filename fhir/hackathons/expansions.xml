@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <Bundle xmlns="http://hl7.org/fhir">
-  <id value="8eaf05bd-0575-4be6-9572-2f2c08acd474"/>
+  <id value="21a3514b-57f3-4e6d-b02f-fa8e357a9245"/>
   <meta>
-    <lastUpdated value="2026-08-19T15:48:50.755+02:00"/>
+    <lastUpdated value="2026-10-06T07:23:01.028+02:00"/>
   </meta>
   <type value="collection"/>
   <entry>
@@ -1002,11 +1002,11 @@
           </div>
         </text>
         <url value="http://hl7.dk/fhir/hackathons/ValueSet/ActivityCodes"/>
-        <version value="1.0.1"/>
+        <version value="1.0.2"/>
         <name value="ActivityCodes"/>
         <title value="ObservationCodes"/>
         <status value="active"/>
-        <date value="2026-08-19T15:48:50+02:00"/>
+        <date value="2026-10-06T07:23:01+02:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -1018,8 +1018,8 @@
           <extension url="http://hl7.org/fhir/StructureDefinition/valueset-unclosed">
             <valueBoolean value="true"/>
           </extension>
-          <identifier value="urn:uuid:6daf35d9-6767-4f95-a913-c424fc217fdd"/>
-          <timestamp value="2026-08-19T15:49:55+02:00"/>
+          <identifier value="urn:uuid:5d66ab88-79e8-4f22-bba8-0a4e2f588498"/>
+          <timestamp value="2026-10-06T07:24:24+02:00"/>
           <offset value="0"/>
           <parameter>
             <name value="displayLanguage"/>
@@ -1262,7 +1262,7 @@
                 <button data-clipboard-text="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20250201" title="Click to Copy URL" class="btn-copy"> </button>
               </span>
             </p>
-            <p>This value set contains 4 concepts</p>
+            <p>This value set contains 2 concepts</p>
             <table class="codes" data-fhir="generated">
               <tr>
                 <td>
@@ -1283,26 +1283,6 @@
               </tr>
               <tr>
                 <td>
-                  <a name="x-http://snomed.info/sct-68130003:704323007=385673002"> </a>
-                  <code>http://snomed.info/sct</code>
-                </td>
-                <td style="white-space:nowrap">  
-                  <a href="https://browser.ihtsdotools.org/">68130003:704323007=385673002</a>
-                </td>
-                <td/>
-                <td>
-                  <span class="copy-text-inline">
-                    <button data-clipboard-text="{&quot;system&quot;: &quot;http://snomed.info/sct&quot;, &quot;version&quot;: &quot;http://snomed.info/sct/900000000000207008/version/20250201&quot;, &quot;code&quot;: &quot;68130003:704323007=385673002&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button>
-                  </span>
-                </td>
-                <td>
-                  <span class="copy-text-inline">
-                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://snomed.info/sct&quot;&gt;&lt;version value=&quot;http://snomed.info/sct/900000000000207008/version/20250201&quot;&gt;&lt;code value=&quot;68130003:704323007=385673002&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button>
-                  </span>
-                </td>
-              </tr>
-              <tr>
-                <td>
                   <a name="x-http://snomed.info/sct-68130003"> </a>
                   <code>http://snomed.info/sct</code>
                 </td>
@@ -1318,26 +1298,6 @@
                 <td>
                   <span class="copy-text-inline">
                     <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://snomed.info/sct&quot;&gt;&lt;version value=&quot;http://snomed.info/sct/900000000000207008/version/20250201&quot;&gt;&lt;code value=&quot;68130003&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button>
-                  </span>
-                </td>
-              </tr>
-              <tr>
-                <td>
-                  <a name="x-http://snomed.info/sct-68130003:719722006=415577004"> </a>
-                  <code>http://snomed.info/sct</code>
-                </td>
-                <td style="white-space:nowrap">  
-                  <a href="https://browser.ihtsdotools.org/">68130003:719722006=415577004</a>
-                </td>
-                <td/>
-                <td>
-                  <span class="copy-text-inline">
-                    <button data-clipboard-text="{&quot;system&quot;: &quot;http://snomed.info/sct&quot;, &quot;version&quot;: &quot;http://snomed.info/sct/900000000000207008/version/20250201&quot;, &quot;code&quot;: &quot;68130003:719722006=415577004&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button>
-                  </span>
-                </td>
-                <td>
-                  <span class="copy-text-inline">
-                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://snomed.info/sct&quot;&gt;&lt;version value=&quot;http://snomed.info/sct/900000000000207008/version/20250201&quot;&gt;&lt;code value=&quot;68130003:719722006=415577004&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button>
                   </span>
                 </td>
               </tr>
@@ -1365,11 +1325,11 @@
           </div>
         </text>
         <url value="http://hl7.dk/fhir/hackathons/ValueSet/ObservationCodesSCT"/>
-        <version value="1.0.1"/>
+        <version value="1.0.2"/>
         <name value="ObservationCodesSCT"/>
         <title value="ObservationCodesSCT"/>
         <status value="active"/>
-        <date value="2026-08-19T15:48:50+02:00"/>
+        <date value="2026-10-06T07:23:01+02:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -1378,9 +1338,9 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:2d6ef146-4931-4b70-828a-53209ced224f"/>
-          <timestamp value="2026-08-19T15:49:57+02:00"/>
-          <total value="4"/>
+          <identifier value="urn:uuid:18aa5cad-c899-4f76-b566-648e9dad7633"/>
+          <timestamp value="2026-10-06T07:24:24+02:00"/>
+          <total value="2"/>
           <offset value="0"/>
           <parameter>
             <name value="displayLanguage"/>
@@ -1412,15 +1372,7 @@
           </parameter>
           <contains>
             <system value="http://snomed.info/sct"/>
-            <code value="68130003:704323007=385673002"/>
-          </contains>
-          <contains>
-            <system value="http://snomed.info/sct"/>
             <code value="68130003"/>
-          </contains>
-          <contains>
-            <system value="http://snomed.info/sct"/>
-            <code value="68130003:719722006=415577004"/>
           </contains>
           <contains>
             <system value="http://snomed.info/sct"/>
@@ -1439,9 +1391,9 @@
           <div xmlns="http://www.w3.org/1999/xhtml" data-fhir="generated">
             <p class="res-header-id"/>
             <p style="border: black 1px dotted; background-color: #EEEEEE; padding: 8px; margin-bottom: 8px">Expansion performed internally based on 
-              <a href="CodeSystem-MentalHealthCodes.html">codesystem Psykisk helbred koder v1.0.1 (CodeSystem)</a>
+              <a href="CodeSystem-MentalHealthCodes.html">codesystem Psykisk helbred koder v1.0.2 (CodeSystem)</a>
               <span class="copy-text-inline">
-                <button data-clipboard-text="http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes|1.0.1" title="Click to Copy URL" class="btn-copy"> </button>
+                <button data-clipboard-text="http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes|1.0.2" title="Click to Copy URL" class="btn-copy"> </button>
               </span>
             </p>
             <p>This value set contains 3 concepts</p>
@@ -1474,12 +1426,12 @@
                 <td/>
                 <td>
                   <span class="copy-text-inline">
-                    <button data-clipboard-text="{&quot;system&quot;: &quot;http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes&quot;, &quot;version&quot;: &quot;1.0.1&quot;, &quot;code&quot;: &quot;bf1232a5-f7fa-470f-9b22-58e850a047a9&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button>
+                    <button data-clipboard-text="{&quot;system&quot;: &quot;http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes&quot;, &quot;version&quot;: &quot;1.0.2&quot;, &quot;code&quot;: &quot;bf1232a5-f7fa-470f-9b22-58e850a047a9&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button>
                   </span>
                 </td>
                 <td>
                   <span class="copy-text-inline">
-                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes&quot;&gt;&lt;version value=&quot;1.0.1&quot;&gt;&lt;code value=&quot;bf1232a5-f7fa-470f-9b22-58e850a047a9&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button>
+                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes&quot;&gt;&lt;version value=&quot;1.0.2&quot;&gt;&lt;code value=&quot;bf1232a5-f7fa-470f-9b22-58e850a047a9&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button>
                   </span>
                 </td>
               </tr>
@@ -1494,12 +1446,12 @@
                 <td/>
                 <td>
                   <span class="copy-text-inline">
-                    <button data-clipboard-text="{&quot;system&quot;: &quot;http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes&quot;, &quot;version&quot;: &quot;1.0.1&quot;, &quot;code&quot;: &quot;48405c96-5f94-4ccf-b9ef-44579da052a8&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button>
+                    <button data-clipboard-text="{&quot;system&quot;: &quot;http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes&quot;, &quot;version&quot;: &quot;1.0.2&quot;, &quot;code&quot;: &quot;48405c96-5f94-4ccf-b9ef-44579da052a8&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button>
                   </span>
                 </td>
                 <td>
                   <span class="copy-text-inline">
-                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes&quot;&gt;&lt;version value=&quot;1.0.1&quot;&gt;&lt;code value=&quot;48405c96-5f94-4ccf-b9ef-44579da052a8&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button>
+                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes&quot;&gt;&lt;version value=&quot;1.0.2&quot;&gt;&lt;code value=&quot;48405c96-5f94-4ccf-b9ef-44579da052a8&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button>
                   </span>
                 </td>
               </tr>
@@ -1514,12 +1466,12 @@
                 <td/>
                 <td>
                   <span class="copy-text-inline">
-                    <button data-clipboard-text="{&quot;system&quot;: &quot;http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes&quot;, &quot;version&quot;: &quot;1.0.1&quot;, &quot;code&quot;: &quot;cbce7f88-408f-45bf-bfcf-5ea995476bb7&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button>
+                    <button data-clipboard-text="{&quot;system&quot;: &quot;http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes&quot;, &quot;version&quot;: &quot;1.0.2&quot;, &quot;code&quot;: &quot;cbce7f88-408f-45bf-bfcf-5ea995476bb7&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button>
                   </span>
                 </td>
                 <td>
                   <span class="copy-text-inline">
-                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes&quot;&gt;&lt;version value=&quot;1.0.1&quot;&gt;&lt;code value=&quot;cbce7f88-408f-45bf-bfcf-5ea995476bb7&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button>
+                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes&quot;&gt;&lt;version value=&quot;1.0.2&quot;&gt;&lt;code value=&quot;cbce7f88-408f-45bf-bfcf-5ea995476bb7&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button>
                   </span>
                 </td>
               </tr>
@@ -1527,10 +1479,10 @@
           </div>
         </text>
         <url value="http://hl7.dk/fhir/Hackathon-Sep-2022/ValueSet/DesireToBeWithOthersCodes"/>
-        <version value="1.0.1"/>
+        <version value="1.0.2"/>
         <title value="Lyst til at være sammen med andre"/>
         <status value="active"/>
-        <date value="2026-08-19T15:48:50+02:00"/>
+        <date value="2026-10-06T07:23:01+02:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -1539,8 +1491,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:33e9be08-b2d4-436b-bc01-51425ff8ab05"/>
-          <timestamp value="2026-08-19T15:49:57+02:00"/>
+          <identifier value="urn:uuid:e586b135-ad5c-41a5-a4d4-0ffcfcecf714"/>
+          <timestamp value="2026-10-06T07:24:24+02:00"/>
           <total value="3"/>
           <offset value="0"/>
           <parameter>
@@ -1561,7 +1513,7 @@
           </parameter>
           <parameter>
             <name value="used-codesystem"/>
-            <valueUri value="http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes|1.0.1"/>
+            <valueUri value="http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes|1.0.2"/>
           </parameter>
           <contains>
             <system value="http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes"/>
@@ -1588,9 +1540,9 @@
           <div xmlns="http://www.w3.org/1999/xhtml" data-fhir="generated">
             <p class="res-header-id"/>
             <p style="border: black 1px dotted; background-color: #EEEEEE; padding: 8px; margin-bottom: 8px">Expansion performed internally based on 
-              <a href="CodeSystem-MentalHealthCodes.html">codesystem Psykisk helbred koder v1.0.1 (CodeSystem)</a>
+              <a href="CodeSystem-MentalHealthCodes.html">codesystem Psykisk helbred koder v1.0.2 (CodeSystem)</a>
               <span class="copy-text-inline">
-                <button data-clipboard-text="http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes|1.0.1" title="Click to Copy URL" class="btn-copy"> </button>
+                <button data-clipboard-text="http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes|1.0.2" title="Click to Copy URL" class="btn-copy"> </button>
               </span>
             </p>
             <p>This value set contains 3 concepts</p>
@@ -1623,12 +1575,12 @@
                 <td/>
                 <td>
                   <span class="copy-text-inline">
-                    <button data-clipboard-text="{&quot;system&quot;: &quot;http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes&quot;, &quot;version&quot;: &quot;1.0.1&quot;, &quot;code&quot;: &quot;a5341a86-677d-4d53-84a1-498dc1a4ed42&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button>
+                    <button data-clipboard-text="{&quot;system&quot;: &quot;http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes&quot;, &quot;version&quot;: &quot;1.0.2&quot;, &quot;code&quot;: &quot;a5341a86-677d-4d53-84a1-498dc1a4ed42&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button>
                   </span>
                 </td>
                 <td>
                   <span class="copy-text-inline">
-                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes&quot;&gt;&lt;version value=&quot;1.0.1&quot;&gt;&lt;code value=&quot;a5341a86-677d-4d53-84a1-498dc1a4ed42&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button>
+                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes&quot;&gt;&lt;version value=&quot;1.0.2&quot;&gt;&lt;code value=&quot;a5341a86-677d-4d53-84a1-498dc1a4ed42&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button>
                   </span>
                 </td>
               </tr>
@@ -1643,12 +1595,12 @@
                 <td/>
                 <td>
                   <span class="copy-text-inline">
-                    <button data-clipboard-text="{&quot;system&quot;: &quot;http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes&quot;, &quot;version&quot;: &quot;1.0.1&quot;, &quot;code&quot;: &quot;ea31af7a-cf51-4b53-b4d2-bef393b42946&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button>
+                    <button data-clipboard-text="{&quot;system&quot;: &quot;http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes&quot;, &quot;version&quot;: &quot;1.0.2&quot;, &quot;code&quot;: &quot;ea31af7a-cf51-4b53-b4d2-bef393b42946&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button>
                   </span>
                 </td>
                 <td>
                   <span class="copy-text-inline">
-                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes&quot;&gt;&lt;version value=&quot;1.0.1&quot;&gt;&lt;code value=&quot;ea31af7a-cf51-4b53-b4d2-bef393b42946&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button>
+                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes&quot;&gt;&lt;version value=&quot;1.0.2&quot;&gt;&lt;code value=&quot;ea31af7a-cf51-4b53-b4d2-bef393b42946&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button>
                   </span>
                 </td>
               </tr>
@@ -1663,12 +1615,12 @@
                 <td/>
                 <td>
                   <span class="copy-text-inline">
-                    <button data-clipboard-text="{&quot;system&quot;: &quot;http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes&quot;, &quot;version&quot;: &quot;1.0.1&quot;, &quot;code&quot;: &quot;6f4db47c-cf6a-44c4-b434-aa6edec6e064&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button>
+                    <button data-clipboard-text="{&quot;system&quot;: &quot;http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes&quot;, &quot;version&quot;: &quot;1.0.2&quot;, &quot;code&quot;: &quot;6f4db47c-cf6a-44c4-b434-aa6edec6e064&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button>
                   </span>
                 </td>
                 <td>
                   <span class="copy-text-inline">
-                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes&quot;&gt;&lt;version value=&quot;1.0.1&quot;&gt;&lt;code value=&quot;6f4db47c-cf6a-44c4-b434-aa6edec6e064&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button>
+                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes&quot;&gt;&lt;version value=&quot;1.0.2&quot;&gt;&lt;code value=&quot;6f4db47c-cf6a-44c4-b434-aa6edec6e064&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button>
                   </span>
                 </td>
               </tr>
@@ -1676,10 +1628,10 @@
           </div>
         </text>
         <url value="http://hl7.dk/fhir/Hackathon-Sep-2022/ValueSet/EnergyCodes"/>
-        <version value="1.0.1"/>
+        <version value="1.0.2"/>
         <title value="Oplagthed"/>
         <status value="active"/>
-        <date value="2026-08-19T15:48:50+02:00"/>
+        <date value="2026-10-06T07:23:01+02:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -1688,8 +1640,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:9a60fe40-2bc7-49a2-a476-314f705651fd"/>
-          <timestamp value="2026-08-19T15:49:57+02:00"/>
+          <identifier value="urn:uuid:b9855823-c077-4dd0-9462-c39cd73ee498"/>
+          <timestamp value="2026-10-06T07:24:24+02:00"/>
           <total value="3"/>
           <offset value="0"/>
           <parameter>
@@ -1710,7 +1662,7 @@
           </parameter>
           <parameter>
             <name value="used-codesystem"/>
-            <valueUri value="http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes|1.0.1"/>
+            <valueUri value="http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes|1.0.2"/>
           </parameter>
           <contains>
             <system value="http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes"/>
@@ -1737,9 +1689,9 @@
           <div xmlns="http://www.w3.org/1999/xhtml" data-fhir="generated">
             <p class="res-header-id"/>
             <p style="border: black 1px dotted; background-color: #EEEEEE; padding: 8px; margin-bottom: 8px">Expansion performed internally based on 
-              <a href="CodeSystem-MentalHealthCodes.html">codesystem Psykisk helbred koder v1.0.1 (CodeSystem)</a>
+              <a href="CodeSystem-MentalHealthCodes.html">codesystem Psykisk helbred koder v1.0.2 (CodeSystem)</a>
               <span class="copy-text-inline">
-                <button data-clipboard-text="http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes|1.0.1" title="Click to Copy URL" class="btn-copy"> </button>
+                <button data-clipboard-text="http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes|1.0.2" title="Click to Copy URL" class="btn-copy"> </button>
               </span>
             </p>
             <p>This value set contains 3 concepts</p>
@@ -1772,12 +1724,12 @@
                 <td/>
                 <td>
                   <span class="copy-text-inline">
-                    <button data-clipboard-text="{&quot;system&quot;: &quot;http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes&quot;, &quot;version&quot;: &quot;1.0.1&quot;, &quot;code&quot;: &quot;60e95414-b97d-4197-af85-d5efc5628e86&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button>
+                    <button data-clipboard-text="{&quot;system&quot;: &quot;http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes&quot;, &quot;version&quot;: &quot;1.0.2&quot;, &quot;code&quot;: &quot;60e95414-b97d-4197-af85-d5efc5628e86&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button>
                   </span>
                 </td>
                 <td>
                   <span class="copy-text-inline">
-                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes&quot;&gt;&lt;version value=&quot;1.0.1&quot;&gt;&lt;code value=&quot;60e95414-b97d-4197-af85-d5efc5628e86&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button>
+                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes&quot;&gt;&lt;version value=&quot;1.0.2&quot;&gt;&lt;code value=&quot;60e95414-b97d-4197-af85-d5efc5628e86&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button>
                   </span>
                 </td>
               </tr>
@@ -1792,12 +1744,12 @@
                 <td/>
                 <td>
                   <span class="copy-text-inline">
-                    <button data-clipboard-text="{&quot;system&quot;: &quot;http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes&quot;, &quot;version&quot;: &quot;1.0.1&quot;, &quot;code&quot;: &quot;93105f14-245e-4e66-8db0-86866978de58&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button>
+                    <button data-clipboard-text="{&quot;system&quot;: &quot;http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes&quot;, &quot;version&quot;: &quot;1.0.2&quot;, &quot;code&quot;: &quot;93105f14-245e-4e66-8db0-86866978de58&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button>
                   </span>
                 </td>
                 <td>
                   <span class="copy-text-inline">
-                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes&quot;&gt;&lt;version value=&quot;1.0.1&quot;&gt;&lt;code value=&quot;93105f14-245e-4e66-8db0-86866978de58&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button>
+                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes&quot;&gt;&lt;version value=&quot;1.0.2&quot;&gt;&lt;code value=&quot;93105f14-245e-4e66-8db0-86866978de58&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button>
                   </span>
                 </td>
               </tr>
@@ -1812,12 +1764,12 @@
                 <td/>
                 <td>
                   <span class="copy-text-inline">
-                    <button data-clipboard-text="{&quot;system&quot;: &quot;http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes&quot;, &quot;version&quot;: &quot;1.0.1&quot;, &quot;code&quot;: &quot;597872aa-a00e-4de3-b0a3-03dae9fd890a&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button>
+                    <button data-clipboard-text="{&quot;system&quot;: &quot;http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes&quot;, &quot;version&quot;: &quot;1.0.2&quot;, &quot;code&quot;: &quot;597872aa-a00e-4de3-b0a3-03dae9fd890a&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button>
                   </span>
                 </td>
                 <td>
                   <span class="copy-text-inline">
-                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes&quot;&gt;&lt;version value=&quot;1.0.1&quot;&gt;&lt;code value=&quot;597872aa-a00e-4de3-b0a3-03dae9fd890a&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button>
+                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes&quot;&gt;&lt;version value=&quot;1.0.2&quot;&gt;&lt;code value=&quot;597872aa-a00e-4de3-b0a3-03dae9fd890a&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button>
                   </span>
                 </td>
               </tr>
@@ -1825,10 +1777,10 @@
           </div>
         </text>
         <url value="http://hl7.dk/fhir/Hackathon-Sep-2022/ValueSet/FriendshipCodes"/>
-        <version value="1.0.1"/>
+        <version value="1.0.2"/>
         <title value="Venskaber"/>
         <status value="active"/>
-        <date value="2026-08-19T15:48:50+02:00"/>
+        <date value="2026-10-06T07:23:01+02:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -1837,8 +1789,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:a8d1306a-d40e-458a-ba09-45ff3d6a8272"/>
-          <timestamp value="2026-08-19T15:49:57+02:00"/>
+          <identifier value="urn:uuid:f8fb5dfb-bde4-488a-a473-69cfcd06117e"/>
+          <timestamp value="2026-10-06T07:24:25+02:00"/>
           <total value="3"/>
           <offset value="0"/>
           <parameter>
@@ -1859,7 +1811,7 @@
           </parameter>
           <parameter>
             <name value="used-codesystem"/>
-            <valueUri value="http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes|1.0.1"/>
+            <valueUri value="http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes|1.0.2"/>
           </parameter>
           <contains>
             <system value="http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes"/>
@@ -1886,9 +1838,9 @@
           <div xmlns="http://www.w3.org/1999/xhtml" data-fhir="generated">
             <p class="res-header-id"/>
             <p style="border: black 1px dotted; background-color: #EEEEEE; padding: 8px; margin-bottom: 8px">Expansion performed internally based on 
-              <a href="CodeSystem-MentalHealthCodes.html">codesystem Psykisk helbred koder v1.0.1 (CodeSystem)</a>
+              <a href="CodeSystem-MentalHealthCodes.html">codesystem Psykisk helbred koder v1.0.2 (CodeSystem)</a>
               <span class="copy-text-inline">
-                <button data-clipboard-text="http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes|1.0.1" title="Click to Copy URL" class="btn-copy"> </button>
+                <button data-clipboard-text="http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes|1.0.2" title="Click to Copy URL" class="btn-copy"> </button>
               </span>
             </p>
             <p>This value set contains 3 concepts</p>
@@ -1921,12 +1873,12 @@
                 <td/>
                 <td>
                   <span class="copy-text-inline">
-                    <button data-clipboard-text="{&quot;system&quot;: &quot;http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes&quot;, &quot;version&quot;: &quot;1.0.1&quot;, &quot;code&quot;: &quot;8270c0ae-2ae5-4204-8c12-bd35e61b7498&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button>
+                    <button data-clipboard-text="{&quot;system&quot;: &quot;http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes&quot;, &quot;version&quot;: &quot;1.0.2&quot;, &quot;code&quot;: &quot;8270c0ae-2ae5-4204-8c12-bd35e61b7498&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button>
                   </span>
                 </td>
                 <td>
                   <span class="copy-text-inline">
-                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes&quot;&gt;&lt;version value=&quot;1.0.1&quot;&gt;&lt;code value=&quot;8270c0ae-2ae5-4204-8c12-bd35e61b7498&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button>
+                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes&quot;&gt;&lt;version value=&quot;1.0.2&quot;&gt;&lt;code value=&quot;8270c0ae-2ae5-4204-8c12-bd35e61b7498&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button>
                   </span>
                 </td>
               </tr>
@@ -1941,12 +1893,12 @@
                 <td/>
                 <td>
                   <span class="copy-text-inline">
-                    <button data-clipboard-text="{&quot;system&quot;: &quot;http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes&quot;, &quot;version&quot;: &quot;1.0.1&quot;, &quot;code&quot;: &quot;2620845c-4831-4291-a02c-b56b2c8908fe&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button>
+                    <button data-clipboard-text="{&quot;system&quot;: &quot;http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes&quot;, &quot;version&quot;: &quot;1.0.2&quot;, &quot;code&quot;: &quot;2620845c-4831-4291-a02c-b56b2c8908fe&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button>
                   </span>
                 </td>
                 <td>
                   <span class="copy-text-inline">
-                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes&quot;&gt;&lt;version value=&quot;1.0.1&quot;&gt;&lt;code value=&quot;2620845c-4831-4291-a02c-b56b2c8908fe&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button>
+                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes&quot;&gt;&lt;version value=&quot;1.0.2&quot;&gt;&lt;code value=&quot;2620845c-4831-4291-a02c-b56b2c8908fe&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button>
                   </span>
                 </td>
               </tr>
@@ -1961,12 +1913,12 @@
                 <td/>
                 <td>
                   <span class="copy-text-inline">
-                    <button data-clipboard-text="{&quot;system&quot;: &quot;http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes&quot;, &quot;version&quot;: &quot;1.0.1&quot;, &quot;code&quot;: &quot;1a705260-cf44-4dd8-83fb-994baf656a6a&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button>
+                    <button data-clipboard-text="{&quot;system&quot;: &quot;http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes&quot;, &quot;version&quot;: &quot;1.0.2&quot;, &quot;code&quot;: &quot;1a705260-cf44-4dd8-83fb-994baf656a6a&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button>
                   </span>
                 </td>
                 <td>
                   <span class="copy-text-inline">
-                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes&quot;&gt;&lt;version value=&quot;1.0.1&quot;&gt;&lt;code value=&quot;1a705260-cf44-4dd8-83fb-994baf656a6a&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button>
+                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes&quot;&gt;&lt;version value=&quot;1.0.2&quot;&gt;&lt;code value=&quot;1a705260-cf44-4dd8-83fb-994baf656a6a&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button>
                   </span>
                 </td>
               </tr>
@@ -1974,10 +1926,10 @@
           </div>
         </text>
         <url value="http://hl7.dk/fhir/Hackathon-Sep-2022/ValueSet/LoveCodes"/>
-        <version value="1.0.1"/>
+        <version value="1.0.2"/>
         <title value="Kærlighed"/>
         <status value="active"/>
-        <date value="2026-08-19T15:48:50+02:00"/>
+        <date value="2026-10-06T07:23:01+02:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -1986,8 +1938,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:143d65c8-f2e7-462a-a286-2f9466e5a063"/>
-          <timestamp value="2026-08-19T15:49:57+02:00"/>
+          <identifier value="urn:uuid:35b52b80-a53f-4e51-86e5-1e1453059872"/>
+          <timestamp value="2026-10-06T07:24:25+02:00"/>
           <total value="3"/>
           <offset value="0"/>
           <parameter>
@@ -2008,7 +1960,7 @@
           </parameter>
           <parameter>
             <name value="used-codesystem"/>
-            <valueUri value="http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes|1.0.1"/>
+            <valueUri value="http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes|1.0.2"/>
           </parameter>
           <contains>
             <system value="http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes"/>
@@ -2035,9 +1987,9 @@
           <div xmlns="http://www.w3.org/1999/xhtml" data-fhir="generated">
             <p class="res-header-id"/>
             <p style="border: black 1px dotted; background-color: #EEEEEE; padding: 8px; margin-bottom: 8px">Expansion performed internally based on 
-              <a href="CodeSystem-MentalHealthCodes.html">codesystem Psykisk helbred koder v1.0.1 (CodeSystem)</a>
+              <a href="CodeSystem-MentalHealthCodes.html">codesystem Psykisk helbred koder v1.0.2 (CodeSystem)</a>
               <span class="copy-text-inline">
-                <button data-clipboard-text="http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes|1.0.1" title="Click to Copy URL" class="btn-copy"> </button>
+                <button data-clipboard-text="http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes|1.0.2" title="Click to Copy URL" class="btn-copy"> </button>
               </span>
             </p>
             <p>This value set contains 3 concepts</p>
@@ -2070,12 +2022,12 @@
                 <td/>
                 <td>
                   <span class="copy-text-inline">
-                    <button data-clipboard-text="{&quot;system&quot;: &quot;http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes&quot;, &quot;version&quot;: &quot;1.0.1&quot;, &quot;code&quot;: &quot;b9453f69-31a2-4a67-a453-569d7cd9691a&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button>
+                    <button data-clipboard-text="{&quot;system&quot;: &quot;http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes&quot;, &quot;version&quot;: &quot;1.0.2&quot;, &quot;code&quot;: &quot;b9453f69-31a2-4a67-a453-569d7cd9691a&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button>
                   </span>
                 </td>
                 <td>
                   <span class="copy-text-inline">
-                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes&quot;&gt;&lt;version value=&quot;1.0.1&quot;&gt;&lt;code value=&quot;b9453f69-31a2-4a67-a453-569d7cd9691a&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button>
+                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes&quot;&gt;&lt;version value=&quot;1.0.2&quot;&gt;&lt;code value=&quot;b9453f69-31a2-4a67-a453-569d7cd9691a&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button>
                   </span>
                 </td>
               </tr>
@@ -2090,12 +2042,12 @@
                 <td/>
                 <td>
                   <span class="copy-text-inline">
-                    <button data-clipboard-text="{&quot;system&quot;: &quot;http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes&quot;, &quot;version&quot;: &quot;1.0.1&quot;, &quot;code&quot;: &quot;18b6720d-8ae2-4abf-87e7-c068efb5346c&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button>
+                    <button data-clipboard-text="{&quot;system&quot;: &quot;http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes&quot;, &quot;version&quot;: &quot;1.0.2&quot;, &quot;code&quot;: &quot;18b6720d-8ae2-4abf-87e7-c068efb5346c&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button>
                   </span>
                 </td>
                 <td>
                   <span class="copy-text-inline">
-                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes&quot;&gt;&lt;version value=&quot;1.0.1&quot;&gt;&lt;code value=&quot;18b6720d-8ae2-4abf-87e7-c068efb5346c&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button>
+                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes&quot;&gt;&lt;version value=&quot;1.0.2&quot;&gt;&lt;code value=&quot;18b6720d-8ae2-4abf-87e7-c068efb5346c&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button>
                   </span>
                 </td>
               </tr>
@@ -2110,12 +2062,12 @@
                 <td/>
                 <td>
                   <span class="copy-text-inline">
-                    <button data-clipboard-text="{&quot;system&quot;: &quot;http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes&quot;, &quot;version&quot;: &quot;1.0.1&quot;, &quot;code&quot;: &quot;f78ce5be-f7d1-4f03-9eed-bd2563466abe&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button>
+                    <button data-clipboard-text="{&quot;system&quot;: &quot;http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes&quot;, &quot;version&quot;: &quot;1.0.2&quot;, &quot;code&quot;: &quot;f78ce5be-f7d1-4f03-9eed-bd2563466abe&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button>
                   </span>
                 </td>
                 <td>
                   <span class="copy-text-inline">
-                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes&quot;&gt;&lt;version value=&quot;1.0.1&quot;&gt;&lt;code value=&quot;f78ce5be-f7d1-4f03-9eed-bd2563466abe&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button>
+                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes&quot;&gt;&lt;version value=&quot;1.0.2&quot;&gt;&lt;code value=&quot;f78ce5be-f7d1-4f03-9eed-bd2563466abe&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button>
                   </span>
                 </td>
               </tr>
@@ -2123,10 +2075,10 @@
           </div>
         </text>
         <url value="http://hl7.dk/fhir/Hackathon-Sep-2022/ValueSet/MoodCodes"/>
-        <version value="1.0.1"/>
+        <version value="1.0.2"/>
         <title value="Humør"/>
         <status value="active"/>
-        <date value="2026-08-19T15:48:50+02:00"/>
+        <date value="2026-10-06T07:23:01+02:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -2135,8 +2087,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:8b397ab8-3b11-4b3e-9789-fdec4a0f925b"/>
-          <timestamp value="2026-08-19T15:49:57+02:00"/>
+          <identifier value="urn:uuid:b3db0c8c-a834-4007-87b8-1b5baa5f10a2"/>
+          <timestamp value="2026-10-06T07:24:25+02:00"/>
           <total value="3"/>
           <offset value="0"/>
           <parameter>
@@ -2157,7 +2109,7 @@
           </parameter>
           <parameter>
             <name value="used-codesystem"/>
-            <valueUri value="http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes|1.0.1"/>
+            <valueUri value="http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes|1.0.2"/>
           </parameter>
           <contains>
             <system value="http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes"/>
@@ -2184,9 +2136,9 @@
           <div xmlns="http://www.w3.org/1999/xhtml" data-fhir="generated">
             <p class="res-header-id"/>
             <p style="border: black 1px dotted; background-color: #EEEEEE; padding: 8px; margin-bottom: 8px">Expansion performed internally based on 
-              <a href="CodeSystem-MentalHealthCodes.html">codesystem Psykisk helbred koder v1.0.1 (CodeSystem)</a>
+              <a href="CodeSystem-MentalHealthCodes.html">codesystem Psykisk helbred koder v1.0.2 (CodeSystem)</a>
               <span class="copy-text-inline">
-                <button data-clipboard-text="http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes|1.0.1" title="Click to Copy URL" class="btn-copy"> </button>
+                <button data-clipboard-text="http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes|1.0.2" title="Click to Copy URL" class="btn-copy"> </button>
               </span>
             </p>
             <p>This value set contains 3 concepts</p>
@@ -2219,12 +2171,12 @@
                 <td/>
                 <td>
                   <span class="copy-text-inline">
-                    <button data-clipboard-text="{&quot;system&quot;: &quot;http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes&quot;, &quot;version&quot;: &quot;1.0.1&quot;, &quot;code&quot;: &quot;be7fa5d8-ad1f-49c4-9bce-4370c81f6ac9&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button>
+                    <button data-clipboard-text="{&quot;system&quot;: &quot;http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes&quot;, &quot;version&quot;: &quot;1.0.2&quot;, &quot;code&quot;: &quot;be7fa5d8-ad1f-49c4-9bce-4370c81f6ac9&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button>
                   </span>
                 </td>
                 <td>
                   <span class="copy-text-inline">
-                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes&quot;&gt;&lt;version value=&quot;1.0.1&quot;&gt;&lt;code value=&quot;be7fa5d8-ad1f-49c4-9bce-4370c81f6ac9&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button>
+                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes&quot;&gt;&lt;version value=&quot;1.0.2&quot;&gt;&lt;code value=&quot;be7fa5d8-ad1f-49c4-9bce-4370c81f6ac9&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button>
                   </span>
                 </td>
               </tr>
@@ -2239,12 +2191,12 @@
                 <td/>
                 <td>
                   <span class="copy-text-inline">
-                    <button data-clipboard-text="{&quot;system&quot;: &quot;http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes&quot;, &quot;version&quot;: &quot;1.0.1&quot;, &quot;code&quot;: &quot;7cffb548-c0ff-4521-9782-4d862d952885&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button>
+                    <button data-clipboard-text="{&quot;system&quot;: &quot;http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes&quot;, &quot;version&quot;: &quot;1.0.2&quot;, &quot;code&quot;: &quot;7cffb548-c0ff-4521-9782-4d862d952885&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button>
                   </span>
                 </td>
                 <td>
                   <span class="copy-text-inline">
-                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes&quot;&gt;&lt;version value=&quot;1.0.1&quot;&gt;&lt;code value=&quot;7cffb548-c0ff-4521-9782-4d862d952885&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button>
+                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes&quot;&gt;&lt;version value=&quot;1.0.2&quot;&gt;&lt;code value=&quot;7cffb548-c0ff-4521-9782-4d862d952885&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button>
                   </span>
                 </td>
               </tr>
@@ -2259,12 +2211,12 @@
                 <td/>
                 <td>
                   <span class="copy-text-inline">
-                    <button data-clipboard-text="{&quot;system&quot;: &quot;http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes&quot;, &quot;version&quot;: &quot;1.0.1&quot;, &quot;code&quot;: &quot;14293f45-25fc-48a1-b8be-918d44009e91&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button>
+                    <button data-clipboard-text="{&quot;system&quot;: &quot;http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes&quot;, &quot;version&quot;: &quot;1.0.2&quot;, &quot;code&quot;: &quot;14293f45-25fc-48a1-b8be-918d44009e91&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button>
                   </span>
                 </td>
                 <td>
                   <span class="copy-text-inline">
-                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes&quot;&gt;&lt;version value=&quot;1.0.1&quot;&gt;&lt;code value=&quot;14293f45-25fc-48a1-b8be-918d44009e91&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button>
+                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes&quot;&gt;&lt;version value=&quot;1.0.2&quot;&gt;&lt;code value=&quot;14293f45-25fc-48a1-b8be-918d44009e91&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button>
                   </span>
                 </td>
               </tr>
@@ -2272,10 +2224,10 @@
           </div>
         </text>
         <url value="http://hl7.dk/fhir/Hackathon-Sep-2022/ValueSet/PressureCodes"/>
-        <version value="1.0.1"/>
+        <version value="1.0.2"/>
         <title value="Pres"/>
         <status value="active"/>
-        <date value="2026-08-19T15:48:50+02:00"/>
+        <date value="2026-10-06T07:23:01+02:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -2284,8 +2236,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:5bce7d19-469c-41bb-85a6-720114bd3169"/>
-          <timestamp value="2026-08-19T15:49:57+02:00"/>
+          <identifier value="urn:uuid:7b6c2f62-b444-4d3b-a54a-e3d9d0859296"/>
+          <timestamp value="2026-10-06T07:24:25+02:00"/>
           <total value="3"/>
           <offset value="0"/>
           <parameter>
@@ -2306,7 +2258,7 @@
           </parameter>
           <parameter>
             <name value="used-codesystem"/>
-            <valueUri value="http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes|1.0.1"/>
+            <valueUri value="http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes|1.0.2"/>
           </parameter>
           <contains>
             <system value="http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes"/>
@@ -2333,9 +2285,9 @@
           <div xmlns="http://www.w3.org/1999/xhtml" data-fhir="generated">
             <p class="res-header-id"/>
             <p style="border: black 1px dotted; background-color: #EEEEEE; padding: 8px; margin-bottom: 8px">Expansion performed internally based on 
-              <a href="CodeSystem-MentalHealthCodes.html">codesystem Psykisk helbred koder v1.0.1 (CodeSystem)</a>
+              <a href="CodeSystem-MentalHealthCodes.html">codesystem Psykisk helbred koder v1.0.2 (CodeSystem)</a>
               <span class="copy-text-inline">
-                <button data-clipboard-text="http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes|1.0.1" title="Click to Copy URL" class="btn-copy"> </button>
+                <button data-clipboard-text="http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes|1.0.2" title="Click to Copy URL" class="btn-copy"> </button>
               </span>
             </p>
             <p>This value set contains 3 concepts</p>
@@ -2368,12 +2320,12 @@
                 <td/>
                 <td>
                   <span class="copy-text-inline">
-                    <button data-clipboard-text="{&quot;system&quot;: &quot;http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes&quot;, &quot;version&quot;: &quot;1.0.1&quot;, &quot;code&quot;: &quot;6eb62a15-8b69-4940-9276-704a0a1c0a60&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button>
+                    <button data-clipboard-text="{&quot;system&quot;: &quot;http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes&quot;, &quot;version&quot;: &quot;1.0.2&quot;, &quot;code&quot;: &quot;6eb62a15-8b69-4940-9276-704a0a1c0a60&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button>
                   </span>
                 </td>
                 <td>
                   <span class="copy-text-inline">
-                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes&quot;&gt;&lt;version value=&quot;1.0.1&quot;&gt;&lt;code value=&quot;6eb62a15-8b69-4940-9276-704a0a1c0a60&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button>
+                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes&quot;&gt;&lt;version value=&quot;1.0.2&quot;&gt;&lt;code value=&quot;6eb62a15-8b69-4940-9276-704a0a1c0a60&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button>
                   </span>
                 </td>
               </tr>
@@ -2388,12 +2340,12 @@
                 <td/>
                 <td>
                   <span class="copy-text-inline">
-                    <button data-clipboard-text="{&quot;system&quot;: &quot;http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes&quot;, &quot;version&quot;: &quot;1.0.1&quot;, &quot;code&quot;: &quot;f1898e69-7602-4e4d-9dbb-43deb9a51c2b&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button>
+                    <button data-clipboard-text="{&quot;system&quot;: &quot;http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes&quot;, &quot;version&quot;: &quot;1.0.2&quot;, &quot;code&quot;: &quot;f1898e69-7602-4e4d-9dbb-43deb9a51c2b&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button>
                   </span>
                 </td>
                 <td>
                   <span class="copy-text-inline">
-                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes&quot;&gt;&lt;version value=&quot;1.0.1&quot;&gt;&lt;code value=&quot;f1898e69-7602-4e4d-9dbb-43deb9a51c2b&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button>
+                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes&quot;&gt;&lt;version value=&quot;1.0.2&quot;&gt;&lt;code value=&quot;f1898e69-7602-4e4d-9dbb-43deb9a51c2b&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button>
                   </span>
                 </td>
               </tr>
@@ -2408,12 +2360,12 @@
                 <td/>
                 <td>
                   <span class="copy-text-inline">
-                    <button data-clipboard-text="{&quot;system&quot;: &quot;http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes&quot;, &quot;version&quot;: &quot;1.0.1&quot;, &quot;code&quot;: &quot;bd91207b-2ade-4d91-871f-8c64f32c9782&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button>
+                    <button data-clipboard-text="{&quot;system&quot;: &quot;http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes&quot;, &quot;version&quot;: &quot;1.0.2&quot;, &quot;code&quot;: &quot;bd91207b-2ade-4d91-871f-8c64f32c9782&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button>
                   </span>
                 </td>
                 <td>
                   <span class="copy-text-inline">
-                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes&quot;&gt;&lt;version value=&quot;1.0.1&quot;&gt;&lt;code value=&quot;bd91207b-2ade-4d91-871f-8c64f32c9782&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button>
+                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes&quot;&gt;&lt;version value=&quot;1.0.2&quot;&gt;&lt;code value=&quot;bd91207b-2ade-4d91-871f-8c64f32c9782&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button>
                   </span>
                 </td>
               </tr>
@@ -2421,10 +2373,10 @@
           </div>
         </text>
         <url value="http://hl7.dk/fhir/Hackathon-Sep-2022/ValueSet/WorkSchoolExpectationCodes"/>
-        <version value="1.0.1"/>
+        <version value="1.0.2"/>
         <title value="Arbejde/skole forventning"/>
         <status value="active"/>
-        <date value="2026-08-19T15:48:50+02:00"/>
+        <date value="2026-10-06T07:23:01+02:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -2433,8 +2385,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:879978af-ce9f-4fc1-a7ff-4678d2418816"/>
-          <timestamp value="2026-08-19T15:49:57+02:00"/>
+          <identifier value="urn:uuid:f71d0825-fa84-4ea8-8557-c166438c5943"/>
+          <timestamp value="2026-10-06T07:24:25+02:00"/>
           <total value="3"/>
           <offset value="0"/>
           <parameter>
@@ -2455,7 +2407,7 @@
           </parameter>
           <parameter>
             <name value="used-codesystem"/>
-            <valueUri value="http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes|1.0.1"/>
+            <valueUri value="http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes|1.0.2"/>
           </parameter>
           <contains>
             <system value="http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes"/>

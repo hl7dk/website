@@ -1,0 +1,32 @@
+{
+  "resourceType" : "ValueSet",
+  "id" : "07719743-f860-4aac-806a-57691f8fce72-45",
+  "url" : "http://hl7.org/fhir/comparison/ValueSet/07719743-f860-4aac-806a-57691f8fce72-45",
+  "name" : "IntersectionObservationCodesSCTAndObservationCodesSCT",
+  "title" : "Intersection of ObservationCodesSCT And ObservationCodesSCT",
+  "status" : "active",
+  "date" : "2026-10-06T07:21:03+02:00",
+  "jurisdiction" : [{
+    "coding" : [{
+      "system" : "urn:iso:std:iso:3166",
+      "code" : "DK",
+      "display" : "Denmark"
+    }]
+  }],
+  "compose" : {
+    "include" : [{
+      "concept" : [{
+        "code" : "68130003:704323007=385673002"
+      },
+      {
+        "code" : "68130003"
+      },
+      {
+        "code" : "68130003:719722006=415577004"
+      },
+      {
+        "code" : "248263006"
+      }]
+    }]
+  }
+}

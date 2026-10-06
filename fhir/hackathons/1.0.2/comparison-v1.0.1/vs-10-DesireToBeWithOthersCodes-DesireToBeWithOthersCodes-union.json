@@ -1,0 +1,32 @@
+{
+  "resourceType" : "ValueSet",
+  "id" : "07719743-f860-4aac-806a-57691f8fce72-29",
+  "url" : "http://hl7.org/fhir/comparison/ValueSet/07719743-f860-4aac-806a-57691f8fce72-29",
+  "name" : "UnionnullAndnull",
+  "title" : "Union of Lyst til at være sammen med andre And Lyst til at være sammen med andre",
+  "status" : "active",
+  "date" : "2026-10-06T07:21:03+02:00",
+  "jurisdiction" : [{
+    "coding" : [{
+      "system" : "urn:iso:std:iso:3166",
+      "code" : "DK",
+      "display" : "Denmark"
+    }]
+  }],
+  "compose" : {
+    "include" : [{
+      "concept" : [{
+        "code" : "bf1232a5-f7fa-470f-9b22-58e850a047a9",
+        "display" : "Jeg vil gerne være sammen med andre"
+      },
+      {
+        "code" : "48405c96-5f94-4ccf-b9ef-44579da052a8",
+        "display" : "Nogle få gange ugentligt har jeg lyst til at være sammen med andre"
+      },
+      {
+        "code" : "cbce7f88-408f-45bf-bfcf-5ea995476bb7",
+        "display" : "Jeg har aldrig lyst til at være sammen med andre"
+      }]
+    }]
+  }
+}

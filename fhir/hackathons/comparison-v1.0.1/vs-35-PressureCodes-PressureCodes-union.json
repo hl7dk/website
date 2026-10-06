@@ -1,0 +1,32 @@
+{
+  "resourceType" : "ValueSet",
+  "id" : "80af62c9-3d1c-476c-9667-5c26590978c0-47",
+  "url" : "http://hl7.org/fhir/comparison/ValueSet/80af62c9-3d1c-476c-9667-5c26590978c0-47",
+  "name" : "UnionnullAndnull",
+  "title" : "Union of Pres And Pres",
+  "status" : "active",
+  "date" : "2026-10-06T07:24:15+02:00",
+  "jurisdiction" : [{
+    "coding" : [{
+      "system" : "urn:iso:std:iso:3166",
+      "code" : "DK",
+      "display" : "Denmark"
+    }]
+  }],
+  "compose" : {
+    "include" : [{
+      "concept" : [{
+        "code" : "be7fa5d8-ad1f-49c4-9bce-4370c81f6ac9",
+        "display" : "Jeg klarer mine opgaver uden at føle mig presset"
+      },
+      {
+        "code" : "7cffb548-c0ff-4521-9782-4d862d952885",
+        "display" : "Jeg presser mig selv hele tiden for at klare mine daglige opgaver"
+      },
+      {
+        "code" : "14293f45-25fc-48a1-b8be-918d44009e91",
+        "display" : "Jeg klarer ikke mine daglige opgaver"
+      }]
+    }]
+  }
+}

@@ -1,4 +1,4 @@
-# Track 1: Agentic Patient Access - Danish Hackathon 2026 v1.0.1
+# Track 1: Agentic Patient Access - Danish Hackathon 2026 v1.0.2
 
 * [**Table of Contents**](toc.md)
 * **Track 1: Agentic Patient Access**

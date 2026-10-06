@@ -1,4 +1,4 @@
-# Psykisk helbred questionnaire - Danish Hackathon 2026 v1.0.1
+# Psykisk helbred questionnaire - Danish Hackathon 2026 v1.0.2
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:http://hl7.org/fhir/Questionnaire/MentalHealthQuestionnaire | *Version*:1.0.1 |
+| *Official URL*:http://hl7.org/fhir/Questionnaire/MentalHealthQuestionnaire | *Version*:1.0.2 |
 | Draft as of 2022-06-17 | *Computable Name*: |
 
  
@@ -23,7 +23,7 @@ Spørgeskema der undersøger psykisk helbred for børn og unge, der er i risiko 
   "resourceType" : "Questionnaire",
   "id" : "MentalHealthQuestionnaire",
   "url" : "http://hl7.org/fhir/Questionnaire/MentalHealthQuestionnaire",
-  "version" : "1.0.1",
+  "version" : "1.0.2",
   "title" : "Psykisk helbred questionnaire",
   "status" : "draft",
   "experimental" : true,
