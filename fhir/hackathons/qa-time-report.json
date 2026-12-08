@@ -1,52 +1,42 @@
 {
-  "date" : "Tue, 06 Oct, 2026 07:23:01 +0200",
+  "date" : "Tue, 08 Dec, 2026 11:10:38 +0100",
   "doco" : "For each file: start is seconds after start activity occurred. Length = milliseconds activity took",
   "files" : [{
     "name" : "/fsh-generated/resources/ImplementationGuide-hl7.fhir.dk.hackathons.json",
     "size" : 8707,
     "processes" : [{
       "activity" : "load",
-      "start" : 234,
-      "length" : 4
+      "start" : 270,
+      "length" : 3
     },
     {
       "activity" : "checkR4R4B",
-      "start" : 235,
+      "start" : 271,
       "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 235,
+      "start" : 271,
       "length" : 4
     },
     {
       "activity" : "validate",
-      "start" : 239,
-      "length" : 5024
+      "start" : 277,
+      "length" : 4971
     },
     {
       "activity" : "generate1",
-      "start" : 266,
-      "length" : 92
+      "start" : 290,
+      "length" : 45
     },
     {
       "activity" : "generate2",
-      "start" : 271,
-      "length" : 67
-    },
-    {
-      "activity" : "generateLogicals",
-      "start" : 287,
-      "length" : 1
+      "start" : 293,
+      "length" : 108
     },
     {
       "activity" : "generateValidationPack",
-      "start" : 302,
-      "length" : 2
-    },
-    {
-      "activity" : "scanExamplesForR5",
-      "start" : 316,
+      "start" : 326,
       "length" : 1
     }]
   },
@@ -55,28 +45,28 @@
     "size" : 338,
     "processes" : [{
       "activity" : "load-configure",
-      "start" : 234,
+      "start" : 271,
       "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 235,
-      "length" : 3620
+      "start" : 271,
+      "length" : 4775
     },
     {
       "activity" : "validate",
-      "start" : 265,
-      "length" : 3
+      "start" : 289,
+      "length" : 2
     },
     {
       "activity" : "generate1",
-      "start" : 266,
-      "length" : 12
+      "start" : 290,
+      "length" : 9
     },
     {
       "activity" : "generate2",
-      "start" : 271,
-      "length" : 22
+      "start" : 293,
+      "length" : 38
     }]
   },
   {
@@ -84,47 +74,57 @@
     "size" : 840,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 234,
+      "start" : 270,
+      "length" : 1
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 271,
       "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 238,
-      "length" : 2
+      "start" : 275,
+      "length" : 4
     },
     {
       "activity" : "validate",
-      "start" : 265,
-      "length" : 5
+      "start" : 289,
+      "length" : 3
     },
     {
       "activity" : "generate1",
-      "start" : 266,
-      "length" : 11
+      "start" : 291,
+      "length" : 9
     },
     {
       "activity" : "generate2",
-      "start" : 271,
-      "length" : 17
+      "start" : 293,
+      "length" : 38
     }]
   },
   {
     "name" : "fsh-generated/resources/Observation-SleepObservationExample.json",
     "size" : 829,
     "processes" : [{
+      "activity" : "generateNarratives",
+      "start" : 275,
+      "length" : 1
+    },
+    {
       "activity" : "validate",
-      "start" : 265,
-      "length" : 4
+      "start" : 289,
+      "length" : 2
     },
     {
       "activity" : "generate1",
-      "start" : 266,
-      "length" : 14
+      "start" : 291,
+      "length" : 8
     },
     {
       "activity" : "generate2",
-      "start" : 271,
-      "length" : 17
+      "start" : 293,
+      "length" : 42
     }]
   },
   {
@@ -132,57 +132,47 @@
     "size" : 1564,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 234,
-      "length" : 1
-    },
-    {
-      "activity" : "generateNarratives",
-      "start" : 238,
+      "start" : 270,
       "length" : 1
     },
     {
       "activity" : "validate",
-      "start" : 265,
-      "length" : 368
+      "start" : 289,
+      "length" : 792
     },
     {
       "activity" : "generate1",
-      "start" : 266,
-      "length" : 12
+      "start" : 291,
+      "length" : 9
     },
     {
       "activity" : "generate2",
-      "start" : 271,
-      "length" : 14
+      "start" : 293,
+      "length" : 49
     }]
   },
   {
     "name" : "fsh-generated/resources/QuestionnaireResponse-TelemedicineQuestionnaireResponseExample.json",
     "size" : 3821,
     "processes" : [{
-      "activity" : "checkR4R4B",
-      "start" : 235,
-      "length" : 1
-    },
-    {
       "activity" : "generateNarratives",
-      "start" : 238,
-      "length" : 22
+      "start" : 275,
+      "length" : 23
     },
     {
       "activity" : "validate",
-      "start" : 265,
-      "length" : 6
+      "start" : 290,
+      "length" : 8
     },
     {
       "activity" : "generate1",
-      "start" : 266,
-      "length" : 70
+      "start" : 291,
+      "length" : 14
     },
     {
       "activity" : "generate2",
-      "start" : 271,
-      "length" : 26
+      "start" : 293,
+      "length" : 50
     }]
   },
   {
@@ -190,111 +180,121 @@
     "size" : 3018,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 234,
-      "length" : 1
-    },
-    {
-      "activity" : "load",
-      "start" : 234,
+      "start" : 270,
       "length" : 2
     },
     {
+      "activity" : "load",
+      "start" : 270,
+      "length" : 3
+    },
+    {
       "activity" : "generateSnapshots",
-      "start" : 234,
-      "length" : 33
+      "start" : 270,
+      "length" : 20
     },
     {
       "activity" : "generateNarratives",
-      "start" : 238,
-      "length" : 19
+      "start" : 275,
+      "length" : 30
     },
     {
       "activity" : "validate",
-      "start" : 239,
-      "length" : 141
-    },
-    {
-      "activity" : "checkConformanceResources",
-      "start" : 244,
-      "length" : 1
+      "start" : 276,
+      "length" : 151
     },
     {
       "activity" : "scanForUsageStats",
-      "start" : 265,
-      "length" : 1
+      "start" : 289,
+      "length" : 2
     },
     {
       "activity" : "generate1",
-      "start" : 266,
-      "length" : 386
+      "start" : 291,
+      "length" : 76
     },
     {
       "activity" : "generate2",
-      "start" : 271,
-      "length" : 853
+      "start" : 293,
+      "length" : 1402
     },
     {
       "activity" : "generate2",
-      "start" : 274,
-      "length" : 231
+      "start" : 300,
+      "length" : 167
     },
     {
       "activity" : "generateValidationPack",
-      "start" : 302,
+      "start" : 326,
       "length" : 9
+    },
+    {
+      "activity" : "scanProfilesForR5",
+      "start" : 335,
+      "length" : 1
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 335,
+      "length" : 2
     }]
   },
   {
     "name" : "fsh-generated/resources/StructureDefinition-SleepObservation.json",
     "size" : 3018,
     "processes" : [{
+      "activity" : "loadResources",
+      "start" : 270,
+      "length" : 2
+    },
+    {
       "activity" : "load",
-      "start" : 234,
-      "length" : 1
+      "start" : 270,
+      "length" : 2
     },
     {
       "activity" : "generateSnapshots",
-      "start" : 234,
-      "length" : 12
+      "start" : 270,
+      "length" : 15
     },
     {
       "activity" : "generateNarratives",
-      "start" : 238,
-      "length" : 16
+      "start" : 275,
+      "length" : 11
     },
     {
       "activity" : "validate",
-      "start" : 239,
-      "length" : 89
+      "start" : 276,
+      "length" : 98
     },
     {
       "activity" : "scanForUsageStats",
-      "start" : 265,
+      "start" : 289,
       "length" : 1
     },
     {
       "activity" : "generate1",
-      "start" : 267,
-      "length" : 405
+      "start" : 291,
+      "length" : 72
     },
     {
       "activity" : "generate2",
-      "start" : 272,
-      "length" : 367
+      "start" : 295,
+      "length" : 775
     },
     {
       "activity" : "generate2",
-      "start" : 274,
-      "length" : 198
+      "start" : 300,
+      "length" : 49
     },
     {
       "activity" : "generateValidationPack",
-      "start" : 302,
-      "length" : 4
+      "start" : 326,
+      "length" : 6
     },
     {
       "activity" : "scanExamplesForR5",
-      "start" : 316,
+      "start" : 335,
       "length" : 1
     }]
   },
@@ -303,48 +303,53 @@
     "size" : 996,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 234,
+      "start" : 270,
       "length" : 1
     },
     {
       "activity" : "load",
-      "start" : 234,
+      "start" : 270,
       "length" : 1
     },
     {
       "activity" : "generateSnapshots",
-      "start" : 234,
-      "length" : 6
+      "start" : 270,
+      "length" : 10
     },
     {
       "activity" : "generateNarratives",
-      "start" : 238,
-      "length" : 3
+      "start" : 275,
+      "length" : 5
     },
     {
       "activity" : "validate",
-      "start" : 239,
-      "length" : 40
+      "start" : 277,
+      "length" : 45
     },
     {
       "activity" : "generate1",
-      "start" : 267,
-      "length" : 169
+      "start" : 291,
+      "length" : 34
     },
     {
       "activity" : "generate2",
-      "start" : 272,
-      "length" : 272
+      "start" : 296,
+      "length" : 562
     },
     {
       "activity" : "generate2",
-      "start" : 274,
-      "length" : 113
+      "start" : 300,
+      "length" : 36
     },
     {
       "activity" : "generateValidationPack",
-      "start" : 302,
-      "length" : 2
+      "start" : 326,
+      "length" : 1
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 335,
+      "length" : 1
     }]
   },
   {
@@ -352,47 +357,57 @@
     "size" : 651,
     "processes" : [{
       "activity" : "load",
-      "start" : 234,
-      "length" : 1
+      "start" : 270,
+      "length" : 2
     },
     {
       "activity" : "generateSnapshots",
-      "start" : 234,
-      "length" : 11
+      "start" : 270,
+      "length" : 16
+    },
+    {
+      "activity" : "load-configure",
+      "start" : 271,
+      "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 238,
-      "length" : 6
+      "start" : 275,
+      "length" : 10
     },
     {
       "activity" : "validate",
-      "start" : 239,
-      "length" : 106
+      "start" : 277,
+      "length" : 116
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 289,
+      "length" : 1
     },
     {
       "activity" : "generate1",
-      "start" : 267,
-      "length" : 373
+      "start" : 291,
+      "length" : 72
     },
     {
       "activity" : "generate2",
-      "start" : 272,
-      "length" : 364
+      "start" : 296,
+      "length" : 832
     },
     {
       "activity" : "generate2",
-      "start" : 274,
-      "length" : 215
+      "start" : 300,
+      "length" : 119
     },
     {
       "activity" : "generateValidationPack",
-      "start" : 302,
+      "start" : 326,
       "length" : 5
     },
     {
       "activity" : "scanExamplesForR5",
-      "start" : 316,
+      "start" : 335,
       "length" : 1
     }]
   },
@@ -400,53 +415,58 @@
     "name" : "fsh-generated/resources/StructureDefinition-TelemedicineQuestionnaire.json",
     "size" : 651,
     "processes" : [{
-      "activity" : "load",
-      "start" : 234,
+      "activity" : "loadResources",
+      "start" : 270,
       "length" : 1
     },
     {
       "activity" : "generateSnapshots",
-      "start" : 234,
-      "length" : 11
+      "start" : 270,
+      "length" : 12
     },
     {
       "activity" : "generateNarratives",
-      "start" : 238,
-      "length" : 8
+      "start" : 275,
+      "length" : 13
     },
     {
       "activity" : "validate",
-      "start" : 239,
-      "length" : 77
+      "start" : 277,
+      "length" : 90
     },
     {
       "activity" : "scanForUsageStats",
-      "start" : 265,
+      "start" : 289,
       "length" : 1
     },
     {
       "activity" : "generate1",
-      "start" : 268,
-      "length" : 323
+      "start" : 291,
+      "length" : 60
     },
     {
       "activity" : "generate2",
-      "start" : 273,
-      "length" : 306
+      "start" : 297,
+      "length" : 722
     },
     {
       "activity" : "generate2",
-      "start" : 275,
-      "length" : 178
+      "start" : 300,
+      "length" : 95
     },
     {
       "activity" : "generateValidationPack",
-      "start" : 302,
-      "length" : 3
+      "start" : 326,
+      "length" : 4
+    },
+    {
+      "activity" : "scanProfilesForR5",
+      "start" : 335,
+      "length" : 1
     },
     {
       "activity" : "scanExamplesForR5",
-      "start" : 316,
+      "start" : 335,
       "length" : 1
     }]
   },
@@ -455,101 +475,131 @@
     "size" : 2294,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 234,
+      "start" : 270,
       "length" : 1
     },
     {
       "activity" : "load",
-      "start" : 234,
-      "length" : 1
+      "start" : 270,
+      "length" : 3
     },
     {
       "activity" : "generateSnapshots",
-      "start" : 234,
-      "length" : 6
+      "start" : 270,
+      "length" : 9
     },
     {
       "activity" : "generateNarratives",
-      "start" : 238,
-      "length" : 4
+      "start" : 275,
+      "length" : 6
     },
     {
       "activity" : "validate",
-      "start" : 239,
-      "length" : 43
+      "start" : 277,
+      "length" : 65
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 289,
+      "length" : 1
     },
     {
       "activity" : "generate1",
-      "start" : 268,
-      "length" : 248
+      "start" : 291,
+      "length" : 39
     },
     {
       "activity" : "generate2",
-      "start" : 273,
-      "length" : 244
+      "start" : 298,
+      "length" : 691
     },
     {
       "activity" : "generate2",
-      "start" : 275,
-      "length" : 105
+      "start" : 300,
+      "length" : 47
     },
     {
       "activity" : "generateValidationPack",
-      "start" : 302,
-      "length" : 3
+      "start" : 326,
+      "length" : 2
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 335,
+      "length" : 1
     }]
   },
   {
     "name" : "fsh-generated/resources/ValueSet-ActivityCodes.json",
     "size" : 1067,
     "processes" : [{
+      "activity" : "loadResources",
+      "start" : 270,
+      "length" : 1
+    },
+    {
       "activity" : "load",
-      "start" : 234,
-      "length" : 2
+      "start" : 270,
+      "length" : 1
+    },
+    {
+      "activity" : "scan",
+      "start" : 271,
+      "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 238,
-      "length" : 311
+      "start" : 275,
+      "length" : 752
     },
     {
       "activity" : "validate",
-      "start" : 239,
-      "length" : 8
+      "start" : 276,
+      "length" : 7
     },
     {
       "activity" : "generate1",
-      "start" : 268,
-      "length" : 15
+      "start" : 291,
+      "length" : 9
     },
     {
       "activity" : "generate2",
-      "start" : 273,
-      "length" : 56
+      "start" : 298,
+      "length" : 141
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 326,
+      "length" : 1
     }]
   },
   {
     "name" : "fsh-generated/resources/ValueSet-ObservationCodesSCT.json",
     "size" : 670,
     "processes" : [{
+      "activity" : "load",
+      "start" : 270,
+      "length" : 1
+    },
+    {
       "activity" : "generateNarratives",
-      "start" : 239,
+      "start" : 276,
       "length" : 2
     },
     {
       "activity" : "validate",
-      "start" : 239,
-      "length" : 3
+      "start" : 276,
+      "length" : 4
     },
     {
       "activity" : "generate1",
-      "start" : 268,
-      "length" : 10
+      "start" : 291,
+      "length" : 8
     },
     {
       "activity" : "generate2",
-      "start" : 273,
-      "length" : 64
+      "start" : 299,
+      "length" : 114
     }]
   },
   {
@@ -557,37 +607,42 @@
     "size" : 1949,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 234,
+      "start" : 270,
       "length" : 1
     },
     {
       "activity" : "load",
-      "start" : 234,
+      "start" : 270,
       "length" : 2
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 271,
+      "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 239,
-      "length" : 2
+      "start" : 276,
+      "length" : 4
     },
     {
       "activity" : "validate",
-      "start" : 244,
-      "length" : 35
+      "start" : 282,
+      "length" : 19
     },
     {
       "activity" : "generate1",
-      "start" : 268,
-      "length" : 79
+      "start" : 291,
+      "length" : 13
     },
     {
       "activity" : "generate2",
-      "start" : 273,
-      "length" : 51
+      "start" : 299,
+      "length" : 91
     },
     {
       "activity" : "generateValidationPack",
-      "start" : 302,
+      "start" : 326,
       "length" : 1
     }]
   },
@@ -596,28 +651,28 @@
     "size" : 2834,
     "processes" : [{
       "activity" : "load",
-      "start" : 234,
-      "length" : 1
+      "start" : 270,
+      "length" : 2
     },
     {
       "activity" : "generateNarratives",
-      "start" : 239,
-      "length" : 1
+      "start" : 276,
+      "length" : 2
     },
     {
       "activity" : "validate",
-      "start" : 239,
-      "length" : 16
+      "start" : 276,
+      "length" : 25
     },
     {
       "activity" : "generate1",
-      "start" : 268,
-      "length" : 30
+      "start" : 291,
+      "length" : 10
     },
     {
       "activity" : "generate2",
-      "start" : 273,
-      "length" : 41
+      "start" : 299,
+      "length" : 110
     }]
   },
   {
@@ -625,33 +680,28 @@
     "size" : 929,
     "processes" : [{
       "activity" : "load",
-      "start" : 234,
-      "length" : 1
-    },
-    {
-      "activity" : "scan",
-      "start" : 235,
+      "start" : 270,
       "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 239,
+      "start" : 276,
       "length" : 2
     },
     {
       "activity" : "validate",
-      "start" : 239,
-      "length" : 4
+      "start" : 276,
+      "length" : 5
     },
     {
       "activity" : "generate1",
-      "start" : 268,
-      "length" : 14
+      "start" : 291,
+      "length" : 7
     },
     {
       "activity" : "generate2",
-      "start" : 273,
-      "length" : 47
+      "start" : 299,
+      "length" : 108
     }]
   },
   {
@@ -659,33 +709,33 @@
     "size" : 810,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 234,
+      "start" : 270,
       "length" : 1
     },
     {
       "activity" : "load",
-      "start" : 234,
+      "start" : 270,
       "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 239,
-      "length" : 1
+      "start" : 276,
+      "length" : 2
     },
     {
       "activity" : "validate",
-      "start" : 239,
-      "length" : 3
+      "start" : 276,
+      "length" : 4
     },
     {
       "activity" : "generate1",
-      "start" : 268,
-      "length" : 13
+      "start" : 291,
+      "length" : 9
     },
     {
       "activity" : "generate2",
-      "start" : 273,
-      "length" : 48
+      "start" : 299,
+      "length" : 108
     }]
   },
   {
@@ -693,154 +743,144 @@
     "size" : 803,
     "processes" : [{
       "activity" : "load",
-      "start" : 234,
+      "start" : 270,
       "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 239,
-      "length" : 1
+      "start" : 276,
+      "length" : 2
     },
     {
       "activity" : "validate",
-      "start" : 239,
-      "length" : 4
+      "start" : 276,
+      "length" : 3
     },
     {
       "activity" : "generate1",
-      "start" : 268,
-      "length" : 13
+      "start" : 291,
+      "length" : 8
     },
     {
       "activity" : "generate2",
-      "start" : 274,
-      "length" : 45
+      "start" : 299,
+      "length" : 111
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 326,
+      "length" : 1
     }]
   },
   {
     "name" : "input/vocabulary/ValueSet-LoveCodes.json",
     "size" : 776,
     "processes" : [{
-      "activity" : "load",
-      "start" : 234,
-      "length" : 1
-    },
-    {
       "activity" : "generateNarratives",
-      "start" : 239,
+      "start" : 276,
       "length" : 1
     },
     {
       "activity" : "validate",
-      "start" : 239,
+      "start" : 276,
       "length" : 3
     },
     {
       "activity" : "generate1",
-      "start" : 268,
-      "length" : 13
+      "start" : 291,
+      "length" : 9
     },
     {
       "activity" : "generate2",
-      "start" : 274,
-      "length" : 51
+      "start" : 299,
+      "length" : 119
     }]
   },
   {
     "name" : "input/vocabulary/ValueSet-MoodCodes.json",
     "size" : 789,
     "processes" : [{
-      "activity" : "load",
-      "start" : 234,
+      "activity" : "loadResources",
+      "start" : 270,
       "length" : 1
     },
     {
-      "activity" : "checkR4R4B",
-      "start" : 235,
+      "activity" : "load",
+      "start" : 270,
       "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 239,
-      "length" : 1
+      "start" : 276,
+      "length" : 2
     },
     {
       "activity" : "validate",
-      "start" : 239,
+      "start" : 276,
       "length" : 4
     },
     {
       "activity" : "generate1",
-      "start" : 268,
-      "length" : 13
+      "start" : 291,
+      "length" : 7
     },
     {
       "activity" : "generate2",
-      "start" : 274,
-      "length" : 62
+      "start" : 299,
+      "length" : 98
     }]
   },
   {
     "name" : "input/vocabulary/ValueSet-PressureCodes.json",
     "size" : 842,
     "processes" : [{
-      "activity" : "generateNarratives",
-      "start" : 239,
+      "activity" : "load",
+      "start" : 270,
       "length" : 1
     },
     {
+      "activity" : "generateNarratives",
+      "start" : 276,
+      "length" : 2
+    },
+    {
       "activity" : "validate",
-      "start" : 239,
+      "start" : 276,
       "length" : 3
     },
     {
       "activity" : "generate1",
-      "start" : 268,
-      "length" : 14
+      "start" : 291,
+      "length" : 10
     },
     {
       "activity" : "generate2",
-      "start" : 274,
-      "length" : 73
-    },
-    {
-      "activity" : "generateValidationPack",
-      "start" : 302,
-      "length" : 1
+      "start" : 299,
+      "length" : 106
     }]
   },
   {
     "name" : "input/vocabulary/ValueSet-WorkSchoolExpectationCodes.json",
     "size" : 865,
     "processes" : [{
-      "activity" : "loadResources",
-      "start" : 234,
-      "length" : 1
-    },
-    {
-      "activity" : "load",
-      "start" : 234,
-      "length" : 1
-    },
-    {
       "activity" : "generateNarratives",
-      "start" : 239,
+      "start" : 276,
       "length" : 1
     },
     {
       "activity" : "validate",
-      "start" : 239,
-      "length" : 3
+      "start" : 276,
+      "length" : 4
     },
     {
       "activity" : "generate1",
-      "start" : 268,
-      "length" : 13
+      "start" : 291,
+      "length" : 7
     },
     {
       "activity" : "generate2",
-      "start" : 274,
-      "length" : 54
+      "start" : 300,
+      "length" : 113
     }]
   },
   {
@@ -849,15 +889,20 @@
   },
   {
     "name" : "/fsh-generated/includes/menu.xml",
-    "size" : 1408
+    "size" : 1408,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 300,
+      "length" : 1
+    }]
   },
   {
     "name" : "/input/pagecontent/track-your-health-your-data.md",
-    "size" : 16145,
+    "size" : 18836,
     "processes" : [{
       "activity" : "generate2",
-      "start" : 274,
-      "length" : 1
+      "start" : 300,
+      "length" : 3
     }]
   },
   {
@@ -866,40 +911,161 @@
   },
   {
     "name" : "/input/pagecontent/track-telemedicine.md",
-    "size" : 7512
+    "size" : 7512,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 300,
+      "length" : 1
+    }]
   },
   {
     "name" : "/input/pagecontent/results.md",
-    "size" : 649
+    "size" : 5714,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 300,
+      "length" : 1
+    }]
   },
   {
     "name" : "/input/pagecontent/index.md",
-    "size" : 2864
+    "size" : 3110
   },
   {
     "name" : "/input/pagecontent/track-agentic-patient-access.md",
     "size" : 22005,
     "processes" : [{
       "activity" : "generate2",
-      "start" : 274,
-      "length" : 1
+      "start" : 300,
+      "length" : 2
     }]
   },
   {
     "name" : "/template/config",
-    "size" : 0
+    "size" : 0,
+    "processes" : [{
+      "activity" : "makeDependencies",
+      "start" : 317,
+      "length" : 1
+    }]
   },
   {
     "name" : "/template/config/_config.yml",
     "size" : 140
   },
   {
-    "name" : "/temp/pages/_includes/artifacts.xml",
-    "size" : 10965,
+    "name" : "/input/images",
+    "size" : 0
+  },
+  {
+    "name" : "/input/images/documents",
+    "size" : 0
+  },
+  {
+    "name" : "/input/images/documents/IMG_1468.jpeg",
+    "size" : 3824494,
     "processes" : [{
       "activity" : "generate2",
-      "start" : 274,
+      "start" : 300,
+      "length" : 3
+    }]
+  },
+  {
+    "name" : "/input/images/documents/IMG_1419.JPG",
+    "size" : 751270,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 300,
       "length" : 1
     }]
+  },
+  {
+    "name" : "/input/images/documents/IMG_1463.jpeg",
+    "size" : 6081160,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 300,
+      "length" : 8
+    }]
+  },
+  {
+    "name" : "/input/images/documents/Hackathon_webinar1_track3.pdf",
+    "size" : 1097446,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 300,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/images/documents/Hackathon_webinar2-track3.pdf",
+    "size" : 1565657,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 300,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/images/documents/IMG_1415.JPG",
+    "size" : 868163
+  },
+  {
+    "name" : "/input/images/documents/FullSizeRender.jpeg",
+    "size" : 1640234,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 300,
+      "length" : 2
+    }]
+  },
+  {
+    "name" : "/input/images/documents/IMG_1457.jpeg",
+    "size" : 4111212,
+    "processes" : [{
+      "activity" : "validate",
+      "start" : 282,
+      "length" : 1
+    },
+    {
+      "activity" : "generate2",
+      "start" : 300,
+      "length" : 7
+    }]
+  },
+  {
+    "name" : "/input/images/documents/IMG_1466.jpeg",
+    "size" : 3014695,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 300,
+      "length" : 2
+    }]
+  },
+  {
+    "name" : "/input/images/documents/HL7-DK-Hackathon-20261006.pdf",
+    "size" : 804307,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 300,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/images/documents/Webinar-1-Hackathon-20260922.pdf",
+    "size" : 549354
+  },
+  {
+    "name" : "/temp/pages/_includes/artifacts.xml",
+    "size" : 216,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 300,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/temp/pages/_includes/fragment-artifacts-table.html",
+    "size" : 4240
   }]
 }

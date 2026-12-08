@@ -1,20 +1,20 @@
 {
   "codeSystems" : [{
     "url" : "http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes",
-    "version" : "1.0.2",
+    "version" : "1.0.3",
     "status" : "active",
     "name" : null,
     "title" : "Psykisk helbred koder",
     "description" : "CodeSystem indeholdende valgmuligheder i forbindelse med psykisk helbred spørgeskema til hackathon 2022",
     "uses" : {
     },
-    "ValueSet-FriendshipCodes.html" : "Venskaber",
-    "ValueSet-PressureCodes.html" : "Pres",
-    "ValueSet-EnergyCodes.html" : "Oplagthed",
+    "ValueSet-MoodCodes.html" : "Humør",
     "ValueSet-LoveCodes.html" : "Kærlighed",
-    "ValueSet-DesireToBeWithOthersCodes.html" : "Lyst til at være sammen med andre",
+    "ValueSet-PressureCodes.html" : "Pres",
     "ValueSet-WorkSchoolExpectationCodes.html" : "Arbejde/skole forventning",
-    "ValueSet-MoodCodes.html" : "Humør"
+    "ValueSet-EnergyCodes.html" : "Oplagthed",
+    "ValueSet-FriendshipCodes.html" : "Venskaber",
+    "ValueSet-DesireToBeWithOthersCodes.html" : "Lyst til at være sammen med andre"
   },
   {
     "url" : "http://snomed.info/sct",
@@ -26,7 +26,7 @@
     "oids" : ["2.16.840.1.113883.6.96"],
     "uses" : {
     },
-    "ValueSet-ObservationCodesSCT.html" : "ObservationCodesSCT",
-    "ValueSet-ActivityCodes.html" : "ObservationCodes"
+    "ValueSet-ActivityCodes.html" : "ObservationCodes",
+    "ValueSet-ObservationCodesSCT.html" : "ObservationCodesSCT"
   }]
 }

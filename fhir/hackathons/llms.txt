@@ -1,54 +1,54 @@
-# hl7.fhir.dk.hackathons#1.0.2: Danish Hackathon 2026
+# hl7.fhir.dk.hackathons#1.0.3: Danish Hackathon 2026(en)
 
 ## Pages
 
-* [Home](index.md)
-* [Artifacts Summary](artifacts.md)
-* [Track 2: Telemedicine](track-telemedicine.md)
-* [Results](results.md)
-* [Track 3: Your Health, Your Data - Building the Personal Health Dataspace](track-your-health-your-data.md)
-* [Preparation](preparation.md)
-* [Track 1: Agentic Patient Access](track-agentic-patient-access.md)
+* [Home](en/index.md)
+* [Artifacts Summary](en/artifacts.md)
+* [Track 2: Telemedicine](en/track-telemedicine.md)
+* [Results](en/results.md)
+* [Track 3: Your Health, Your Data - Building the Personal Health Dataspace](en/track-your-health-your-data.md)
+* [Preparation](en/preparation.md)
+* [Track 1: Agentic Patient Access](en/track-agentic-patient-access.md)
 
 ## Resources
 
 ### CodeSystems
 
-* [Psykisk helbred koder](CodeSystem-MentalHealthCodes.md)
+* [Psykisk helbred koder](en/CodeSystem-MentalHealthCodes.md)
 
 ### ValueSets
 
-* [ObservationCodes](ValueSet-ActivityCodes.md)
-* [Lyst til at være sammen med andre](ValueSet-DesireToBeWithOthersCodes.md)
-* [Oplagthed](ValueSet-EnergyCodes.md)
-* [Venskaber](ValueSet-FriendshipCodes.md)
-* [Kærlighed](ValueSet-LoveCodes.md)
-* [Humør](ValueSet-MoodCodes.md)
-* [ObservationCodesSCT](ValueSet-ObservationCodesSCT.md)
-* [Pres](ValueSet-PressureCodes.md)
-* [Arbejde/skole forventning](ValueSet-WorkSchoolExpectationCodes.md)
+* [ObservationCodes](en/ValueSet-ActivityCodes.md)
+* [Lyst til at være sammen med andre](en/ValueSet-DesireToBeWithOthersCodes.md)
+* [Oplagthed](en/ValueSet-EnergyCodes.md)
+* [Venskaber](en/ValueSet-FriendshipCodes.md)
+* [Kærlighed](en/ValueSet-LoveCodes.md)
+* [Humør](en/ValueSet-MoodCodes.md)
+* [ObservationCodesSCT](en/ValueSet-ObservationCodesSCT.md)
+* [Pres](en/ValueSet-PressureCodes.md)
+* [Arbejde/skole forventning](en/ValueSet-WorkSchoolExpectationCodes.md)
 
 ### Resource Profiles
 
-* [PhysicalActivityObservation](StructureDefinition-PhysicalActivityObservation.md)
-* [SleepObservation](StructureDefinition-SleepObservation.md)
-* [TelemedicineEpisodeOfCare](StructureDefinition-TelemedicineEpisodeOfCare.md)
-* [TelemedicinePatient](StructureDefinition-TelemedicinePatient.md)
-* [TelemedicineQuestionnaire](StructureDefinition-TelemedicineQuestionnaire.md)
-* [TelemedicineQuestionnaireResponse](StructureDefinition-TelemedicineQuestionnaireResponse.md)
+* [PhysicalActivityObservation](en/StructureDefinition-PhysicalActivityObservation.md)
+* [SleepObservation](en/StructureDefinition-SleepObservation.md)
+* [TelemedicineEpisodeOfCare](en/StructureDefinition-TelemedicineEpisodeOfCare.md)
+* [TelemedicinePatient](en/StructureDefinition-TelemedicinePatient.md)
+* [TelemedicineQuestionnaire](en/StructureDefinition-TelemedicineQuestionnaire.md)
+* [TelemedicineQuestionnaireResponse](en/StructureDefinition-TelemedicineQuestionnaireResponse.md)
 
 ### ImplementationGuides
 
-* [Danish Hackathon 2026](index.md)
+* [Danish Hackathon 2026](en/ImplementationGuide-hl7.fhir.dk.hackathons.md)
 
 ### Questionnaires
 
-* [Psykisk helbred questionnaire](Questionnaire-MentalHealthQuestionnaire.md)
+* [Psykisk helbred questionnaire](en/Questionnaire-MentalHealthQuestionnaire.md)
 
 ### Examples
 
-* [EpisodeOfCareExample (EpisodeOfCare)](EpisodeOfCare-EpisodeOfCareExample.md)
-* [PhysicalActivityObservationExample (Observation)](Observation-PhysicalActivityObservationExample.md)
-* [SleepObservationExample (Observation)](Observation-SleepObservationExample.md)
-* [PatientExample (Patient)](Patient-PatientExample.md)
-* [TelemedicineQuestionnaireResponseExample (QuestionnaireResponse)](QuestionnaireResponse-TelemedicineQuestionnaireResponseExample.md)
+* [EpisodeOfCareExample (EpisodeOfCare)](en/EpisodeOfCare-EpisodeOfCareExample.md)
+* [PhysicalActivityObservationExample (Observation)](en/Observation-PhysicalActivityObservationExample.md)
+* [SleepObservationExample (Observation)](en/Observation-SleepObservationExample.md)
+* [PatientExample (Patient)](en/Patient-PatientExample.md)
+* [TelemedicineQuestionnaireResponseExample (QuestionnaireResponse)](en/QuestionnaireResponse-TelemedicineQuestionnaireResponseExample.md)

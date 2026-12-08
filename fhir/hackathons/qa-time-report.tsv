@@ -1,35 +1,49 @@
-Source File	Size	loadResources	load	generateSnapshots	load-configure	scan	loadDepInfo	loadInfo	checkR4R4B	generateNarratives	validate	loadLists	checkConformanceResources	checkConformanceResources2	checkConformanceResources3	generateLogicalMaps	validateExpressions	scanForUsageStats	checkURLsUnique	processProvenanceDetails	generate1	generate2	responsesForQuestionnaire	generateLogicals	makeDependencies	generateExampleZip	generateValidationPack	scanProfilesForR5	scanExamplesForR5
-/fsh-generated/resources/ImplementationGuide-hl7.fhir.dk.hackathons.json	8707	-	0	0	0	0	0	0	1	4	0	0	0	0	0	0	0	0	0	0	92	67	0	1	0	0	2	0	1
-fsh-generated/resources/EpisodeOfCare-EpisodeOfCareExample.json	338	0	0	0	1	0	0	0	0	3620	0	0	0	0	0	0	0	0	0	0	12	22	0	0	0	0	0	0	0
-fsh-generated/resources/Observation-PhysicalActivityObservationExample.json	840	1	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	11	17	0	0	0	0	0	0	0
-fsh-generated/resources/Observation-SleepObservationExample.json	829	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	14	17	0	0	0	0	0	0	0
-fsh-generated/resources/Patient-PatientExample.json	1564	1	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	12	14	0	0	0	0	0	0	0
-fsh-generated/resources/QuestionnaireResponse-TelemedicineQuestionnaireResponseExample.json	3821	0	0	0	0	0	0	0	1	22	0	0	0	0	0	0	0	0	0	0	70	26	0	0	0	0	0	0	0
-fsh-generated/resources/StructureDefinition-PhysicalActivityObservation.json	3018	1	0	33	0	0	0	0	0	19	0	0	1	0	0	0	0	1	0	0	386	853	0	0	0	0	9	0	0
-fsh-generated/resources/StructureDefinition-SleepObservation.json	3018	0	0	12	0	0	0	0	0	16	0	0	0	0	0	0	0	1	0	0	405	367	0	0	0	0	4	0	1
-fsh-generated/resources/StructureDefinition-TelemedicineEpisodeOfCare.json	996	1	0	6	0	0	0	0	0	3	0	0	0	0	0	0	0	0	0	0	169	272	0	0	0	0	2	0	0
-fsh-generated/resources/StructureDefinition-TelemedicinePatient.json	651	0	0	11	0	0	0	0	0	6	0	0	0	0	0	0	0	0	0	0	373	364	0	0	0	0	5	0	1
-fsh-generated/resources/StructureDefinition-TelemedicineQuestionnaire.json	651	0	0	11	0	0	0	0	0	8	0	0	0	0	0	0	0	1	0	0	323	306	0	0	0	0	3	0	1
-fsh-generated/resources/StructureDefinition-TelemedicineQuestionnaireResponse.json	2294	1	0	6	0	0	0	0	0	4	0	0	0	0	0	0	0	0	0	0	248	244	0	0	0	0	3	0	0
-fsh-generated/resources/ValueSet-ActivityCodes.json	1067	0	0	0	0	0	0	0	0	311	0	0	0	0	0	0	0	0	0	0	15	56	0	0	0	0	0	0	0
-fsh-generated/resources/ValueSet-ObservationCodesSCT.json	670	0	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	10	64	0	0	0	0	0	0	0
-input/profiles/MentalHealthQuestionnaire.json	1949	1	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	79	51	0	0	0	0	1	0	0
-input/vocabulary/CodeSystem-MentalHealthCodes.json	2834	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	30	41	0	0	0	0	0	0	0
-input/vocabulary/ValueSet-DesireToBeWithOthersCodes.json	929	0	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	14	47	0	0	0	0	0	0	0
-input/vocabulary/ValueSet-EnergyCodes.json	810	1	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	13	48	0	0	0	0	0	0	0
-input/vocabulary/ValueSet-FriendshipCodes.json	803	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	13	45	0	0	0	0	0	0	0
-input/vocabulary/ValueSet-LoveCodes.json	776	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	13	51	0	0	0	0	0	0	0
-input/vocabulary/ValueSet-MoodCodes.json	789	0	0	0	0	0	0	0	1	1	0	0	0	0	0	0	0	0	0	0	13	62	0	0	0	0	0	0	0
-input/vocabulary/ValueSet-PressureCodes.json	842	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	14	73	0	0	0	0	1	0	0
-input/vocabulary/ValueSet-WorkSchoolExpectationCodes.json	865	1	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	13	54	0	0	0	0	0	0	0
-/fsh-generated/includes/fsh-link-references.md	1429	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
-/fsh-generated/includes/menu.xml	1408	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
-/input/pagecontent/track-your-health-your-data.md	16145	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0
-/input/pagecontent/preparation.md	1283	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
-/input/pagecontent/track-telemedicine.md	7512	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
-/input/pagecontent/results.md	649	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
-/input/pagecontent/index.md	2864	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
-/input/pagecontent/track-agentic-patient-access.md	22005	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0
-/template/config	0	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
-/template/config/_config.yml	140	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
-/temp/pages/_includes/artifacts.xml	10965	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	1	0	0	0	0	0	0	0
+Source File	Size	loadResources	load	generateSnapshots	load-configure	scan	loadDepInfo	loadInfo	checkR4R4B	generateNarratives	validate	loadLists	checkConformanceResources	checkConformanceResources2	checkConformanceResources3	generateLogicalMaps	validateExpressions	scanForUsageStats	checkURLsUnique	processProvenanceDetails	translate	generate1	generate2	responsesForQuestionnaire	generateLogicals	makeDependencies	generateExampleZip	generateValidationPack	scanProfilesForR5	scanExamplesForR5
+/fsh-generated/resources/ImplementationGuide-hl7.fhir.dk.hackathons.json	8707	-	0	0	0	0	0	0	1	4	0	0	0	0	0	0	0	0	0	0	0	45	108	0	0	0	0	1	0	0
+fsh-generated/resources/EpisodeOfCare-EpisodeOfCareExample.json	338	0	0	0	1	0	0	0	0	4775	0	0	0	0	0	0	0	0	0	0	0	9	38	0	0	0	0	0	0	0
+fsh-generated/resources/Observation-PhysicalActivityObservationExample.json	840	1	0	0	0	0	0	0	1	4	0	0	0	0	0	0	0	0	0	0	0	9	38	0	0	0	0	0	0	0
+fsh-generated/resources/Observation-SleepObservationExample.json	829	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	8	42	0	0	0	0	0	0	0
+fsh-generated/resources/Patient-PatientExample.json	1564	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	9	49	0	0	0	0	0	0	0
+fsh-generated/resources/QuestionnaireResponse-TelemedicineQuestionnaireResponseExample.json	3821	0	0	0	0	0	0	0	0	23	0	0	0	0	0	0	0	0	0	0	0	14	50	0	0	0	0	0	0	0
+fsh-generated/resources/StructureDefinition-PhysicalActivityObservation.json	3018	2	0	20	0	0	0	0	0	30	0	0	0	0	0	0	0	2	0	0	0	76	1402	0	0	0	0	9	1	2
+fsh-generated/resources/StructureDefinition-SleepObservation.json	3018	2	0	15	0	0	0	0	0	11	0	0	0	0	0	0	0	1	0	0	0	72	775	0	0	0	0	6	0	1
+fsh-generated/resources/StructureDefinition-TelemedicineEpisodeOfCare.json	996	1	0	10	0	0	0	0	0	5	0	0	0	0	0	0	0	0	0	0	0	34	562	0	0	0	0	1	0	1
+fsh-generated/resources/StructureDefinition-TelemedicinePatient.json	651	0	0	16	1	0	0	0	0	10	0	0	0	0	0	0	0	1	0	0	0	72	832	0	0	0	0	5	0	1
+fsh-generated/resources/StructureDefinition-TelemedicineQuestionnaire.json	651	1	0	12	0	0	0	0	0	13	0	0	0	0	0	0	0	1	0	0	0	60	722	0	0	0	0	4	1	1
+fsh-generated/resources/StructureDefinition-TelemedicineQuestionnaireResponse.json	2294	1	0	9	0	0	0	0	0	6	0	0	0	0	0	0	0	1	0	0	0	39	691	0	0	0	0	2	0	1
+fsh-generated/resources/ValueSet-ActivityCodes.json	1067	1	0	0	0	0	0	0	0	752	0	0	0	0	0	0	0	0	0	0	0	9	141	0	0	0	0	1	0	0
+fsh-generated/resources/ValueSet-ObservationCodesSCT.json	670	0	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	8	114	0	0	0	0	0	0	0
+input/profiles/MentalHealthQuestionnaire.json	1949	1	0	0	0	0	0	0	1	4	0	0	0	0	0	0	0	0	0	0	0	13	91	0	0	0	0	1	0	0
+input/vocabulary/CodeSystem-MentalHealthCodes.json	2834	0	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	10	110	0	0	0	0	0	0	0
+input/vocabulary/ValueSet-DesireToBeWithOthersCodes.json	929	0	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	7	108	0	0	0	0	0	0	0
+input/vocabulary/ValueSet-EnergyCodes.json	810	1	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	9	108	0	0	0	0	0	0	0
+input/vocabulary/ValueSet-FriendshipCodes.json	803	0	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	8	111	0	0	0	0	1	0	0
+input/vocabulary/ValueSet-LoveCodes.json	776	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	9	119	0	0	0	0	0	0	0
+input/vocabulary/ValueSet-MoodCodes.json	789	1	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	7	98	0	0	0	0	0	0	0
+input/vocabulary/ValueSet-PressureCodes.json	842	0	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	10	106	0	0	0	0	0	0	0
+input/vocabulary/ValueSet-WorkSchoolExpectationCodes.json	865	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	7	113	0	0	0	0	0	0	0
+/fsh-generated/includes/fsh-link-references.md	1429	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+/fsh-generated/includes/menu.xml	1408	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0
+/input/pagecontent/track-your-health-your-data.md	18836	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	3	0	0	0	0	0	0	0
+/input/pagecontent/preparation.md	1283	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+/input/pagecontent/track-telemedicine.md	7512	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0
+/input/pagecontent/results.md	5714	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0
+/input/pagecontent/index.md	3110	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+/input/pagecontent/track-agentic-patient-access.md	22005	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0
+/template/config	0	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0
+/template/config/_config.yml	140	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+/input/images	0	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+/input/images/documents	0	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+/input/images/documents/IMG_1468.jpeg	3824494	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	3	0	0	0	0	0	0	0
+/input/images/documents/IMG_1419.JPG	751270	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0
+/input/images/documents/IMG_1463.jpeg	6081160	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	8	0	0	0	0	0	0	0
+/input/images/documents/Hackathon_webinar1_track3.pdf	1097446	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0
+/input/images/documents/Hackathon_webinar2-track3.pdf	1565657	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0
+/input/images/documents/IMG_1415.JPG	868163	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+/input/images/documents/FullSizeRender.jpeg	1640234	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0
+/input/images/documents/IMG_1457.jpeg	4111212	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	7	0	0	0	0	0	0	0
+/input/images/documents/IMG_1466.jpeg	3014695	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0
+/input/images/documents/HL7-DK-Hackathon-20261006.pdf	804307	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0
+/input/images/documents/Webinar-1-Hackathon-20260922.pdf	549354	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+/temp/pages/_includes/artifacts.xml	216	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	1	0	0	0	0	0	0	0
+/temp/pages/_includes/fragment-artifacts-table.html	4240	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	0	0	0	0	0	0	0	0

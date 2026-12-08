@@ -1,0 +1,149 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<http://hl7.dk/fhir/hackathons/QuestionnaireResponse/TelemedicineQuestionnaireResponseExample> a fhir:QuestionnaireResponse ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "TelemedicineQuestionnaireResponseExample"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "http://hl7.dk/fhir/hackathons/StructureDefinition/TelemedicineQuestionnaireResponse" ;
+       fhir:index -1 ;
+       fhir:link <http://hl7.dk/fhir/hackathons/StructureDefinition/TelemedicineQuestionnaireResponse>
+     ]
+  ] ;
+  fhir:Resource.language [ fhir:value "en"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: QuestionnaireResponse TelemedicineQuestionnaireResponseExample</b></p><a name=\"TelemedicineQuestionnaireResponseExample\"> </a><a name=\"hcTelemedicineQuestionnaireResponseExample\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-TelemedicineQuestionnaireResponse.html\">TelemedicineQuestionnaireResponse</a></p></div><table border=\"1\" cellpadding=\"0\" cellspacing=\"0\" class=\"xhtTableBorder1\"><tr class=\"xhtRowBorder2\"><th scope=\"col\" style=\"\" class=\"hierarchy xhtCellBorder1\"><a href=\"https://hl7.org/fhir/R4/formats.html#table\" title=\"The linkID for the item\">LinkID</a></th><th scope=\"col\" style=\"\" class=\"hierarchy xhtCellBorder1\"><a href=\"https://hl7.org/fhir/R4/formats.html#table\" title=\"Text for the item\">Text</a></th><th scope=\"col\" style=\"\" class=\"hierarchy xhtCellBorder1\"><a href=\"https://hl7.org/fhir/R4/formats.html#table\" title=\"Minimum and Maximum # of times the item can appear in the instance\">Definition</a></th><th scope=\"col\" style=\"\" class=\"hierarchy xhtCellBorder1\"><a href=\"https://hl7.org/fhir/R4/formats.html#table\" title=\"The type of the item\">Answer</a><span style=\"float: right\"><a href=\"https://hl7.org/fhir/R4/formats.html#table\" title=\"Legend for this format\"><img src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAABmJLR0QA/wD/AP+gvaeTAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAB3RJTUUH3goXBCwdPqAP0wAAAldJREFUOMuNk0tIlFEYhp9z/vE2jHkhxXA0zJCMitrUQlq4lnSltEqCFhFG2MJFhIvIFpkEWaTQqjaWZRkp0g26URZkTpbaaOJkDqk10szoODP//7XIMUe0elcfnPd9zsfLOYplGrpRwZaqTtw3K7PtGem7Q6FoidbGgqHVy/HRb669R+56zx7eRV1L31JGxYbBtjKK93cxeqfyQHbehkZbUkK20goELEuIzEd+dHS+qz/Y8PTSif0FnGkbiwcAjHaU1+QWOptFiyCLp/LnKptpqIuXHx6rbR26kJcBX3yLgBfnd7CxwJmflpP2wUg0HIAoUUpZBmKzELGWcN8nAr6Gpu7tLU/CkwAaoKTWRSQyt89Q8w6J+oVQkKnBoblH7V0PPvUOvDYXfopE/SJmALsxnVm6LbkotrUtNowMeIrVrBcBpaMmdS0j9df7abpSuy7HWehwJdt1lhVwi/J58U5beXGAF6c3UXLycw1wdFklArBn87xdh0ZsZtArghBdAA3+OEDVubG4UEzP6x1FOWneHh2VDAHBAt80IbdXDcesNoCvs3E5AFyNSU5nbrDPZpcUEQQTFZiEVx+51fxMhhyJEAgvlriadIJZZksRuwBYMOPBbO3hePVVqgEJhFeUuFLhIPkRP6BQLIBrmMenujm/3g4zc398awIe90Zb5A1vREALqneMcYgP/xVQWlG+Ncu5vgwwlaUNx+3799rfe96u9K0JSDXcOzOTJg4B6IgmXfsygc7/Bvg9g9E58/cDVmGIBOP/zT8Bz1zqWqpbXIsd0O9hajXfL6u4BaOS6SeWAAAAAElFTkSuQmCC\" alt=\"doco\" style=\"background-color: inherit\"/></a></span></th></tr><tr class=\"xhtRowBorder1 xhtRowEven\"><td style=\"background-image: url(tbl_bck1.png)\" class=\"hierarchy xhtCellBorder1 xhtCellNoWrap\"><img src=\"tbl_spacer.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"icon_q_root.gif\" alt=\"\" style=\"background-color: white; background-color: inherit\" title=\"QuestionnaireResponseRoot\" class=\"hierarchy\"/> TelemedicineQuestionnaireResponseExample</td><td style=\"\" class=\"hierarchy xhtCellBorder1\"></td><td style=\"\" class=\"hierarchy xhtCellBorder1\"></td><td style=\"\" class=\"hierarchy xhtCellBorder1\">Questionnaire:<a href=\"Questionnaire-MentalHealthQuestionnaire.html\">Psykisk helbred questionnaire</a></td></tr>#xD;\n<tr class=\"xhtRowBorder1 xhtRowOdd\"><td style=\"background-image: url(tbl_bck11.png)\" class=\"hierarchy xhtCellBorder1 xhtCellNoWrap\"><img src=\"tbl_spacer.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_vjoin.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"icon-q-group.png\" alt=\"\" style=\"background-color: #F7F7F7; background-color: inherit\" title=\"Group\" class=\"hierarchy\"/> <span style=\"position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0\" class=\"sr-only\">TelemedicineQuestionnaireResponseExample / </span>1</td><td style=\"\" class=\"hierarchy xhtCellBorder1\"></td><td style=\"\" class=\"hierarchy xhtCellBorder1\"/><td style=\"\" class=\"hierarchy xhtCellBorder1\"/></tr>#xD;\n<tr class=\"xhtRowBorder1 xhtRowEven\"><td style=\"background-image: url(tbl_bck110.png)\" class=\"hierarchy xhtCellBorder1 xhtCellNoWrap\"><img src=\"tbl_spacer.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_vline.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_vjoin.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"icon-q-string.png\" alt=\"\" style=\"background-color: white; background-color: inherit\" title=\"Item\" class=\"hierarchy\"/> <span style=\"position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0\" class=\"sr-only\">TelemedicineQuestionnaireResponseExample / 1 / </span>1.1</td><td style=\"\" class=\"hierarchy xhtCellBorder1\">Venskaber</td><td style=\"\" class=\"hierarchy xhtCellBorder1\"/><td style=\"\" class=\"hierarchy xhtCellBorder1\"><span><span><a href=\"CodeSystem-MentalHealthCodes.html#MentalHealthCodes-60e95414-b97d-4197-af85-d5efc5628e86\">Psykisk helbred koder: 60e95414-b97d-4197-af85-d5efc5628e86</a> (Jeg føler mig tæt på mine venner)</span></span></td></tr>#xD;\n<tr class=\"xhtRowBorder1 xhtRowOdd\"><td style=\"background-image: url(tbl_bck110.png)\" class=\"hierarchy xhtCellBorder1 xhtCellNoWrap\"><img src=\"tbl_spacer.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_vline.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_vjoin.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"icon-q-string.png\" alt=\"\" style=\"background-color: #F7F7F7; background-color: inherit\" title=\"Item\" class=\"hierarchy\"/> <span style=\"position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0\" class=\"sr-only\">TelemedicineQuestionnaireResponseExample / 1 / </span>1.2</td><td style=\"\" class=\"hierarchy xhtCellBorder1\">Lyst til at være sammen med andre</td><td style=\"\" class=\"hierarchy xhtCellBorder1\"/><td style=\"\" class=\"hierarchy xhtCellBorder1\"><span><span><a href=\"CodeSystem-MentalHealthCodes.html#MentalHealthCodes-48405c96-5f94-4ccf-b9ef-44579da052a8\">Psykisk helbred koder: 48405c96-5f94-4ccf-b9ef-44579da052a8</a> (Nogle få gange ugentligt har jeg lyst til at være sammen med andre)</span></span></td></tr>#xD;\n<tr class=\"xhtRowBorder1 xhtRowEven\"><td style=\"background-image: url(tbl_bck100.png)\" class=\"hierarchy xhtCellBorder1 xhtCellNoWrap\"><img src=\"tbl_spacer.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_vline.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_vjoin_end.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"icon-q-string.png\" alt=\"\" style=\"background-color: white; background-color: inherit\" title=\"Item\" class=\"hierarchy\"/> <span style=\"position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0\" class=\"sr-only\">TelemedicineQuestionnaireResponseExample / 1 / </span>1.3</td><td style=\"\" class=\"hierarchy xhtCellBorder1\">Kærlighed</td><td style=\"\" class=\"hierarchy xhtCellBorder1\"/><td style=\"\" class=\"hierarchy xhtCellBorder1\"><span><span><a href=\"CodeSystem-MentalHealthCodes.html#MentalHealthCodes-1a705260-cf44-4dd8-83fb-994baf656a6a\">Psykisk helbred koder: 1a705260-cf44-4dd8-83fb-994baf656a6a</a> (Jeg føler mig ikke elsket)</span></span></td></tr>#xD;\n<tr class=\"xhtRowBorder1 xhtRowOdd\"><td style=\"background-image: url(tbl_bck11.png)\" class=\"hierarchy xhtCellBorder1 xhtCellNoWrap\"><img src=\"tbl_spacer.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_vjoin.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"icon-q-group.png\" alt=\"\" style=\"background-color: #F7F7F7; background-color: inherit\" title=\"Group\" class=\"hierarchy\"/> <span style=\"position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0\" class=\"sr-only\">TelemedicineQuestionnaireResponseExample / </span>2</td><td style=\"\" class=\"hierarchy xhtCellBorder1\"></td><td style=\"\" class=\"hierarchy xhtCellBorder1\"/><td style=\"\" class=\"hierarchy xhtCellBorder1\"/></tr>#xD;\n<tr class=\"xhtRowBorder1 xhtRowEven\"><td style=\"background-image: url(tbl_bck110.png)\" class=\"hierarchy xhtCellBorder1 xhtCellNoWrap\"><img src=\"tbl_spacer.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_vline.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_vjoin.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"icon-q-string.png\" alt=\"\" style=\"background-color: white; background-color: inherit\" title=\"Item\" class=\"hierarchy\"/> <span style=\"position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0\" class=\"sr-only\">TelemedicineQuestionnaireResponseExample / 2 / </span>2.1</td><td style=\"\" class=\"hierarchy xhtCellBorder1\">Arbejde/skole forventning</td><td style=\"\" class=\"hierarchy xhtCellBorder1\"/><td style=\"\" class=\"hierarchy xhtCellBorder1\"><span><span><a href=\"CodeSystem-MentalHealthCodes.html#MentalHealthCodes-6eb62a15-8b69-4940-9276-704a0a1c0a60\">Psykisk helbred koder: 6eb62a15-8b69-4940-9276-704a0a1c0a60</a> (Jeg gør det, der forventes)</span></span></td></tr>#xD;\n<tr class=\"xhtRowBorder1 xhtRowOdd\"><td style=\"background-image: url(tbl_bck100.png)\" class=\"hierarchy xhtCellBorder1 xhtCellNoWrap\"><img src=\"tbl_spacer.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_vline.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_vjoin_end.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"icon-q-string.png\" alt=\"\" style=\"background-color: #F7F7F7; background-color: inherit\" title=\"Item\" class=\"hierarchy\"/> <span style=\"position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0\" class=\"sr-only\">TelemedicineQuestionnaireResponseExample / 2 / </span>2.2</td><td style=\"\" class=\"hierarchy xhtCellBorder1\">Pres</td><td style=\"\" class=\"hierarchy xhtCellBorder1\"/><td style=\"\" class=\"hierarchy xhtCellBorder1\"><span><span><a href=\"CodeSystem-MentalHealthCodes.html#MentalHealthCodes-14293f45-25fc-48a1-b8be-918d44009e91\">Psykisk helbred koder: 14293f45-25fc-48a1-b8be-918d44009e91</a> (Jeg klarer ikke mine daglige opgaver)</span></span></td></tr>#xD;\n<tr class=\"xhtRowBorder1 xhtRowEven\"><td style=\"background-image: url(tbl_bck01.png)\" class=\"hierarchy xhtCellBorder1 xhtCellNoWrap\"><img src=\"tbl_spacer.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_vjoin_end.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"icon-q-group.png\" alt=\"\" style=\"background-color: white; background-color: inherit\" title=\"Group\" class=\"hierarchy\"/> <span style=\"position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0\" class=\"sr-only\">TelemedicineQuestionnaireResponseExample / </span>3</td><td style=\"\" class=\"hierarchy xhtCellBorder1\"></td><td style=\"\" class=\"hierarchy xhtCellBorder1\"/><td style=\"\" class=\"hierarchy xhtCellBorder1\"/></tr>#xD;\n<tr class=\"xhtRowBorder1 xhtRowOdd\"><td style=\"background-image: url(tbl_bck010.png)\" class=\"hierarchy xhtCellBorder1 xhtCellNoWrap\"><img src=\"tbl_spacer.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_blank.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_vjoin.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"icon-q-string.png\" alt=\"\" style=\"background-color: #F7F7F7; background-color: inherit\" title=\"Item\" class=\"hierarchy\"/> <span style=\"position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0\" class=\"sr-only\">TelemedicineQuestionnaireResponseExample / 3 / </span>3.1</td><td style=\"\" class=\"hierarchy xhtCellBorder1\">Oplagthed</td><td style=\"\" class=\"hierarchy xhtCellBorder1\"/><td style=\"\" class=\"hierarchy xhtCellBorder1\"><span><span><a href=\"CodeSystem-MentalHealthCodes.html#MentalHealthCodes-a5341a86-677d-4d53-84a1-498dc1a4ed42\">Psykisk helbred koder: a5341a86-677d-4d53-84a1-498dc1a4ed42</a> (Jeg føler mig klar og frisk de fleste dage)</span></span></td></tr>#xD;\n<tr class=\"xhtRowBorder1 xhtRowEven\"><td style=\"background-image: url(tbl_bck000.png)\" class=\"hierarchy xhtCellBorder1 xhtCellNoWrap\"><img src=\"tbl_spacer.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_blank.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_vjoin_end.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"icon-q-string.png\" alt=\"\" style=\"background-color: white; background-color: inherit\" title=\"Item\" class=\"hierarchy\"/> <span style=\"position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0\" class=\"sr-only\">TelemedicineQuestionnaireResponseExample / 3 / </span>3.2</td><td style=\"\" class=\"hierarchy xhtCellBorder1\">Humør</td><td style=\"\" class=\"hierarchy xhtCellBorder1\"/><td style=\"\" class=\"hierarchy xhtCellBorder1\"><span><span><a href=\"CodeSystem-MentalHealthCodes.html#MentalHealthCodes-b9453f69-31a2-4a67-a453-569d7cd9691a\">Psykisk helbred koder: b9453f69-31a2-4a67-a453-569d7cd9691a</a> (Jeg er glad)</span></span></td></tr>#xD;\n<tr><td colspan=\"4\" class=\"hierarchy\"><br/><a href=\"https://hl7.org/fhir/R4/formats.html#table\" title=\"Legend for this format\"><img src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAABmJLR0QA/wD/AP+gvaeTAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAB3RJTUUH3goXBCwdPqAP0wAAAldJREFUOMuNk0tIlFEYhp9z/vE2jHkhxXA0zJCMitrUQlq4lnSltEqCFhFG2MJFhIvIFpkEWaTQqjaWZRkp0g26URZkTpbaaOJkDqk10szoODP//7XIMUe0elcfnPd9zsfLOYplGrpRwZaqTtw3K7PtGem7Q6FoidbGgqHVy/HRb669R+56zx7eRV1L31JGxYbBtjKK93cxeqfyQHbehkZbUkK20goELEuIzEd+dHS+qz/Y8PTSif0FnGkbiwcAjHaU1+QWOptFiyCLp/LnKptpqIuXHx6rbR26kJcBX3yLgBfnd7CxwJmflpP2wUg0HIAoUUpZBmKzELGWcN8nAr6Gpu7tLU/CkwAaoKTWRSQyt89Q8w6J+oVQkKnBoblH7V0PPvUOvDYXfopE/SJmALsxnVm6LbkotrUtNowMeIrVrBcBpaMmdS0j9df7abpSuy7HWehwJdt1lhVwi/J58U5beXGAF6c3UXLycw1wdFklArBn87xdh0ZsZtArghBdAA3+OEDVubG4UEzP6x1FOWneHh2VDAHBAt80IbdXDcesNoCvs3E5AFyNSU5nbrDPZpcUEQQTFZiEVx+51fxMhhyJEAgvlriadIJZZksRuwBYMOPBbO3hePVVqgEJhFeUuFLhIPkRP6BQLIBrmMenujm/3g4zc398awIe90Zb5A1vREALqneMcYgP/xVQWlG+Ncu5vgwwlaUNx+3799rfe96u9K0JSDXcOzOTJg4B6IgmXfsygc7/Bvg9g9E58/cDVmGIBOP/zT8Bz1zqWqpbXIsd0O9hajXfL6u4BaOS6SeWAAAAAElFTkSuQmCC\" alt=\"doco\" style=\"background-color: inherit\"/> Documentation for this format</a></td></tr></table></div>"
+  ] ;
+  fhir:DomainResource.extension [
+     fhir:index -1 ;
+     fhir:Extension.url [ fhir:value "http://hl7.org/fhir/StructureDefinition/workflow-episodeOfCare" ] ;
+     fhir:Extension.valueReference [
+       fhir:link <http://hl7.dk/fhir/hackathons/EpisodeOfCare/EpisodeOfCareExample> ;
+       fhir:Reference.reference [ fhir:value "EpisodeOfCare/EpisodeOfCareExample" ]
+     ]
+  ] ;
+  fhir:QuestionnaireResponse.questionnaire [
+     fhir:value "http://hl7.org/fhir/Questionnaire/MentalHealthQuestionnaire" ;
+     fhir:link <http://hl7.org/fhir/Questionnaire/MentalHealthQuestionnaire>
+  ] ;
+  fhir:QuestionnaireResponse.status [ fhir:value "completed"] ;
+  fhir:QuestionnaireResponse.subject [
+     fhir:link <http://hl7.dk/fhir/hackathons/Patient/PatientExample> ;
+     fhir:Reference.reference [ fhir:value "Patient/PatientExample" ]
+  ] ;
+  fhir:QuestionnaireResponse.authored [ fhir:value "2022-09-06T08:00:00+02:00"^^xsd:dateTime] ;
+  fhir:QuestionnaireResponse.source [
+     fhir:link <http://hl7.dk/fhir/hackathons/Patient/PatientExample> ;
+     fhir:Reference.reference [ fhir:value "Patient/PatientExample" ]
+  ] ;
+  fhir:QuestionnaireResponse.item [
+     fhir:index -1 ;
+     fhir:QuestionnaireResponse.item.linkId [ fhir:value "1" ] ;
+     fhir:QuestionnaireResponse.item.item [
+       fhir:index -1 ;
+       fhir:QuestionnaireResponse.item.linkId [ fhir:value "1.1" ] ;
+       fhir:QuestionnaireResponse.item.text [ fhir:value "Venskaber" ] ;
+       fhir:QuestionnaireResponse.item.answer [
+         fhir:index -1 ;
+         fhir:QuestionnaireResponse.item.answer.valueCoding [
+           fhir:Coding.system [ fhir:value "http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes" ] ;
+           fhir:Coding.code [ fhir:value "60e95414-b97d-4197-af85-d5efc5628e86" ] ;
+           fhir:Coding.display [ fhir:value "Jeg føler mig tæt på mine venner" ]
+         ]
+       ]
+     ], [
+       fhir:index -1 ;
+       fhir:QuestionnaireResponse.item.linkId [ fhir:value "1.2" ] ;
+       fhir:QuestionnaireResponse.item.text [ fhir:value "Lyst til at være sammen med andre" ] ;
+       fhir:QuestionnaireResponse.item.answer [
+         fhir:index -1 ;
+         fhir:QuestionnaireResponse.item.answer.valueCoding [
+           fhir:Coding.system [ fhir:value "http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes" ] ;
+           fhir:Coding.code [ fhir:value "48405c96-5f94-4ccf-b9ef-44579da052a8" ] ;
+           fhir:Coding.display [ fhir:value "Nogle få gange ugentligt har jeg lyst til at være sammen med andre" ]
+         ]
+       ]
+     ], [
+       fhir:index -1 ;
+       fhir:QuestionnaireResponse.item.linkId [ fhir:value "1.3" ] ;
+       fhir:QuestionnaireResponse.item.text [ fhir:value "Kærlighed" ] ;
+       fhir:QuestionnaireResponse.item.answer [
+         fhir:index -1 ;
+         fhir:QuestionnaireResponse.item.answer.valueCoding [
+           fhir:Coding.system [ fhir:value "http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes" ] ;
+           fhir:Coding.code [ fhir:value "1a705260-cf44-4dd8-83fb-994baf656a6a" ] ;
+           fhir:Coding.display [ fhir:value "Jeg føler mig ikke elsket" ]
+         ]
+       ]
+     ]
+  ], [
+     fhir:index -1 ;
+     fhir:QuestionnaireResponse.item.linkId [ fhir:value "2" ] ;
+     fhir:QuestionnaireResponse.item.item [
+       fhir:index -1 ;
+       fhir:QuestionnaireResponse.item.linkId [ fhir:value "2.1" ] ;
+       fhir:QuestionnaireResponse.item.text [ fhir:value "Arbejde/skole forventning" ] ;
+       fhir:QuestionnaireResponse.item.answer [
+         fhir:index -1 ;
+         fhir:QuestionnaireResponse.item.answer.valueCoding [
+           fhir:Coding.system [ fhir:value "http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes" ] ;
+           fhir:Coding.code [ fhir:value "6eb62a15-8b69-4940-9276-704a0a1c0a60" ] ;
+           fhir:Coding.display [ fhir:value "Jeg gør det, der forventes" ]
+         ]
+       ]
+     ], [
+       fhir:index -1 ;
+       fhir:QuestionnaireResponse.item.linkId [ fhir:value "2.2" ] ;
+       fhir:QuestionnaireResponse.item.text [ fhir:value "Pres" ] ;
+       fhir:QuestionnaireResponse.item.answer [
+         fhir:index -1 ;
+         fhir:QuestionnaireResponse.item.answer.valueCoding [
+           fhir:Coding.system [ fhir:value "http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes" ] ;
+           fhir:Coding.code [ fhir:value "14293f45-25fc-48a1-b8be-918d44009e91" ] ;
+           fhir:Coding.display [ fhir:value "Jeg klarer ikke mine daglige opgaver" ]
+         ]
+       ]
+     ]
+  ], [
+     fhir:index -1 ;
+     fhir:QuestionnaireResponse.item.linkId [ fhir:value "3" ] ;
+     fhir:QuestionnaireResponse.item.item [
+       fhir:index -1 ;
+       fhir:QuestionnaireResponse.item.linkId [ fhir:value "3.1" ] ;
+       fhir:QuestionnaireResponse.item.text [ fhir:value "Oplagthed" ] ;
+       fhir:QuestionnaireResponse.item.answer [
+         fhir:index -1 ;
+         fhir:QuestionnaireResponse.item.answer.valueCoding [
+           fhir:Coding.system [ fhir:value "http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes" ] ;
+           fhir:Coding.code [ fhir:value "a5341a86-677d-4d53-84a1-498dc1a4ed42" ] ;
+           fhir:Coding.display [ fhir:value "Jeg føler mig klar og frisk de fleste dage" ]
+         ]
+       ]
+     ], [
+       fhir:index -1 ;
+       fhir:QuestionnaireResponse.item.linkId [ fhir:value "3.2" ] ;
+       fhir:QuestionnaireResponse.item.text [ fhir:value "Humør" ] ;
+       fhir:QuestionnaireResponse.item.answer [
+         fhir:index -1 ;
+         fhir:QuestionnaireResponse.item.answer.valueCoding [
+           fhir:Coding.system [ fhir:value "http://hl7.dk/fhir/Hackathon-Sep-2022/CodeSystem/MentalHealthCodes" ] ;
+           fhir:Coding.code [ fhir:value "b9453f69-31a2-4a67-a453-569d7cd9691a" ] ;
+           fhir:Coding.display [ fhir:value "Jeg er glad" ]
+         ]
+       ]
+     ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<http://hl7.dk/fhir/hackathons/QuestionnaireResponse/TelemedicineQuestionnaireResponseExample.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

@@ -44,16 +44,16 @@
     "canonical" : "http://hl7.dk/fhir/hackathons",
     "category" : "Hackathons",
     "ci-build" : "https://build.fhir.org/ig/hl7dk/dk-hackathons",
-    "version-count" : 3,
+    "version-count" : 4,
     "latest" : {
-      "version" : "1.0.2",
-      "date" : "2026-10-06",
-      "path" : "http://hl7.dk/fhir/hackathons/1.0.2"
+      "version" : "1.0.3",
+      "date" : "2026-12-08",
+      "path" : "http://hl7.dk/fhir/hackathons/1.0.3"
     },
     "milestone" : {
-      "version" : "1.0.2",
-      "date" : "2026-10-06",
-      "path" : "http://hl7.dk/fhir/hackathons/1.0.2"
+      "version" : "1.0.3",
+      "date" : "2026-12-08",
+      "path" : "http://hl7.dk/fhir/hackathons/1.0.3"
     }
   }]
 }

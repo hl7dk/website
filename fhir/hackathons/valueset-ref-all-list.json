@@ -1,7 +1,7 @@
 {
   "codeSystems" : [{
     "url" : "http://hl7.dk/fhir/Hackathon-Sep-2022/ValueSet/DesireToBeWithOthersCodes",
-    "version" : "1.0.2",
+    "version" : "1.0.3",
     "status" : "active",
     "name" : null,
     "title" : "Lyst til at være sammen med andre",
@@ -13,7 +13,7 @@
   },
   {
     "url" : "http://hl7.dk/fhir/Hackathon-Sep-2022/ValueSet/EnergyCodes",
-    "version" : "1.0.2",
+    "version" : "1.0.3",
     "status" : "active",
     "name" : null,
     "title" : "Oplagthed",
@@ -25,7 +25,7 @@
   },
   {
     "url" : "http://hl7.dk/fhir/Hackathon-Sep-2022/ValueSet/FriendshipCodes",
-    "version" : "1.0.2",
+    "version" : "1.0.3",
     "status" : "active",
     "name" : null,
     "title" : "Venskaber",
@@ -37,7 +37,7 @@
   },
   {
     "url" : "http://hl7.dk/fhir/Hackathon-Sep-2022/ValueSet/LoveCodes",
-    "version" : "1.0.2",
+    "version" : "1.0.3",
     "status" : "active",
     "name" : null,
     "title" : "Kærlighed",
@@ -49,7 +49,7 @@
   },
   {
     "url" : "http://hl7.dk/fhir/Hackathon-Sep-2022/ValueSet/MoodCodes",
-    "version" : "1.0.2",
+    "version" : "1.0.3",
     "status" : "active",
     "name" : null,
     "title" : "Humør",
@@ -61,7 +61,7 @@
   },
   {
     "url" : "http://hl7.dk/fhir/Hackathon-Sep-2022/ValueSet/PressureCodes",
-    "version" : "1.0.2",
+    "version" : "1.0.3",
     "status" : "active",
     "name" : null,
     "title" : "Pres",
@@ -73,7 +73,7 @@
   },
   {
     "url" : "http://hl7.dk/fhir/Hackathon-Sep-2022/ValueSet/WorkSchoolExpectationCodes",
-    "version" : "1.0.2",
+    "version" : "1.0.3",
     "status" : "active",
     "name" : null,
     "title" : "Arbejde/skole forventning",
@@ -113,7 +113,7 @@
   },
   {
     "url" : "http://hl7.dk/fhir/hackathons/ValueSet/ActivityCodes",
-    "version" : "1.0.2",
+    "version" : "1.0.3",
     "status" : "active",
     "name" : "ActivityCodes",
     "title" : "ObservationCodes",
@@ -125,7 +125,7 @@
   },
   {
     "url" : "http://hl7.dk/fhir/hackathons/ValueSet/ObservationCodesSCT",
-    "version" : "1.0.2",
+    "version" : "1.0.3",
     "status" : "active",
     "name" : "ObservationCodesSCT",
     "title" : "ObservationCodesSCT",
@@ -288,12 +288,12 @@
     "sources" : ["2.16.840.1.113883.4.642.3.20"],
     "uses" : {
     },
+    "StructureDefinition-TelemedicinePatient.html" : "TelemedicinePatient",
+    "StructureDefinition-TelemedicineQuestionnaireResponse.html" : "TelemedicineQuestionnaireResponse",
     "StructureDefinition-PhysicalActivityObservation.html" : "PhysicalActivityObservation",
-    "StructureDefinition-TelemedicineEpisodeOfCare.html" : "TelemedicineEpisodeOfCare",
     "StructureDefinition-SleepObservation.html" : "SleepObservation",
     "StructureDefinition-TelemedicineQuestionnaire.html" : "TelemedicineQuestionnaire",
-    "StructureDefinition-TelemedicinePatient.html" : "TelemedicinePatient",
-    "StructureDefinition-TelemedicineQuestionnaireResponse.html" : "TelemedicineQuestionnaireResponse"
+    "StructureDefinition-TelemedicineEpisodeOfCare.html" : "TelemedicineEpisodeOfCare"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/link-type",
@@ -439,8 +439,8 @@
     "sources" : ["2.16.840.1.113883.4.642.3.446"],
     "uses" : {
     },
-    "StructureDefinition-TelemedicineQuestionnaire.html" : "TelemedicineQuestionnaire",
-    "StructureDefinition-TelemedicineQuestionnaireResponse.html" : "TelemedicineQuestionnaireResponse"
+    "StructureDefinition-TelemedicineQuestionnaireResponse.html" : "TelemedicineQuestionnaireResponse",
+    "StructureDefinition-TelemedicineQuestionnaire.html" : "TelemedicineQuestionnaire"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/questionnaire-answers-status",
@@ -541,7 +541,7 @@
     "sources" : ["2.16.840.1.113883.4.642.3.27"],
     "uses" : {
     },
-    "StructureDefinition-TelemedicineQuestionnaire.html" : "TelemedicineQuestionnaire",
-    "StructureDefinition-TelemedicinePatient.html" : "TelemedicinePatient"
+    "StructureDefinition-TelemedicinePatient.html" : "TelemedicinePatient",
+    "StructureDefinition-TelemedicineQuestionnaire.html" : "TelemedicineQuestionnaire"
   }]
 }

@@ -4,11 +4,22 @@
     <description>New publications by HL7 Denmark&gt;</description>
     <link>http://hl7.dk/fhir/package-feed.xml</link>
     <generator>HL7, Inc FHIR Publication tooling</generator>
-    <lastBuildDate>Tue, 06 Oct 2026 07:19:50 +0200</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 11:06:36 +0100</lastBuildDate>
     <atom:link href="http://hl7.dk/fhir/package-feed.xml" rel="self" type="application/rss+xml"/>
-    <pubDate>Tue, 06 Oct 2026 07:19:50 +0200</pubDate>
+    <pubDate>Tue, 08 Dec 2026 11:06:36 +0100</pubDate>
     <language>en&gt;</language>
     <ttl>600</ttl>
+    <item>
+      <title>HL7 FHIR Implementation Guide: DK Hackathons version 1.0.3</title>
+      <description>DK Hackathons 1.0.3</description>
+      <link>http://hl7.dk/fhir/hackathons/1.0.3/index.html</link>
+      <guid isPermaLink="true">http://hl7.dk/fhir/hackathons/1.0.3/index.html</guid>
+      <dc:creator>HL7 Denmark</dc:creator>
+      <fhir:version>4.0.1</fhir:version>
+      <fhir:kind>IG</fhir:kind>
+      <pubDate>Tue, 08 Dec 2026 11:06:36 +0100</pubDate>
+      <fhir:details>Publication run at 08/12/2026 by jkiddo using Version 3.0.9 (Git# 38ebb4747eec). Built 2026-12-03T04:46:20.262Z (5 days old) source id Unknown (todo)</fhir:details>
+    </item>
     <item>
       <title>HL7 FHIR Implementation Guide: DK Hackathons version 1.0.2</title>
       <description>DK Hackathons 1.0.2</description>

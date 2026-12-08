@@ -1,0 +1,54 @@
+# hl7.fhir.dk.hackathons#1.0.3: Danish Hackathon 2026(en)
+
+## Pages
+
+* [Home](en/index.md)
+* [Artifacts Summary](en/artifacts.md)
+* [Track 2: Telemedicine](en/track-telemedicine.md)
+* [Results](en/results.md)
+* [Track 3: Your Health, Your Data - Building the Personal Health Dataspace](en/track-your-health-your-data.md)
+* [Preparation](en/preparation.md)
+* [Track 1: Agentic Patient Access](en/track-agentic-patient-access.md)
+
+## Resources
+
+### CodeSystems
+
+* [Psykisk helbred koder](en/CodeSystem-MentalHealthCodes.md)
+
+### ValueSets
+
+* [ObservationCodes](en/ValueSet-ActivityCodes.md)
+* [Lyst til at være sammen med andre](en/ValueSet-DesireToBeWithOthersCodes.md)
+* [Oplagthed](en/ValueSet-EnergyCodes.md)
+* [Venskaber](en/ValueSet-FriendshipCodes.md)
+* [Kærlighed](en/ValueSet-LoveCodes.md)
+* [Humør](en/ValueSet-MoodCodes.md)
+* [ObservationCodesSCT](en/ValueSet-ObservationCodesSCT.md)
+* [Pres](en/ValueSet-PressureCodes.md)
+* [Arbejde/skole forventning](en/ValueSet-WorkSchoolExpectationCodes.md)
+
+### Resource Profiles
+
+* [PhysicalActivityObservation](en/StructureDefinition-PhysicalActivityObservation.md)
+* [SleepObservation](en/StructureDefinition-SleepObservation.md)
+* [TelemedicineEpisodeOfCare](en/StructureDefinition-TelemedicineEpisodeOfCare.md)
+* [TelemedicinePatient](en/StructureDefinition-TelemedicinePatient.md)
+* [TelemedicineQuestionnaire](en/StructureDefinition-TelemedicineQuestionnaire.md)
+* [TelemedicineQuestionnaireResponse](en/StructureDefinition-TelemedicineQuestionnaireResponse.md)
+
+### ImplementationGuides
+
+* [Danish Hackathon 2026](en/ImplementationGuide-hl7.fhir.dk.hackathons.md)
+
+### Questionnaires
+
+* [Psykisk helbred questionnaire](en/Questionnaire-MentalHealthQuestionnaire.md)
+
+### Examples
+
+* [EpisodeOfCareExample (EpisodeOfCare)](en/EpisodeOfCare-EpisodeOfCareExample.md)
+* [PhysicalActivityObservationExample (Observation)](en/Observation-PhysicalActivityObservationExample.md)
+* [SleepObservationExample (Observation)](en/Observation-SleepObservationExample.md)
+* [PatientExample (Patient)](en/Patient-PatientExample.md)
+* [TelemedicineQuestionnaireResponseExample (QuestionnaireResponse)](en/QuestionnaireResponse-TelemedicineQuestionnaireResponseExample.md)

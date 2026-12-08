@@ -1,0 +1,32 @@
+{
+  "resourceType" : "ValueSet",
+  "id" : "44e436a1-1227-485c-800e-281424f29f65-30",
+  "url" : "http://hl7.org/fhir/comparison/ValueSet/44e436a1-1227-485c-800e-281424f29f65-30",
+  "name" : "IntersectionnullAndnull",
+  "title" : "Intersection of Lyst til at være sammen med andre And Lyst til at være sammen med andre",
+  "status" : "active",
+  "date" : "2026-12-08T11:11:22+01:00",
+  "jurisdiction" : [{
+    "coding" : [{
+      "system" : "urn:iso:std:iso:3166",
+      "code" : "DK",
+      "display" : "Denmark"
+    }]
+  }],
+  "compose" : {
+    "include" : [{
+      "concept" : [{
+        "code" : "bf1232a5-f7fa-470f-9b22-58e850a047a9",
+        "display" : "Jeg vil gerne være sammen med andre"
+      },
+      {
+        "code" : "48405c96-5f94-4ccf-b9ef-44579da052a8",
+        "display" : "Nogle få gange ugentligt har jeg lyst til at være sammen med andre"
+      },
+      {
+        "code" : "cbce7f88-408f-45bf-bfcf-5ea995476bb7",
+        "display" : "Jeg har aldrig lyst til at være sammen med andre"
+      }]
+    }]
+  }
+}
