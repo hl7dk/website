@@ -1,0 +1,83 @@
+{
+  "resourceType" : "ValueSet",
+  "id" : "490b60c5-7dc6-4b8f-82ce-7b5eaa11e043-191",
+  "url" : "http://hl7.org/fhir/comparison/ValueSet/490b60c5-7dc6-4b8f-82ce-7b5eaa11e043-191",
+  "name" : "UnionRelatedPersonRelationshipTypesAndRelatedPersonRelationshipTypes",
+  "title" : "Union of DK Related Person Relationship Types And DK Related Person Relationship Types",
+  "status" : "active",
+  "date" : "2026-12-09T19:51:31+01:00",
+  "jurisdiction" : [{
+    "coding" : [{
+      "system" : "urn:iso:std:iso:3166",
+      "code" : "DK",
+      "display" : "Denmark"
+    }]
+  }],
+  "compose" : {
+    "include" : [{
+      "concept" : [{
+        "code" : "FAMMEMB"
+      },
+      {
+        "code" : "CHILD"
+      },
+      {
+        "code" : "DAUC"
+      },
+      {
+        "code" : "SONC"
+      },
+      {
+        "code" : "GRNDCHILD"
+      },
+      {
+        "code" : "GRPRN"
+      },
+      {
+        "code" : "CHLDINLAW"
+      },
+      {
+        "code" : "PRN"
+      },
+      {
+        "code" : "FTH"
+      },
+      {
+        "code" : "MTH"
+      },
+      {
+        "code" : "SIB"
+      },
+      {
+        "code" : "DOMPART"
+      },
+      {
+        "code" : "SPS"
+      },
+      {
+        "code" : "FRND"
+      },
+      {
+        "code" : "NBOR"
+      },
+      {
+        "code" : "ROOM"
+      },
+      {
+        "code" : "GUARD"
+      },
+      {
+        "code" : "NOK"
+      },
+      {
+        "code" : "POWATT"
+      },
+      {
+        "code" : "ECON"
+      }]
+    },
+    {
+      
+    }]
+  }
+}

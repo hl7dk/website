@@ -1,0 +1,55 @@
+{
+  "resourceType" : "Group",
+  "id" : "MosebryggerssenFamily",
+  "language" : "en",
+  "text" : {
+    "status" : "extensions",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\">\n  <table class=\"narrative-table\">\n    <tbody>\n<tr>\n\n\n<th colspan=\"2\" scope=\"row\" class=\"row-header\"><a name=\"metadata\"> </a>Metadata</th>\n\n\n</tr>\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n<tr>\n\n\n<th scope=\"row\" class=\"row-header\">Type</th>\n\n\n\n<td class=\"content-container\">Person</td>\n\n\n</tr>\n\n\n<tr>\n\n\n<th scope=\"row\" class=\"row-header\">Actual</th>\n\n\n\n<td class=\"content-container\">true</td>\n\n\n</tr>\n\n\n\n\n\n<tr>\n\n\n<th scope=\"row\" class=\"row-header\">Quantity</th>\n\n\n\n<td class=\"content-container\">7</td>\n\n\n</tr>\n\n\n\n\n<tr>\n  <th colspan=\"2\" scope=\"row\" class=\"row-header\">Generated using version 0.5.6 of the sample-content-ig Liquid templates</th>\n</tr>\n\n    </tbody>\n  </table>\n</div>"
+  },
+  "type" : "person",
+  "actual" : true,
+  "name" : "Mosebryggersen familien",
+  "quantity" : 7,
+  "member" : [{
+    "entity" : {
+      "reference" : "Patient/Schwendlund",
+      "display" : "Schwendlund Test Mosebryggersen (far)"
+    }
+  },
+  {
+    "entity" : {
+      "reference" : "Patient/MayJune",
+      "display" : "May June Test Moberg (mor)"
+    }
+  },
+  {
+    "entity" : {
+      "reference" : "Patient/OddHaugen",
+      "display" : "Odd Haugen Test Mosebryggersen (søn)"
+    }
+  },
+  {
+    "entity" : {
+      "reference" : "Patient/KnutOdvar",
+      "display" : "Knut Odvar Test Mosebryggersen (søn)"
+    }
+  },
+  {
+    "entity" : {
+      "reference" : "Patient/SilleJune",
+      "display" : "Sille June Test Mosebrygersen (datter)"
+    }
+  },
+  {
+    "entity" : {
+      "reference" : "Patient/Sverre",
+      "display" : "Sverre Test Mosebryggersen (søn, tvilling)"
+    }
+  },
+  {
+    "entity" : {
+      "reference" : "Patient/Torre",
+      "display" : "Torre Test Mosebryggersen (søn, tvilling)"
+    }
+  }]
+}

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<ValueSet xmlns="http://hl7.org/fhir">
+  <id value="dk-core-sks-observation-codes"/>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Generated Narrative: ValueSet dk-core-sks-observation-codes</b></p><a name="dk-core-sks-observation-codes"> </a><a name="hcdk-core-sks-observation-codes"> </a><p>This value set includes codes based on the following rules:</p><ul><li>Include codes from<a href="https://tx-nordics.fhir.org/fhir/r4"><code>urn:oid:1.2.208.176.2.4</code></a><span title="Version is not explicitly stated. When building this specification, the most recent version 2026-03-16 has been used" class="xhtPieceDeEmphasized"> version ⏿2026-03-16</span> where register  = pro</li><li>Include codes from<a href="https://tx-nordics.fhir.org/fhir/r4"><code>urn:oid:1.2.208.176.2.4</code></a><span title="Version is not explicitly stated. When building this specification, the most recent version 2026-03-16 has been used" class="xhtPieceDeEmphasized"> version ⏿2026-03-16</span> where register  = und</li><li>Include codes from<a href="https://tx-nordics.fhir.org/fhir/r4"><code>urn:oid:1.2.208.176.2.4</code></a><span title="Version is not explicitly stated. When building this specification, the most recent version 2026-03-16 has been used" class="xhtPieceDeEmphasized"> version ⏿2026-03-16</span> where register  = res</li></ul></div>
+  </text>
+  <url value="http://hl7.dk/fhir/core/ValueSet/dk-core-sks-observation-codes"/>
+  <version value="3.8.0"/>
+  <name value="DkCoreSksObservationCodes"/>
+  <title value="DK Core SKS Observation Codes"/>
+  <status value="active"/>
+  <experimental value="false"/>
+  <date value="2026-12-09T19:38:05+01:00"/>
+  <publisher value="HL7 Denmark"/>
+  <contact>
+    <name value="HL7 Denmark"/>
+    <telecom>
+      <system value="url"/>
+      <value value="http://www.hl7.dk"/>
+    </telecom>
+    <telecom>
+      <system value="email"/>
+      <value value="dk-affiliate@hl7.dk"/>
+    </telecom>
+  </contact>
+  <description value="SKS codes usable as observation/investigation codes: the procedure (pro), investigation (und) and result (res) registers of the Danish SKS classification. Diagnosis (dia) and ATC registers are deliberately excluded."/>
+  <jurisdiction>
+    <coding>
+      <system value="urn:iso:std:iso:3166"/>
+      <code value="DK"/>
+      <display value="Denmark"/>
+    </coding>
+  </jurisdiction>
+  <compose>
+    <include>
+      <system value="urn:oid:1.2.208.176.2.4"/>
+      <filter>
+        <property value="register"/>
+        <op value="="/>
+        <value value="pro"/>
+      </filter>
+    </include>
+    <include>
+      <system value="urn:oid:1.2.208.176.2.4"/>
+      <filter>
+        <property value="register"/>
+        <op value="="/>
+        <value value="und"/>
+      </filter>
+    </include>
+    <include>
+      <system value="urn:oid:1.2.208.176.2.4"/>
+      <filter>
+        <property value="register"/>
+        <op value="="/>
+        <value value="res"/>
+      </filter>
+    </include>
+  </compose>
+</ValueSet>

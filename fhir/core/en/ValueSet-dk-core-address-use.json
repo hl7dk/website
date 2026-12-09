@@ -1,0 +1,46 @@
+{
+  "resourceType" : "ValueSet",
+  "id" : "dk-core-address-use",
+  "language" : "en",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: ValueSet dk-core-address-use</b></p><a name=\"dk-core-address-use\"> </a><a name=\"hcdk-core-address-use\"> </a><p>This ValueSet requires the Code system Supplement <a href=\"CodeSystem-address-use-dk-supplement.html\">DK Address Use Supplement</a>.</p><ul><li>Include all codes defined in <a href=\"http://hl7.org/fhir/R4/codesystem-address-use.html\"><code>http://hl7.org/fhir/address-use</code></a><span title=\"Version is explicitly stated to be 4.0.1\"> version &#x1F4CD;4.0.1</span></li></ul></div>"
+  },
+  "extension" : [{
+    "url" : "http://hl7.org/fhir/StructureDefinition/valueset-supplement",
+    "valueCanonical" : "http://hl7.dk/fhir/core/CodeSystem/address-use-dk-supplement"
+  }],
+  "url" : "http://hl7.dk/fhir/core/ValueSet/dk-core-address-use",
+  "version" : "3.8.0",
+  "name" : "DkCoreAddressUse",
+  "title" : "DK Core Address Use",
+  "status" : "active",
+  "experimental" : false,
+  "date" : "2026-12-09T19:50:48+01:00",
+  "publisher" : "HL7 Denmark",
+  "contact" : [{
+    "name" : "HL7 Denmark",
+    "telecom" : [{
+      "system" : "url",
+      "value" : "http://www.hl7.dk"
+    },
+    {
+      "system" : "email",
+      "value" : "dk-affiliate@hl7.dk"
+    }]
+  }],
+  "description" : "FHIR address-use value set with the Danish designation supplement applied.",
+  "jurisdiction" : [{
+    "coding" : [{
+      "system" : "urn:iso:std:iso:3166",
+      "code" : "DK",
+      "display" : "Denmark"
+    }]
+  }],
+  "compose" : {
+    "include" : [{
+      "system" : "http://hl7.org/fhir/address-use",
+      "version" : "4.0.1"
+    }]
+  }
+}

@@ -1,0 +1,50 @@
+# Anders som far til Ali - HL7 FHIR Implementation Guide: DK Core v3.8.0
+
+## Example RelatedPerson: Anders som far til Ali
+
+Profile: [Danish Core Related Person Profile](StructureDefinition-dk-core-related-person.md)
+
+Anders Test Jensen (official) - father (urn:oid:1.2.208.176.1.2#DkCentralPersonRegistryCpr#3103979995)
+
+-------
+
+| | | | |
+| :--- | :--- | :--- | :--- |
+| Gender: | Male | Date of Birth: | 1997-03-31 |
+| Patient: | [Ali Test Jensen (official) Male, DoB: 2022-01-31 ( urn:oid:1.2.208.176.1.2#DkCentralPersonRegistryCpr#3101229995)](Patient-AliJensen.md) | | |
+| Relationship: | father | | |
+
+
+
+## Resource Content
+
+```json
+{
+  "resourceType" : "RelatedPerson",
+  "id" : "AndersRelatedToAli",
+  "meta" : {
+    "profile" : ["http://hl7.dk/fhir/core/StructureDefinition/dk-core-related-person"]
+  },
+  "identifier" : [{
+    "system" : "urn:oid:1.2.208.176.1.2",
+    "value" : "3103979995"
+  }],
+  "patient" : {
+    "reference" : "Patient/AliJensen"
+  },
+  "relationship" : [{
+    "coding" : [{
+      "system" : "http://terminology.hl7.org/CodeSystem/v3-RoleCode",
+      "code" : "FTH"
+    }]
+  }],
+  "name" : [{
+    "use" : "official",
+    "family" : "Jensen",
+    "given" : ["Anders", "Test"]
+  }],
+  "gender" : "male",
+  "birthDate" : "1997-03-31"
+}
+
+```

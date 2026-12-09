@@ -1,0 +1,501 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<http://hl7.dk/fhir/core/ValueSet/dk-core-servicerequest-codes> a fhir:ValueSet ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "dk-core-servicerequest-codes"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: ValueSet dk-core-servicerequest-codes</b></p><a name=\"dk-core-servicerequest-codes\"> </a><a name=\"hcdk-core-servicerequest-codes\"> </a><ul><li>Include these codes as defined in <a href=\"http://www.snomed.org/\"><code>http://snomed.info/sct</code></a><span title=\"Version is explicitly stated to be http://snomed.info/sct/554471000005108\"> version ?http://snomed.info/sct/554471000005108</span><table class=\"none\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>Dansk (Danish, da)</b></td></tr><tr><td><a href=\"http://snomed.info/id/773568002\">773568002</a></td><td style=\"color: #cccccc\">Emergency medicine</td><td>akutmedicin</td></tr><tr><td><a href=\"http://snomed.info/id/408443003\">408443003</a></td><td style=\"color: #cccccc\">General medical practice</td><td>almen medicin</td></tr><tr><td><a href=\"http://snomed.info/id/394577000\">394577000</a></td><td style=\"color: #cccccc\">Anesthetics</td><td>anæstesiologi</td></tr><tr><td><a href=\"http://snomed.info/id/394821009\">394821009</a></td><td style=\"color: #cccccc\">Occupational medicine</td><td/></tr><tr><td><a href=\"http://snomed.info/id/394588006\">394588006</a></td><td style=\"color: #cccccc\">Child and adolescent psychiatry</td><td>børne- og ungdomspsykiatri</td></tr><tr><td><a href=\"http://snomed.info/id/394582007\">394582007</a></td><td style=\"color: #cccccc\">Dermatology</td><td>dermato-venerologi</td></tr><tr><td><a href=\"http://snomed.info/id/394914008\">394914008</a></td><td style=\"color: #cccccc\">Radiology - specialty</td><td>diagnostisk radiologi</td></tr><tr><td><a href=\"http://snomed.info/id/394583002\">394583002</a></td><td style=\"color: #cccccc\">Endocrinology</td><td>endokrinologi</td></tr><tr><td><a href=\"http://snomed.info/id/394811001\">394811001</a></td><td style=\"color: #cccccc\">Geriatric medicine</td><td>geriatri</td></tr><tr><td><a href=\"http://snomed.info/id/394585009\">394585009</a></td><td style=\"color: #cccccc\">Obstetrics and gynecology</td><td>gynækologi og obstetrik</td></tr><tr><td><a href=\"http://snomed.info/id/408472002\">408472002</a></td><td style=\"color: #cccccc\">Hepatology</td><td>hepatologi</td></tr><tr><td><a href=\"http://snomed.info/id/394803006\">394803006</a></td><td style=\"color: #cccccc\">Clinical hematology</td><td>hæmatologi</td></tr><tr><td><a href=\"http://snomed.info/id/394807007\">394807007</a></td><td style=\"color: #cccccc\">Infectious disease specialty</td><td>infektionsmedicin</td></tr><tr><td><a href=\"http://snomed.info/id/419192003\">419192003</a></td><td style=\"color: #cccccc\">Internal medicine</td><td>intern medicin</td></tr><tr><td><a href=\"http://snomed.info/id/394579002\">394579002</a></td><td style=\"color: #cccccc\">Cardiology</td><td>kardiologi</td></tr><tr><td><a href=\"http://snomed.info/id/408463005\">408463005</a></td><td style=\"color: #cccccc\">Vascular surgery</td><td>karkirurgi</td></tr><tr><td><a href=\"http://snomed.info/id/394609007\">394609007</a></td><td style=\"color: #cccccc\">General surgery</td><td>kirurgi</td></tr><tr><td><a href=\"http://snomed.info/id/551411000005104\">551411000005104</a></td><td style=\"color: #cccccc\">Surgical gastroenterology</td><td>kirurgisk gastroenterologi</td></tr><tr><td><a href=\"http://snomed.info/id/394596001\">394596001</a></td><td style=\"color: #cccccc\">Chemical pathology</td><td>klinisk biokemi</td></tr><tr><td><a href=\"http://snomed.info/id/394600006\">394600006</a></td><td style=\"color: #cccccc\">Clinical pharmacology</td><td>klinisk farmakologi</td></tr><tr><td><a href=\"http://snomed.info/id/394601005\">394601005</a></td><td style=\"color: #cccccc\">Clinical physiology</td><td>klinisk fysiologi og nuklearmedicin (snomed:  klinisk fysiologi)</td></tr><tr><td><a href=\"http://snomed.info/id/394580004\">394580004</a></td><td style=\"color: #cccccc\">Clinical genetics</td><td>klinisk genetik</td></tr><tr><td><a href=\"http://snomed.info/id/421661004\">421661004</a></td><td style=\"color: #cccccc\">Blood banking and transfusion medicine (specialty)</td><td>klinisk immunologi</td></tr><tr><td><a href=\"http://snomed.info/id/408454008\">408454008</a></td><td style=\"color: #cccccc\">Clinical microbiology</td><td>klinisk mikrobiologi</td></tr><tr><td><a href=\"http://snomed.info/id/394809005\">394809005</a></td><td style=\"color: #cccccc\">Clinical neuro-physiology</td><td>klinisk neurofysiologi</td></tr><tr><td><a href=\"http://snomed.info/id/394592004\">394592004</a></td><td style=\"color: #cccccc\">Clinical oncology</td><td>klinisk onkologi</td></tr><tr><td><a href=\"http://snomed.info/id/418112009\">418112009</a></td><td style=\"color: #cccccc\">Pulmonary medicine</td><td>lungesygdomme</td></tr><tr><td><a href=\"http://snomed.info/id/394805004\">394805004</a></td><td style=\"color: #cccccc\">Clinical immunology/allergy</td><td>medicinsk allergologi</td></tr><tr><td><a href=\"http://snomed.info/id/394584008\">394584008</a></td><td style=\"color: #cccccc\">Gastroenterology</td><td>medicinsk gastroenterologi</td></tr><tr><td><a href=\"http://snomed.info/id/394589003\">394589003</a></td><td style=\"color: #cccccc\">Nephrology</td><td>nefrologi</td></tr><tr><td><a href=\"http://snomed.info/id/394610002\">394610002</a></td><td style=\"color: #cccccc\">Neurosurgery</td><td>neurokirurgi</td></tr><tr><td><a href=\"http://snomed.info/id/394591006\">394591006</a></td><td style=\"color: #cccccc\">Neurology</td><td>neurologi</td></tr><tr><td><a href=\"http://snomed.info/id/394812008\">394812008</a></td><td style=\"color: #cccccc\">Dental medicine specialties</td><td>odontologi (snomed: odontologiske specialer)</td></tr><tr><td><a href=\"http://snomed.info/id/394594003\">394594003</a></td><td style=\"color: #cccccc\">Ophthalmology</td><td>oftalmologi</td></tr><tr><td><a href=\"http://snomed.info/id/394608004\">394608004</a></td><td style=\"color: #cccccc\">Orthodontics</td><td>ortodonti</td></tr><tr><td><a href=\"http://snomed.info/id/394801008\">394801008</a></td><td style=\"color: #cccccc\">Trauma &amp; orthopedics</td><td>ortopædisk kirurgi</td></tr><tr><td><a href=\"http://snomed.info/id/394604002\">394604002</a></td><td style=\"color: #cccccc\">Ear, nose and throat surgery</td><td>oto-rhino-laryngologi</td></tr><tr><td><a href=\"http://snomed.info/id/394915009\">394915009</a></td><td style=\"color: #cccccc\">General pathology (specialty)</td><td>patologisk anatomi og cytologi</td></tr><tr><td><a href=\"http://snomed.info/id/394611003\">394611003</a></td><td style=\"color: #cccccc\">Plastic surgery - specialty</td><td>plastikkirurgi</td></tr><tr><td><a href=\"http://snomed.info/id/394587001\">394587001</a></td><td style=\"color: #cccccc\">Psychiatry</td><td>psykiatri</td></tr><tr><td><a href=\"http://snomed.info/id/394537008\">394537008</a></td><td style=\"color: #cccccc\">Pediatric specialty</td><td>pædiatri</td></tr><tr><td><a href=\"http://snomed.info/id/394810000\">394810000</a></td><td style=\"color: #cccccc\">Rheumatology</td><td>reumatologi</td></tr><tr><td><a href=\"http://snomed.info/id/394581000\">394581000</a></td><td style=\"color: #cccccc\">Community medicine</td><td>samfundsmedicin</td></tr><tr><td><a href=\"http://snomed.info/id/394605001\">394605001</a></td><td style=\"color: #cccccc\">Oral surgery</td><td>tand-, mund- og kæbekirurgi</td></tr><tr><td><a href=\"http://snomed.info/id/394603008\">394603008</a></td><td style=\"color: #cccccc\">Cardiothoracic surgery</td><td>thoraxkirurgi</td></tr><tr><td><a href=\"http://snomed.info/id/408448007\">408448007</a></td><td style=\"color: #cccccc\">Tropical medicine</td><td>tropemedicin</td></tr><tr><td><a href=\"http://snomed.info/id/394612005\">394612005</a></td><td style=\"color: #cccccc\">Urology</td><td>urologi</td></tr><tr><td><a href=\"http://snomed.info/id/658171000005102\">658171000005102</a></td><td style=\"color: #cccccc\">Home care services</td><td>hjemmepleje</td></tr><tr><td><a href=\"http://snomed.info/id/658161000005107\">658161000005107</a></td><td style=\"color: #cccccc\">Home nursing care services</td><td>hjemmesygepleje</td></tr><tr><td><a href=\"http://snomed.info/id/658151000005105\">658151000005105</a></td><td style=\"color: #cccccc\">Health promotion and disease prevention services</td><td>sundhedsfremme og forebyggelse</td></tr><tr><td><a href=\"http://snomed.info/id/658191000005101\">658191000005101</a></td><td style=\"color: #cccccc\">Health visitors services</td><td>sundhedspleje</td></tr><tr><td><a href=\"http://snomed.info/id/658201000005103\">658201000005103</a></td><td style=\"color: #cccccc\">Municipal dental care services</td><td>kommunal tandpleje</td></tr><tr><td><a href=\"http://snomed.info/id/658141000005108\">658141000005108</a></td><td style=\"color: #cccccc\">Rehabilitation services after hospitalization</td><td>genoptræning efter hospitalsophold</td></tr><tr><td><a href=\"http://snomed.info/id/658181000005104\">658181000005104</a></td><td style=\"color: #cccccc\">Device services</td><td>hjælpemiddelområdet</td></tr><tr><td><a href=\"http://snomed.info/id/2903041000005106\">2903041000005106</a></td><td style=\"color: #cccccc\">Municipal care, social and healthcare services</td><td>det kommunale omsorgs-, social- og sundhedsområde</td></tr></table></li></ul></div>"
+  ] ;
+  fhir:ValueSet.url [ fhir:value "http://hl7.dk/fhir/core/ValueSet/dk-core-servicerequest-codes"] ;
+  fhir:ValueSet.version [ fhir:value "3.8.0"] ;
+  fhir:ValueSet.name [ fhir:value "DkCoreServiceRequestCodes"] ;
+  fhir:ValueSet.title [ fhir:value "DK codes for ServiceRequest"] ;
+  fhir:ValueSet.status [ fhir:value "active"] ;
+  fhir:ValueSet.experimental [ fhir:value "false"^^xsd:boolean] ;
+  fhir:ValueSet.date [ fhir:value "2026-12-09T19:38:05+01:00"^^xsd:dateTime] ;
+  fhir:ValueSet.publisher [ fhir:value "HL7 Denmark"] ;
+  fhir:ValueSet.contact [
+     fhir:index 0 ;
+     fhir:ContactDetail.name [ fhir:value "HL7 Denmark" ] ;
+     fhir:ContactDetail.telecom [
+       fhir:index 0 ;
+       fhir:ContactPoint.system [ fhir:value "url" ] ;
+       fhir:ContactPoint.value [ fhir:value "http://www.hl7.dk" ]
+     ], [
+       fhir:index 1 ;
+       fhir:ContactPoint.system [ fhir:value "email" ] ;
+       fhir:ContactPoint.value [ fhir:value "dk-affiliate@hl7.dk" ]
+     ]
+  ] ;
+  fhir:ValueSet.description [ fhir:value "Value set used to describe Danish healthcare services"] ;
+  fhir:ValueSet.jurisdiction [
+     fhir:index 0 ;
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "urn:iso:std:iso:3166" ] ;
+       fhir:Coding.code [ fhir:value "DK" ] ;
+       fhir:Coding.display [ fhir:value "Denmark" ]
+     ]
+  ] ;
+  fhir:ValueSet.copyright [ fhir:value "This value set includes content from SNOMED CT, which is copyright © 2002+ International Health Terminology Standards Development Organisation (IHTSDO), and distributed by agreement between IHTSDO and HL7. Implementer use of SNOMED CT is not covered by this agreement"] ;
+  fhir:ValueSet.compose [
+     fhir:ValueSet.compose.include [
+       fhir:index 0 ;
+       fhir:ValueSet.compose.include.system [ fhir:value "http://snomed.info/sct" ] ;
+       fhir:ValueSet.compose.include.version [ fhir:value "http://snomed.info/sct/554471000005108" ] ;
+       fhir:ValueSet.compose.include.concept [
+         fhir:index 0 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "773568002" ] ;
+         fhir:ValueSet.compose.include.concept.designation [
+           fhir:index 0 ;
+           fhir:ValueSet.compose.include.concept.designation.language [ fhir:value "da" ] ;
+           fhir:ValueSet.compose.include.concept.designation.value [ fhir:value "akutmedicin" ]
+         ]
+       ], [
+         fhir:index 1 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "408443003" ] ;
+         fhir:ValueSet.compose.include.concept.designation [
+           fhir:index 0 ;
+           fhir:ValueSet.compose.include.concept.designation.language [ fhir:value "da" ] ;
+           fhir:ValueSet.compose.include.concept.designation.value [ fhir:value "almen medicin" ]
+         ]
+       ], [
+         fhir:index 2 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "394577000" ] ;
+         fhir:ValueSet.compose.include.concept.designation [
+           fhir:index 0 ;
+           fhir:ValueSet.compose.include.concept.designation.language [ fhir:value "da" ] ;
+           fhir:ValueSet.compose.include.concept.designation.value [ fhir:value "anæstesiologi" ]
+         ]
+       ], [
+         fhir:index 3 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "394821009" ] ;
+         fhir:ValueSet.compose.include.concept.designation [
+           fhir:index 0 ;
+           fhir:ValueSet.compose.include.concept.designation.value [ fhir:value "arbejdsmedicin" ]
+         ]
+       ], [
+         fhir:index 4 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "394588006" ] ;
+         fhir:ValueSet.compose.include.concept.designation [
+           fhir:index 0 ;
+           fhir:ValueSet.compose.include.concept.designation.language [ fhir:value "da" ] ;
+           fhir:ValueSet.compose.include.concept.designation.value [ fhir:value "børne- og ungdomspsykiatri" ]
+         ]
+       ], [
+         fhir:index 5 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "394582007" ] ;
+         fhir:ValueSet.compose.include.concept.designation [
+           fhir:index 0 ;
+           fhir:ValueSet.compose.include.concept.designation.language [ fhir:value "da" ] ;
+           fhir:ValueSet.compose.include.concept.designation.value [ fhir:value "dermato-venerologi" ]
+         ]
+       ], [
+         fhir:index 6 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "394914008" ] ;
+         fhir:ValueSet.compose.include.concept.designation [
+           fhir:index 0 ;
+           fhir:ValueSet.compose.include.concept.designation.language [ fhir:value "da" ] ;
+           fhir:ValueSet.compose.include.concept.designation.value [ fhir:value "diagnostisk radiologi" ]
+         ]
+       ], [
+         fhir:index 7 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "394583002" ] ;
+         fhir:ValueSet.compose.include.concept.designation [
+           fhir:index 0 ;
+           fhir:ValueSet.compose.include.concept.designation.language [ fhir:value "da" ] ;
+           fhir:ValueSet.compose.include.concept.designation.value [ fhir:value "endokrinologi" ]
+         ]
+       ], [
+         fhir:index 8 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "394811001" ] ;
+         fhir:ValueSet.compose.include.concept.designation [
+           fhir:index 0 ;
+           fhir:ValueSet.compose.include.concept.designation.language [ fhir:value "da" ] ;
+           fhir:ValueSet.compose.include.concept.designation.value [ fhir:value "geriatri" ]
+         ]
+       ], [
+         fhir:index 9 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "394585009" ] ;
+         fhir:ValueSet.compose.include.concept.designation [
+           fhir:index 0 ;
+           fhir:ValueSet.compose.include.concept.designation.language [ fhir:value "da" ] ;
+           fhir:ValueSet.compose.include.concept.designation.value [ fhir:value "gynækologi og obstetrik" ]
+         ]
+       ], [
+         fhir:index 10 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "408472002" ] ;
+         fhir:ValueSet.compose.include.concept.designation [
+           fhir:index 0 ;
+           fhir:ValueSet.compose.include.concept.designation.language [ fhir:value "da" ] ;
+           fhir:ValueSet.compose.include.concept.designation.value [ fhir:value "hepatologi" ]
+         ]
+       ], [
+         fhir:index 11 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "394803006" ] ;
+         fhir:ValueSet.compose.include.concept.designation [
+           fhir:index 0 ;
+           fhir:ValueSet.compose.include.concept.designation.language [ fhir:value "da" ] ;
+           fhir:ValueSet.compose.include.concept.designation.value [ fhir:value "hæmatologi" ]
+         ]
+       ], [
+         fhir:index 12 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "394807007" ] ;
+         fhir:ValueSet.compose.include.concept.designation [
+           fhir:index 0 ;
+           fhir:ValueSet.compose.include.concept.designation.language [ fhir:value "da" ] ;
+           fhir:ValueSet.compose.include.concept.designation.value [ fhir:value "infektionsmedicin" ]
+         ]
+       ], [
+         fhir:index 13 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "419192003" ] ;
+         fhir:ValueSet.compose.include.concept.designation [
+           fhir:index 0 ;
+           fhir:ValueSet.compose.include.concept.designation.language [ fhir:value "da" ] ;
+           fhir:ValueSet.compose.include.concept.designation.value [ fhir:value "intern medicin" ]
+         ]
+       ], [
+         fhir:index 14 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "394579002" ] ;
+         fhir:ValueSet.compose.include.concept.designation [
+           fhir:index 0 ;
+           fhir:ValueSet.compose.include.concept.designation.language [ fhir:value "da" ] ;
+           fhir:ValueSet.compose.include.concept.designation.value [ fhir:value "kardiologi" ]
+         ]
+       ], [
+         fhir:index 15 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "408463005" ] ;
+         fhir:ValueSet.compose.include.concept.designation [
+           fhir:index 0 ;
+           fhir:ValueSet.compose.include.concept.designation.language [ fhir:value "da" ] ;
+           fhir:ValueSet.compose.include.concept.designation.value [ fhir:value "karkirurgi" ]
+         ]
+       ], [
+         fhir:index 16 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "394609007" ] ;
+         fhir:ValueSet.compose.include.concept.designation [
+           fhir:index 0 ;
+           fhir:ValueSet.compose.include.concept.designation.language [ fhir:value "da" ] ;
+           fhir:ValueSet.compose.include.concept.designation.value [ fhir:value "kirurgi" ]
+         ]
+       ], [
+         fhir:index 17 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "551411000005104" ] ;
+         fhir:ValueSet.compose.include.concept.designation [
+           fhir:index 0 ;
+           fhir:ValueSet.compose.include.concept.designation.language [ fhir:value "da" ] ;
+           fhir:ValueSet.compose.include.concept.designation.value [ fhir:value "kirurgisk gastroenterologi" ]
+         ]
+       ], [
+         fhir:index 18 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "394596001" ] ;
+         fhir:ValueSet.compose.include.concept.designation [
+           fhir:index 0 ;
+           fhir:ValueSet.compose.include.concept.designation.language [ fhir:value "da" ] ;
+           fhir:ValueSet.compose.include.concept.designation.value [ fhir:value "klinisk biokemi" ]
+         ]
+       ], [
+         fhir:index 19 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "394600006" ] ;
+         fhir:ValueSet.compose.include.concept.designation [
+           fhir:index 0 ;
+           fhir:ValueSet.compose.include.concept.designation.language [ fhir:value "da" ] ;
+           fhir:ValueSet.compose.include.concept.designation.value [ fhir:value "klinisk farmakologi" ]
+         ]
+       ], [
+         fhir:index 20 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "394601005" ] ;
+         fhir:ValueSet.compose.include.concept.designation [
+           fhir:index 0 ;
+           fhir:ValueSet.compose.include.concept.designation.language [ fhir:value "da" ] ;
+           fhir:ValueSet.compose.include.concept.designation.value [ fhir:value "klinisk fysiologi og nuklearmedicin (snomed:  klinisk fysiologi)" ]
+         ]
+       ], [
+         fhir:index 21 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "394580004" ] ;
+         fhir:ValueSet.compose.include.concept.designation [
+           fhir:index 0 ;
+           fhir:ValueSet.compose.include.concept.designation.language [ fhir:value "da" ] ;
+           fhir:ValueSet.compose.include.concept.designation.value [ fhir:value "klinisk genetik" ]
+         ]
+       ], [
+         fhir:index 22 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "421661004" ] ;
+         fhir:ValueSet.compose.include.concept.designation [
+           fhir:index 0 ;
+           fhir:ValueSet.compose.include.concept.designation.language [ fhir:value "da" ] ;
+           fhir:ValueSet.compose.include.concept.designation.value [ fhir:value "klinisk immunologi" ]
+         ]
+       ], [
+         fhir:index 23 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "408454008" ] ;
+         fhir:ValueSet.compose.include.concept.designation [
+           fhir:index 0 ;
+           fhir:ValueSet.compose.include.concept.designation.language [ fhir:value "da" ] ;
+           fhir:ValueSet.compose.include.concept.designation.value [ fhir:value "klinisk mikrobiologi" ]
+         ]
+       ], [
+         fhir:index 24 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "394809005" ] ;
+         fhir:ValueSet.compose.include.concept.designation [
+           fhir:index 0 ;
+           fhir:ValueSet.compose.include.concept.designation.language [ fhir:value "da" ] ;
+           fhir:ValueSet.compose.include.concept.designation.value [ fhir:value "klinisk neurofysiologi" ]
+         ]
+       ], [
+         fhir:index 25 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "394592004" ] ;
+         fhir:ValueSet.compose.include.concept.designation [
+           fhir:index 0 ;
+           fhir:ValueSet.compose.include.concept.designation.language [ fhir:value "da" ] ;
+           fhir:ValueSet.compose.include.concept.designation.value [ fhir:value "klinisk onkologi" ]
+         ]
+       ], [
+         fhir:index 26 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "418112009" ] ;
+         fhir:ValueSet.compose.include.concept.designation [
+           fhir:index 0 ;
+           fhir:ValueSet.compose.include.concept.designation.language [ fhir:value "da" ] ;
+           fhir:ValueSet.compose.include.concept.designation.value [ fhir:value "lungesygdomme" ]
+         ]
+       ], [
+         fhir:index 27 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "394805004" ] ;
+         fhir:ValueSet.compose.include.concept.designation [
+           fhir:index 0 ;
+           fhir:ValueSet.compose.include.concept.designation.language [ fhir:value "da" ] ;
+           fhir:ValueSet.compose.include.concept.designation.value [ fhir:value "medicinsk allergologi" ]
+         ]
+       ], [
+         fhir:index 28 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "394584008" ] ;
+         fhir:ValueSet.compose.include.concept.designation [
+           fhir:index 0 ;
+           fhir:ValueSet.compose.include.concept.designation.language [ fhir:value "da" ] ;
+           fhir:ValueSet.compose.include.concept.designation.value [ fhir:value "medicinsk gastroenterologi" ]
+         ]
+       ], [
+         fhir:index 29 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "394589003" ] ;
+         fhir:ValueSet.compose.include.concept.designation [
+           fhir:index 0 ;
+           fhir:ValueSet.compose.include.concept.designation.language [ fhir:value "da" ] ;
+           fhir:ValueSet.compose.include.concept.designation.value [ fhir:value "nefrologi" ]
+         ]
+       ], [
+         fhir:index 30 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "394610002" ] ;
+         fhir:ValueSet.compose.include.concept.designation [
+           fhir:index 0 ;
+           fhir:ValueSet.compose.include.concept.designation.language [ fhir:value "da" ] ;
+           fhir:ValueSet.compose.include.concept.designation.value [ fhir:value "neurokirurgi" ]
+         ]
+       ], [
+         fhir:index 31 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "394591006" ] ;
+         fhir:ValueSet.compose.include.concept.designation [
+           fhir:index 0 ;
+           fhir:ValueSet.compose.include.concept.designation.language [ fhir:value "da" ] ;
+           fhir:ValueSet.compose.include.concept.designation.value [ fhir:value "neurologi" ]
+         ]
+       ], [
+         fhir:index 32 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "394812008" ] ;
+         fhir:ValueSet.compose.include.concept.designation [
+           fhir:index 0 ;
+           fhir:ValueSet.compose.include.concept.designation.language [ fhir:value "da" ] ;
+           fhir:ValueSet.compose.include.concept.designation.value [ fhir:value "odontologi (snomed: odontologiske specialer)" ]
+         ]
+       ], [
+         fhir:index 33 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "394594003" ] ;
+         fhir:ValueSet.compose.include.concept.designation [
+           fhir:index 0 ;
+           fhir:ValueSet.compose.include.concept.designation.language [ fhir:value "da" ] ;
+           fhir:ValueSet.compose.include.concept.designation.value [ fhir:value "oftalmologi" ]
+         ]
+       ], [
+         fhir:index 34 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "394608004" ] ;
+         fhir:ValueSet.compose.include.concept.designation [
+           fhir:index 0 ;
+           fhir:ValueSet.compose.include.concept.designation.language [ fhir:value "da" ] ;
+           fhir:ValueSet.compose.include.concept.designation.value [ fhir:value "ortodonti" ]
+         ]
+       ], [
+         fhir:index 35 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "394801008" ] ;
+         fhir:ValueSet.compose.include.concept.designation [
+           fhir:index 0 ;
+           fhir:ValueSet.compose.include.concept.designation.language [ fhir:value "da" ] ;
+           fhir:ValueSet.compose.include.concept.designation.value [ fhir:value "ortopædisk kirurgi" ]
+         ]
+       ], [
+         fhir:index 36 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "394604002" ] ;
+         fhir:ValueSet.compose.include.concept.designation [
+           fhir:index 0 ;
+           fhir:ValueSet.compose.include.concept.designation.language [ fhir:value "da" ] ;
+           fhir:ValueSet.compose.include.concept.designation.value [ fhir:value "oto-rhino-laryngologi" ]
+         ]
+       ], [
+         fhir:index 37 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "394915009" ] ;
+         fhir:ValueSet.compose.include.concept.designation [
+           fhir:index 0 ;
+           fhir:ValueSet.compose.include.concept.designation.language [ fhir:value "da" ] ;
+           fhir:ValueSet.compose.include.concept.designation.value [ fhir:value "patologisk anatomi og cytologi" ]
+         ]
+       ], [
+         fhir:index 38 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "394611003" ] ;
+         fhir:ValueSet.compose.include.concept.designation [
+           fhir:index 0 ;
+           fhir:ValueSet.compose.include.concept.designation.language [ fhir:value "da" ] ;
+           fhir:ValueSet.compose.include.concept.designation.value [ fhir:value "plastikkirurgi" ]
+         ]
+       ], [
+         fhir:index 39 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "394587001" ] ;
+         fhir:ValueSet.compose.include.concept.designation [
+           fhir:index 0 ;
+           fhir:ValueSet.compose.include.concept.designation.language [ fhir:value "da" ] ;
+           fhir:ValueSet.compose.include.concept.designation.value [ fhir:value "psykiatri" ]
+         ]
+       ], [
+         fhir:index 40 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "394537008" ] ;
+         fhir:ValueSet.compose.include.concept.designation [
+           fhir:index 0 ;
+           fhir:ValueSet.compose.include.concept.designation.language [ fhir:value "da" ] ;
+           fhir:ValueSet.compose.include.concept.designation.value [ fhir:value "pædiatri" ]
+         ]
+       ], [
+         fhir:index 41 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "394810000" ] ;
+         fhir:ValueSet.compose.include.concept.designation [
+           fhir:index 0 ;
+           fhir:ValueSet.compose.include.concept.designation.language [ fhir:value "da" ] ;
+           fhir:ValueSet.compose.include.concept.designation.value [ fhir:value "reumatologi" ]
+         ]
+       ], [
+         fhir:index 42 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "394581000" ] ;
+         fhir:ValueSet.compose.include.concept.designation [
+           fhir:index 0 ;
+           fhir:ValueSet.compose.include.concept.designation.language [ fhir:value "da" ] ;
+           fhir:ValueSet.compose.include.concept.designation.value [ fhir:value "samfundsmedicin" ]
+         ]
+       ], [
+         fhir:index 43 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "394605001" ] ;
+         fhir:ValueSet.compose.include.concept.designation [
+           fhir:index 0 ;
+           fhir:ValueSet.compose.include.concept.designation.language [ fhir:value "da" ] ;
+           fhir:ValueSet.compose.include.concept.designation.value [ fhir:value "tand-, mund- og kæbekirurgi" ]
+         ]
+       ], [
+         fhir:index 44 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "394603008" ] ;
+         fhir:ValueSet.compose.include.concept.designation [
+           fhir:index 0 ;
+           fhir:ValueSet.compose.include.concept.designation.language [ fhir:value "da" ] ;
+           fhir:ValueSet.compose.include.concept.designation.value [ fhir:value "thoraxkirurgi" ]
+         ]
+       ], [
+         fhir:index 45 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "408448007" ] ;
+         fhir:ValueSet.compose.include.concept.designation [
+           fhir:index 0 ;
+           fhir:ValueSet.compose.include.concept.designation.language [ fhir:value "da" ] ;
+           fhir:ValueSet.compose.include.concept.designation.value [ fhir:value "tropemedicin" ]
+         ]
+       ], [
+         fhir:index 46 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "394612005" ] ;
+         fhir:ValueSet.compose.include.concept.designation [
+           fhir:index 0 ;
+           fhir:ValueSet.compose.include.concept.designation.language [ fhir:value "da" ] ;
+           fhir:ValueSet.compose.include.concept.designation.value [ fhir:value "urologi" ]
+         ]
+       ], [
+         fhir:index 47 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "658171000005102" ] ;
+         fhir:ValueSet.compose.include.concept.designation [
+           fhir:index 0 ;
+           fhir:ValueSet.compose.include.concept.designation.language [ fhir:value "da" ] ;
+           fhir:ValueSet.compose.include.concept.designation.value [ fhir:value "hjemmepleje" ]
+         ]
+       ], [
+         fhir:index 48 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "658161000005107" ] ;
+         fhir:ValueSet.compose.include.concept.designation [
+           fhir:index 0 ;
+           fhir:ValueSet.compose.include.concept.designation.language [ fhir:value "da" ] ;
+           fhir:ValueSet.compose.include.concept.designation.value [ fhir:value "hjemmesygepleje" ]
+         ]
+       ], [
+         fhir:index 49 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "658151000005105" ] ;
+         fhir:ValueSet.compose.include.concept.designation [
+           fhir:index 0 ;
+           fhir:ValueSet.compose.include.concept.designation.language [ fhir:value "da" ] ;
+           fhir:ValueSet.compose.include.concept.designation.value [ fhir:value "sundhedsfremme og forebyggelse" ]
+         ]
+       ], [
+         fhir:index 50 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "658191000005101" ] ;
+         fhir:ValueSet.compose.include.concept.designation [
+           fhir:index 0 ;
+           fhir:ValueSet.compose.include.concept.designation.language [ fhir:value "da" ] ;
+           fhir:ValueSet.compose.include.concept.designation.value [ fhir:value "sundhedspleje" ]
+         ]
+       ], [
+         fhir:index 51 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "658201000005103" ] ;
+         fhir:ValueSet.compose.include.concept.designation [
+           fhir:index 0 ;
+           fhir:ValueSet.compose.include.concept.designation.language [ fhir:value "da" ] ;
+           fhir:ValueSet.compose.include.concept.designation.value [ fhir:value "kommunal tandpleje" ]
+         ]
+       ], [
+         fhir:index 52 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "658141000005108" ] ;
+         fhir:ValueSet.compose.include.concept.designation [
+           fhir:index 0 ;
+           fhir:ValueSet.compose.include.concept.designation.language [ fhir:value "da" ] ;
+           fhir:ValueSet.compose.include.concept.designation.value [ fhir:value "genoptræning efter hospitalsophold" ]
+         ]
+       ], [
+         fhir:index 53 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "658181000005104" ] ;
+         fhir:ValueSet.compose.include.concept.designation [
+           fhir:index 0 ;
+           fhir:ValueSet.compose.include.concept.designation.language [ fhir:value "da" ] ;
+           fhir:ValueSet.compose.include.concept.designation.value [ fhir:value "hjælpemiddelområdet" ]
+         ]
+       ], [
+         fhir:index 54 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "2903041000005106" ] ;
+         fhir:ValueSet.compose.include.concept.designation [
+           fhir:index 0 ;
+           fhir:ValueSet.compose.include.concept.designation.language [ fhir:value "da" ] ;
+           fhir:ValueSet.compose.include.concept.designation.value [ fhir:value "det kommunale omsorgs-, social- og sundhedsområde" ]
+         ]
+       ]
+     ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<http://hl7.dk/fhir/core/ValueSet/dk-core-servicerequest-codes.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

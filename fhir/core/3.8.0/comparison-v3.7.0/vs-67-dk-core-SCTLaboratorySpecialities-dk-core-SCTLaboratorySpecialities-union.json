@@ -1,0 +1,44 @@
+{
+  "resourceType" : "ValueSet",
+  "id" : "b816dd42-8cea-41f3-8227-84b38901f483-197",
+  "url" : "http://hl7.org/fhir/comparison/ValueSet/b816dd42-8cea-41f3-8227-84b38901f483-197",
+  "name" : "UnionSCTLaboratorySpecialitiesAndSCTLaboratorySpecialities",
+  "title" : "Union of SNOMED CT Laboratory Specialities And SNOMED CT Laboratory Specialities",
+  "status" : "active",
+  "date" : "2026-12-09T19:40:25+01:00",
+  "jurisdiction" : [{
+    "coding" : [{
+      "system" : "urn:iso:std:iso:3166",
+      "code" : "DK",
+      "display" : "Denmark"
+    }]
+  }],
+  "compose" : {
+    "include" : [{
+      "concept" : [{
+        "code" : "394596001"
+      },
+      {
+        "code" : "394916005"
+      },
+      {
+        "code" : "421661004"
+      },
+      {
+        "code" : "394915009"
+      },
+      {
+        "code" : "394598000"
+      },
+      {
+        "code" : "408454008"
+      },
+      {
+        "code" : "1236877003"
+      },
+      {
+        "code" : "1236878008"
+      }]
+    }]
+  }
+}

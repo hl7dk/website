@@ -1,0 +1,118 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix loinc: <http://loinc.org/rdf#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<http://hl7.dk/fhir/core/Observation/Weight.Poul.230221> a fhir:Observation ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "Weight.Poul.230221"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "http://hl7.dk/fhir/core/StructureDefinition/ipa-dk-core-observation" ;
+       fhir:index -1 ;
+       fhir:link <http://hl7.dk/fhir/core/StructureDefinition/ipa-dk-core-observation>
+     ], [
+       fhir:value "http://hl7.org/fhir/uv/phd/StructureDefinition/PhdNumericObservation" ;
+       fhir:index -1 ;
+       fhir:link <http://hl7.org/fhir/uv/phd/StructureDefinition/PhdNumericObservation>
+     ], [
+       fhir:value "http://hl7.org/fhir/StructureDefinition/vitalsigns" ;
+       fhir:index -1 ;
+       fhir:link <http://hl7.org/fhir/StructureDefinition/vitalsigns>
+     ], [
+       fhir:value "http://hl7.org/fhir/StructureDefinition/bodyweight" ;
+       fhir:index -1 ;
+       fhir:link <http://hl7.org/fhir/StructureDefinition/bodyweight>
+     ]
+  ] ;
+  fhir:Resource.language [ fhir:value "en"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "extensions" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: Observation Weight.Poul.230221</b></p><a name=\"Weight.Poul.230221\"> </a><a name=\"hcWeight.Poul.230221\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profiles: <a href=\"StructureDefinition-ipa-dk-core-observation.html\">Danish IPA Core Observation Profile</a>, <a href=\"http://hl7.org/fhir/uv/phd/2.0.1/StructureDefinition-PhdNumericObservation.html\">PhdNumericObservation</a>, <a href=\"http://hl7.org/fhir/R4/vitalsigns.html\">Vital Signs Profile</a>, <a href=\"http://hl7.org/fhir/R4/bodyweight.html\">Observation Body Weight Profile</a></p></div><p><b>Observation Gateway Device</b>: <a href=\"Device-Telma.FEEDDADADEADBEEF.html\">Device: identifier = IEEE 11073 System Identifier: FE-ED-DA-DA-DE-AD-BE-EF; manufacturer = Trifork; modelNumber = Telma (Android); type = MDC_MOC_VMS_MDS_AHD: Continua compliant gateway</a></p><p><b>identifier</b>: 606405FFFECFC604-3001749995-urn:oid:1.2.208.176.1.2-188736-74.0-kg-20230221T083640.00</p><p><b>status</b>: Final</p><p><b>category</b>: <span title=\"Codes:{http://terminology.hl7.org/CodeSystem/observation-category vital-signs}\">Vital signs</span>, <span title=\"Codes:{http://hl7.org/fhir/uv/phd/CodeSystem/PhdObservationCategories phd}\">PHD generated Observation</span></p><p><b>code</b>: <span title=\"Codes:{http://loinc.org 29463-7}, {urn:iso:std:iso:11073:10101 188736}, {http://npu-terminology.org NPU03804}\">MDC_MASS_BODY_ACTUAL: Body weight</span></p><p><b>subject</b>: <a href=\"Patient-Poul.html\">Poul Hansen (no stated gender), DoB Unknown ( National unique individual identifier: DkCentralPersonRegistryCpr#3001749995)</a></p><p><b>effective</b>: 2023-02-21 08:36:40+0100</p><p><b>performer</b>: <a href=\"Patient-Poul.html\">Poul Hansen (no stated gender), DoB Unknown ( National unique individual identifier: DkCentralPersonRegistryCpr#3001749995)</a></p><p><b>value</b>: 74 kg<span style=\"background: LightGoldenRodYellow\"> (Details: UCUM  codekg = 'kg')</span></p><p><b>device</b>: <a href=\"Device-WeightScale.606405FFFECFC604.html\">Device: identifier = IEEE 11073 System Identifier: 60-64-05-FF-FE-CF-C6-04,Bluetooth MAC address: Bluetooth Address as a device identifier#60-64-05-CF-C6-04; manufacturer = A&amp;D Medical ; serialNumber = 5180400664; modelNumber = UC-352BLE ; type = MDC_MOC_VMS_MDS_SIMP: Personal health device</a></p><p><b>derivedFrom</b>: <a href=\"http://example.org/fhir/CoincidentTimeStamp.0123\">http://example.org/fhir/CoincidentTimeStamp.0123</a></p></div>"
+  ] ;
+  fhir:DomainResource.extension [
+     fhir:index -1 ;
+     fhir:Extension.url [ fhir:value "http://hl7.org/fhir/StructureDefinition/observation-gatewayDevice" ] ;
+     fhir:Extension.valueReference [
+       fhir:link <http://hl7.dk/fhir/core/Device/Telma.FEEDDADADEADBEEF> ;
+       fhir:Reference.reference [ fhir:value "Device/Telma.FEEDDADADEADBEEF" ]
+     ]
+  ] ;
+  fhir:Observation.identifier [
+     fhir:index -1 ;
+     fhir:Identifier.value [ fhir:value "606405FFFECFC604-3001749995-urn:oid:1.2.208.176.1.2-188736-74.0-kg-20230221T083640.00" ]
+  ] ;
+  fhir:Observation.status [ fhir:value "final"] ;
+  fhir:Observation.category [
+     fhir:index -1 ;
+     fhir:CodeableConcept.coding [
+       fhir:index -1 ;
+       fhir:Coding.system [ fhir:value "http://terminology.hl7.org/CodeSystem/observation-category" ] ;
+       fhir:Coding.code [ fhir:value "vital-signs" ] ;
+       fhir:Coding.display [ fhir:value "Vital signs" ]
+     ]
+  ], [
+     fhir:index -1 ;
+     fhir:CodeableConcept.coding [
+       fhir:index -1 ;
+       fhir:Coding.system [ fhir:value "http://hl7.org/fhir/uv/phd/CodeSystem/PhdObservationCategories" ] ;
+       fhir:Coding.code [ fhir:value "phd" ] ;
+       fhir:Coding.display [ fhir:value "PHD generated Observation" ]
+     ]
+  ] ;
+  fhir:Observation.code [
+     fhir:CodeableConcept.coding [
+       fhir:index -1 ;
+       a loinc:29463-7 ;
+       fhir:Coding.system [ fhir:value "http://loinc.org" ] ;
+       fhir:Coding.code [ fhir:value "29463-7" ] ;
+       fhir:Coding.display [ fhir:value "Body weight" ]
+     ], [
+       fhir:index -1 ;
+       fhir:Coding.system [ fhir:value "urn:iso:std:iso:11073:10101" ] ;
+       fhir:Coding.code [ fhir:value "188736" ] ;
+       fhir:Coding.display [ fhir:value "MDC_MASS_BODY_ACTUAL" ]
+     ], [
+       fhir:index -1 ;
+       fhir:Coding.system [ fhir:value "http://npu-terminology.org" ] ;
+       fhir:Coding.code [ fhir:value "NPU03804" ] ;
+       fhir:Coding.display [ fhir:value "Pt—Body; mass = ? kg" ]
+     ] ;
+     fhir:CodeableConcept.text [ fhir:value "MDC_MASS_BODY_ACTUAL: Body weight" ]
+  ] ;
+  fhir:Observation.subject [
+     fhir:link <http://hl7.dk/fhir/core/Patient/Poul> ;
+     fhir:Reference.reference [ fhir:value "Patient/Poul" ]
+  ] ;
+  fhir:Observation.effectiveDateTime [ fhir:value "2023-02-21T08:36:40+01:00"^^xsd:dateTime] ;
+  fhir:Observation.performer [
+     fhir:index -1 ;
+     fhir:link <http://hl7.dk/fhir/core/Patient/Poul> ;
+     fhir:Reference.reference [ fhir:value "Patient/Poul" ]
+  ] ;
+  fhir:Observation.valueQuantity [
+     fhir:Quantity.value [ fhir:value "74"^^xsd:decimal ] ;
+     fhir:Quantity.unit [ fhir:value "kg" ] ;
+     fhir:Quantity.system [ fhir:value "http://unitsofmeasure.org" ] ;
+     fhir:Quantity.code [ fhir:value "kg" ]
+  ] ;
+  fhir:Observation.device [
+     fhir:link <http://hl7.dk/fhir/core/Device/WeightScale.606405FFFECFC604> ;
+     fhir:Reference.reference [ fhir:value "Device/WeightScale.606405FFFECFC604" ]
+  ] ;
+  fhir:Observation.derivedFrom [
+     fhir:index -1 ;
+     fhir:link <http://example.org/fhir/CoincidentTimeStamp.0123> ;
+     fhir:Reference.reference [ fhir:value "http://example.org/fhir/CoincidentTimeStamp.0123" ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<http://hl7.dk/fhir/core/Observation/Weight.Poul.230221.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

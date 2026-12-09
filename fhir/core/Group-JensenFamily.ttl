@@ -1,6 +1,5 @@
 @prefix fhir: <http://hl7.org/fhir/> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
-@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
@@ -8,28 +7,35 @@
 
 <http://hl7.dk/fhir/core/Group/JensenFamily> a fhir:Group ;
   fhir:nodeRole fhir:treeRoot ;
-  fhir:id [ fhir:v "JensenFamily"] ; # 
-  fhir:text [
-     fhir:status [ fhir:v "generated" ] ;
-     fhir:div [ fhir:v "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: Group JensenFamily</b></p><a name=\"JensenFamily\"> </a><a name=\"hcJensenFamily\"> </a><p><b>type</b>: Person</p><p><b>actual</b>: true</p><p><b>name</b>: Jensen familien</p><p><b>quantity</b>: 2</p><blockquote><p><b>member</b></p><p><b>entity</b>: <a href=\"Patient-AndersJensen.html\">Anders Test Jensen (far)</a></p></blockquote><blockquote><p><b>member</b></p><p><b>entity</b>: <a href=\"Patient-AliJensen.html\">Ali Test Jensen (søn)</a></p></blockquote></div>"^^rdf:XMLLiteral ]
-  ] ; # 
-  fhir:type [ fhir:v "person"] ; # 
-  fhir:actual [ fhir:v true] ; # 
-  fhir:name [ fhir:v "Jensen familien"] ; # 
-  fhir:quantity [ fhir:v "2"^^xsd:nonNegativeInteger] ; # 
-  fhir:member ( [
-     fhir:entity [
-       fhir:l <http://hl7.dk/fhir/core/Patient/AndersJensen> ;
-       fhir:reference [ fhir:v "Patient/AndersJensen" ] ;
-       fhir:display [ fhir:v "Anders Test Jensen (far)" ]
+  fhir:Resource.id [ fhir:value "JensenFamily"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "extensions" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\">\n  <table class=\"narrative-table\">\n    <tbody>\n<tr>\n\n\n<th colspan=\"2\" scope=\"row\" class=\"row-header\"><a name=\"metadata\"> </a>Metadata</th>\n\n\n</tr>\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n<tr>\n\n\n<th scope=\"row\" class=\"row-header\">Type</th>\n\n\n\n<td class=\"content-container\">Person</td>\n\n\n</tr>\n\n\n<tr>\n\n\n<th scope=\"row\" class=\"row-header\">Actual</th>\n\n\n\n<td class=\"content-container\">true</td>\n\n\n</tr>\n\n\n\n\n\n<tr>\n\n\n<th scope=\"row\" class=\"row-header\">Quantity</th>\n\n\n\n<td class=\"content-container\">2</td>\n\n\n</tr>\n\n\n\n\n<tr>\n  <th colspan=\"2\" scope=\"row\" class=\"row-header\">Generated using version 0.5.6 of the sample-content-ig Liquid templates</th>\n</tr>\n\n    </tbody>\n  </table>\n</div>"
+  ] ;
+  fhir:Group.type [ fhir:value "person"] ;
+  fhir:Group.actual [ fhir:value "true"^^xsd:boolean] ;
+  fhir:Group.name [ fhir:value "Jensen familien"] ;
+  fhir:Group.quantity [ fhir:value "2"^^xsd:nonNegativeInteger] ;
+  fhir:Group.member [
+     fhir:index 0 ;
+     fhir:Group.member.entity [
+       fhir:link <http://hl7.dk/fhir/core/Patient/AndersJensen> ;
+       fhir:Reference.reference [ fhir:value "Patient/AndersJensen" ] ;
+       fhir:Reference.display [ fhir:value "Anders Test Jensen (far)" ]
      ]
-  ] [
-     fhir:entity [
-       fhir:l <http://hl7.dk/fhir/core/Patient/AliJensen> ;
-       fhir:reference [ fhir:v "Patient/AliJensen" ] ;
-       fhir:display [ fhir:v "Ali Test Jensen (søn)" ]
+  ], [
+     fhir:index 1 ;
+     fhir:Group.member.entity [
+       fhir:link <http://hl7.dk/fhir/core/Patient/AliJensen> ;
+       fhir:Reference.reference [ fhir:value "Patient/AliJensen" ] ;
+       fhir:Reference.display [ fhir:value "Ali Test Jensen (søn)" ]
      ]
-  ] ) . # 
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<http://hl7.dk/fhir/core/Group/JensenFamily.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
 
 # -------------------------------------------------------------------------------------
 

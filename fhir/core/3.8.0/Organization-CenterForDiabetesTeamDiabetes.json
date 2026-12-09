@@ -1,0 +1,29 @@
+{
+  "resourceType" : "Organization",
+  "id" : "CenterForDiabetesTeamDiabetes",
+  "meta" : {
+    "profile" : ["http://hl7.dk/fhir/core/StructureDefinition/dk-core-organization"]
+  },
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: Organization CenterForDiabetesTeamDiabetes</b></p><a name=\"CenterForDiabetesTeamDiabetes\"> </a><a name=\"hcCenterForDiabetesTeamDiabetes\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-dk-core-organization.html\">Danish Core Organization Profile</a></p></div><p style=\"border: 1px #661aff solid; background-color: #e6e6ff; padding: 10px;\">Unnamed Organization (Health center) (urn:oid:1.2.208.176.1.1#1133181000016000)</p><hr/><table class=\"grid\"><tr><td style=\"background-color: #f3f5da\" title=\"The kind(s) of organization that this is\">Type:</td><td colspan=\"3\"><span title=\"Codes:{http://snomed.info/sct 264361005}\">Health center</span></td></tr><tr><td style=\"background-color: #f3f5da\" title=\"The organization of which this organization forms a part\">Part Of:</td><td colspan=\"3\"><a href=\"Organization-CenterForDiabetes.html\">Unnamed Organization (Health center) (urn:oid:1.2.208.176.1.1#633271000016006)</a></td></tr><tr><td style=\"background-color: #f3f5da\" title=\"Other Id (see the one above)\">Other Id:</td><td colspan=\"3\"><a href=\"NamingSystem-cvr.html\" title=\"Det Centrale Virksomhedsregister (CVR) er statens stamregister for virksomhedsoplysninger.\">DkCentralBusinessRegisterCvr</a>/64942212</td></tr></table></div>"
+  },
+  "identifier" : [{
+    "system" : "urn:oid:1.2.208.176.1.1",
+    "value" : "1133181000016000"
+  },
+  {
+    "system" : "http://cvr.dk",
+    "value" : "64942212"
+  }],
+  "type" : [{
+    "coding" : [{
+      "system" : "http://snomed.info/sct",
+      "version" : "http://snomed.info/sct/554471000005108",
+      "code" : "264361005"
+    }]
+  }],
+  "partOf" : {
+    "reference" : "Organization/CenterForDiabetes"
+  }
+}

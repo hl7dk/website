@@ -1,0 +1,9 @@
+{
+  "resourceType" : "ValueSet",
+  "id" : "e10dae71-4576-4ba3-8a7f-332daa2b384d-77",
+  "url" : "http://hl7.org/fhir/comparison/ValueSet/e10dae71-4576-4ba3-8a7f-332daa2b384d-77",
+  "name" : "UnionImmunizationSubpotentReasonAndImmunizationSubpotentReason",
+  "title" : "Union of Immunization Subpotent Reason And Immunization Subpotent Reason",
+  "status" : "draft",
+  "date" : "2026-12-09T19:51:33+01:00"
+}

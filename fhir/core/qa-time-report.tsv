@@ -1,275 +1,306 @@
-Source File	Size	loadResources	load	generateSnapshots	load-configure	scan	loadDepInfo	loadInfo	checkR4R4B	generateNarratives	validate	loadLists	checkConformanceResources	checkConformanceResources2	checkConformanceResources3	generateLogicalMaps	validateExpressions	scanForUsageStats	checkURLsUnique	processProvenanceDetails	generate1	generate2	generateLogicals	makeDependencies	generateExampleZip	generateValidationPack	scanProfilesForR5	scanExamplesForR5
-/fsh-generated/resources/ImplementationGuide-hl7.fhir.dk.core.json	80716	-	0	0	0	0	0	0	9	8	0	0	0	0	1	0	0	1	0	0	248	223	0	0	0	8	0	2
-fsh-generated/resources/Bundle-ContinuaBundleWithDevice.json	30424	3	4	0	3	0	0	0	2	3791	0	0	0	0	0	0	0	0	0	0	83	67	0	0	0	0	0	0
-fsh-generated/resources/Bundle-ElsesTOBS.json	12401	1	1	0	0	0	0	0	2	5256	0	0	0	0	0	0	0	0	0	0	40	52	0	0	0	0	0	0
-fsh-generated/resources/Bundle-MaxTOKS.json	13253	1	1	0	0	0	0	0	1	1369	0	0	0	0	0	0	0	0	0	0	41	46	0	0	0	0	0	0
-fsh-generated/resources/CodeSystem-DkCoreProfessionGroupCodes.json	2062	0	0	0	0	0	0	0	0	4	0	0	0	0	0	0	0	0	0	0	15	78	0	0	0	2	0	0
-fsh-generated/resources/CodeSystem-address-type-dk-supplement.json	1222	1	0	0	0	0	0	0	0	7	0	0	0	0	1	0	0	0	0	0	11	78	0	0	0	0	0	0
-fsh-generated/resources/CodeSystem-address-use-dk-supplement.json	1461	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	15	50	0	0	0	0	0	0
-fsh-generated/resources/CodeSystem-administrative-gender-supplement.json	1074	0	0	0	0	0	0	0	1	1	0	0	0	0	1	0	0	1	0	0	11	55	0	0	0	0	0	0
-fsh-generated/resources/CodeSystem-care-team-status-dk-supplement.json	1793	1	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	12	63	0	0	0	1	0	0
-fsh-generated/resources/CodeSystem-consent-state-codes-dk-supplement.json	2064	0	0	0	0	0	0	0	0	2	0	0	0	0	1	0	0	0	0	0	16	54	0	0	0	0	0	1
-fsh-generated/resources/CodeSystem-days-of-week-dk-supplement.json	2238	0	0	0	1	0	0	0	0	4	0	0	0	0	0	0	0	0	0	0	14	51	0	0	0	0	0	0
-fsh-generated/resources/CodeSystem-dk-core-d-ecpr-codes.json	1000	1	0	0	0	0	0	0	1	2	0	0	0	0	1	0	0	0	0	0	13	63	0	0	0	0	0	0
-fsh-generated/resources/CodeSystem-dk-core-municipality-codes-greenland.json	1445	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	12	66	0	0	0	0	0	0
-fsh-generated/resources/CodeSystem-dk-core-municipality-codes.json	17799	1	0	0	0	0	0	0	2	4	0	0	0	0	0	0	0	0	0	0	52	100	0	0	0	2	0	0
-fsh-generated/resources/CodeSystem-dk-marital-status.json	757	0	0	0	0	0	0	0	0	2	0	0	0	0	1	0	0	0	0	0	9	59	0	0	0	0	0	0
-fsh-generated/resources/CodeSystem-dk-relatedperson-relationshipcodes.json	1322	1	0	0	0	0	0	0	1	1	0	0	0	0	1	0	0	0	0	0	12	40	0	0	0	0	0	0
-fsh-generated/resources/CodeSystem-episode-of-care-status-dk-supplement.json	2381	0	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	14	46	0	0	1	0	0	0
-fsh-generated/resources/CodeSystem-publication-status-dk-supplement.json	2014	1	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	13	43	0	0	0	1	0	0
-fsh-generated/resources/CodeSystem-request-status-dk-supplement.json	2336	1	0	0	0	0	0	0	1	1	0	0	0	0	1	0	0	0	0	0	15	45	0	0	0	0	0	0
-fsh-generated/resources/CodeSystem-role-code-dk-supplement.json	3234	0	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	19	41	0	0	0	0	0	0
-fsh-generated/resources/CodeSystem-v2-0131-supplement.json	2232	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	16	45	0	0	0	0	0	0
-fsh-generated/resources/Condition-ConditionPressureUlcer.json	1251	1	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	10	22	0	0	0	0	0	0
-fsh-generated/resources/Condition-ElseGraviditet.json	980	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	8	27	0	0	0	0	0	0
-fsh-generated/resources/Condition-JohnDiabetes.json	1125	1	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	9	20	0	0	0	0	0	0
-fsh-generated/resources/Condition-JohnFracture.json	1155	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	10	19	0	0	0	0	0	0
-fsh-generated/resources/Condition-JohnMelanoma.json	1104	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	10	30	0	0	0	0	0	0
-fsh-generated/resources/Condition-JohnPacemaker.json	1097	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	10	20	0	0	0	0	0	0
-fsh-generated/resources/Device-BPMonitor.C4F312FFFE53F2C9.json	5585	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	19	19	0	0	0	0	0	0
-fsh-generated/resources/Device-Telma.FEEDDADADEADBEEF.json	6209	1	0	0	0	0	0	0	1	1	0	0	0	0	0	0	0	0	0	0	23	21	0	0	0	0	0	0
-fsh-generated/resources/Device-WeightScale.606405FFFECFC604.json	5575	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	18	22	0	0	0	0	0	0
-fsh-generated/resources/DiagnosticReport-ElseHomeNursingMeasurements.json	1396	1	0	0	0	0	0	0	1	1	0	0	0	0	0	0	0	0	0	0	17	30	0	0	0	0	0	0
-fsh-generated/resources/DiagnosticReport-ElseLaboratoryReport.json	1180	0	0	0	0	0	0	0	0	577	0	0	0	0	0	0	0	0	0	0	11	21	0	0	0	0	0	0
-fsh-generated/resources/DocumentReference-94e65db8-2f0c-4a2c-a7c9-06a160d59a12.json	4037	0	0	0	0	0	0	0	0	6	0	0	0	0	0	0	0	0	0	0	24	26	0	0	0	0	0	0
-fsh-generated/resources/DocumentReference-94e65db8-2f0c-4a2c-a7c9-06a160d59a13.json	3799	1	0	0	0	0	0	0	0	5	0	0	0	0	0	0	0	1	0	0	24	19	0	0	0	0	0	0
-fsh-generated/resources/Encounter-0c5e4905-5c2e-4254-8837-770c3724cd13.json	1047	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	11	20	0	0	0	0	0	0
-fsh-generated/resources/Encounter-915a3cfb-2f3e-477b-8a9d-5d86c30e4929.json	1031	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	9	24	0	0	0	0	0	0
-fsh-generated/resources/Group-BerggrenFamily.json	1838	1	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	11	26	0	0	0	0	0	0
-fsh-generated/resources/Group-JensenFamily.json	411	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	6	17	0	0	0	0	0	0
-fsh-generated/resources/Group-LauridsenFamily.json	1114	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	8	22	0	0	0	0	0	0
-fsh-generated/resources/Group-LevendefodtTwins2016.json	471	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	7	23	0	0	0	0	0	0
-fsh-generated/resources/Group-LevendefodtTwins2024.json	471	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	5	20	0	0	0	0	0	0
-fsh-generated/resources/Group-MosebryggerssenFamily.json	1147	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	8	19	0	0	0	0	0	0
-fsh-generated/resources/Location-ambulance.json	868	0	0	0	0	0	0	0	0	136	0	0	0	0	0	0	0	0	0	0	9	15	0	0	0	0	0	0
-fsh-generated/resources/Location-neuroradiologyUnit.json	888	1	0	0	1	0	0	0	0	154	0	0	0	0	0	0	0	0	0	0	8	17	0	0	0	0	0	0
-fsh-generated/resources/NamingSystem-cpr.json	1278	0	1	0	0	0	0	0	0	2	52	0	0	0	1	0	0	0	0	0	11	22	0	0	0	0	0	0
-fsh-generated/resources/NamingSystem-cvr.json	867	0	1	0	0	0	0	0	0	1	10	0	0	0	0	0	0	0	0	0	8	24	0	0	0	1	0	0
-fsh-generated/resources/NamingSystem-sor.json	1837	1	0	0	0	0	0	0	0	1	11	0	0	0	1	0	0	0	0	0	13	27	0	0	0	0	0	0
-fsh-generated/resources/Observation-CoincidentTimeStamp.0222.json	835	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	9	19	0	0	0	0	0	0
-fsh-generated/resources/Observation-ElseBloodPressure.json	2064	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	12	21	0	0	0	0	0	0
-fsh-generated/resources/Observation-ElseBodyTemperature.json	1214	1	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	10	17	0	0	0	0	0	0
-fsh-generated/resources/Observation-ElseConsciousness.json	1000	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	8	17	0	0	0	0	0	0
-fsh-generated/resources/Observation-ElseHeartRate.json	1203	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	9	20	0	0	0	0	0	0
-fsh-generated/resources/Observation-ElseINR.json	630	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	7	19	0	0	0	0	0	0
-fsh-generated/resources/Observation-ElseKalium.json	591	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	7	17	0	0	0	0	0	0
-fsh-generated/resources/Observation-ElseNatrium.json	591	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	7	15	0	0	0	0	0	0
-fsh-generated/resources/Observation-ElsePainVRS.json	930	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	8	25	0	0	0	0	0	0
-fsh-generated/resources/Observation-ElseRespirationRate.json	1202	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	9	20	0	0	0	0	0	0
-fsh-generated/resources/Observation-ElseUrinStix.json	968	1	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	7	18	0	0	0	0	0	0
-fsh-generated/resources/Observation-ElsesTOBSscore.json	765	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	8	19	0	0	0	0	0	0
-fsh-generated/resources/Observation-HeartRate.Poul.1974654.json	2251	1	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	14	18	0	0	0	0	0	0
-fsh-generated/resources/Observation-MaxBloodPressure.json	1912	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	12	20	0	0	0	0	0	0
-fsh-generated/resources/Observation-MaxBodyTemperature.json	1059	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	8	19	0	0	0	0	0	0
-fsh-generated/resources/Observation-MaxConsciousness.json	1097	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	8	16	0	0	0	0	0	0
-fsh-generated/resources/Observation-MaxGlasgowComaScale.json	2713	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	14	17	0	0	0	0	0	0
-fsh-generated/resources/Observation-MaxHeartRate.json	1050	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	8	18	0	0	0	0	0	0
-fsh-generated/resources/Observation-MaxRespirationRate.json	1112	0	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	10	16	0	0	0	0	0	0
-fsh-generated/resources/Observation-MaxSaturation.json	1010	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	8	17	0	0	0	0	0	0
-fsh-generated/resources/Observation-MaxVitalSignsPanel.json	995	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	8	22	0	0	0	0	0	0
-fsh-generated/resources/Observation-ObservationOxySatBasicObservationOrg.json	1030	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	13	17	0	0	0	0	0	1
-fsh-generated/resources/Observation-ObservationOxySatObservation.json	2164	0	0	0	0	0	0	0	1	225	0	0	0	0	0	0	0	0	0	0	13	24	0	0	0	0	0	0
-fsh-generated/resources/Observation-ObservationRespiratoryBasicObservation.json	885	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	9	21	0	0	0	0	0	0
-fsh-generated/resources/Observation-Weight.Poul.230221.json	2136	0	0	0	1	0	0	0	0	581	0	0	0	0	0	0	0	0	0	0	14	17	0	0	0	0	0	0
-fsh-generated/resources/Organization-154b8c96-a061-45bf-9ce4-1947c7c3c283.json	637	1	0	0	0	0	0	0	0	5	0	0	0	0	0	0	0	0	0	0	8	54	0	0	0	0	0	0
-fsh-generated/resources/Organization-19f9ee18-7677-4caf-88fe-8f6df2f2906e.json	743	0	0	0	0	0	0	0	0	140	0	0	0	0	0	0	0	0	0	0	12	58	0	0	0	0	0	0
-fsh-generated/resources/Organization-8510eec9-180b-4e9c-95b6-02fad9f853d3.json	657	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	7	14	0	0	0	0	0	0
-fsh-generated/resources/Organization-8fa7df76-bec2-4fe2-9a44-750030a0eda0.json	347	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	6	12	0	0	0	0	0	0
-fsh-generated/resources/Organization-CenterForDiabetes.json	576	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	10	13	0	0	0	0	0	0
-fsh-generated/resources/Organization-CenterForDiabetesTeamDiabetes.json	658	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	6	15	0	0	0	0	0	0
-fsh-generated/resources/Organization-CenterForDiabetesTeamHjerte.json	656	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	7	15	0	0	0	0	0	0
-fsh-generated/resources/Organization-CenterForDiabetesTeamKvalitet.json	658	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	7	15	0	0	0	0	0	0
-fsh-generated/resources/Organization-KliniskBiokemiHBY.json	290	1	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	6	15	0	0	0	0	0	0
-fsh-generated/resources/Organization-LaegerneHasserisBymidte.json	710	0	0	0	0	0	0	0	0	232	0	0	0	0	0	0	0	0	0	0	7	15	0	0	0	0	0	0
-fsh-generated/resources/Organization-b08997bb-4476-4dd0-84dd-2e297f809364.json	808	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	8	16	0	0	0	0	0	0
-fsh-generated/resources/Organization-dk-core-organization-1.json	278	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	6	12	0	0	0	0	0	0
-fsh-generated/resources/Parameters-expParam.json	286	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	5	15	0	0	0	0	0	0
-fsh-generated/resources/Patient-283.json	2116	0	0	0	0	0	0	0	1	2	0	0	0	0	0	0	0	0	0	0	10	15	0	0	0	0	0	0
-fsh-generated/resources/Patient-37628912-7816-47a3-acd8-396b610be142.json	484	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	17	14	0	0	0	0	0	0
-fsh-generated/resources/Patient-Aage.json	1258	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	9	13	0	0	0	0	0	0
-fsh-generated/resources/Patient-AliJensen.json	1259	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	7	14	0	0	0	0	0	0
-fsh-generated/resources/Patient-AndersJensen.json	1265	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	7	14	0	0	0	0	0	0
-fsh-generated/resources/Patient-AyaBerggren.json	1270	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	8	14	0	0	0	0	0	0
-fsh-generated/resources/Patient-BoVestergaard.json	1268	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	9	14	0	0	0	0	0	0
-fsh-generated/resources/Patient-BritaBerggren.json	1274	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	7	14	0	0	0	0	0	0
-fsh-generated/resources/Patient-Bruno.json	1263	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	8	15	0	0	0	0	0	0
-fsh-generated/resources/Patient-CaesarOestergaard.json	1303	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	7	16	0	0	0	0	0	0
-fsh-generated/resources/Patient-Confidential.json	1993	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	8	17	0	0	0	0	0	0
-fsh-generated/resources/Patient-DrengLevendefodt2016.json	632	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	7	17	0	0	0	0	0	0
-fsh-generated/resources/Patient-DrengLevendefodt2024.json	632	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	8	14	0	0	0	0	0	0
-fsh-generated/resources/Patient-EK.json	1526	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	9	14	0	0	0	0	0	0
-fsh-generated/resources/Patient-Einer.json	1576	0	0	0	0	0	0	0	1	1	0	0	0	0	0	0	0	0	0	0	9	16	0	0	0	0	0	0
-fsh-generated/resources/Patient-EllenLouise.json	1549	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	9	22	0	0	0	0	0	0
-fsh-generated/resources/Patient-ElseLauridsen.json	1530	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	9	15	0	0	0	0	0	0
-fsh-generated/resources/Patient-GitteNancy.json	1288	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	6	14	0	0	0	0	0	0
-fsh-generated/resources/Patient-JulianeJoergensen.json	1281	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	8	14	0	0	0	0	0	0
-fsh-generated/resources/Patient-KajaHansen.json	1266	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	8	12	0	0	0	0	0	0
-fsh-generated/resources/Patient-KirstenBerggren.json	1278	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	8	16	0	0	0	0	0	0
-fsh-generated/resources/Patient-KnutOdvar.json	1295	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	7	13	0	0	0	0	0	0
-fsh-generated/resources/Patient-LarsBerggren.json	1270	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	9	12	0	0	0	0	0	0
-fsh-generated/resources/Patient-Lonni.json	1578	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	10	15	0	0	0	0	0	0
-fsh-generated/resources/Patient-Magnus.json	1422	1	0	0	0	0	0	0	0	4	0	0	0	0	0	0	0	0	0	0	8	14	0	0	0	0	0	0
-fsh-generated/resources/Patient-Max.json	684	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	6	14	0	0	0	0	0	0
-fsh-generated/resources/Patient-MaxBerggren.json	1263	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	7	14	0	0	0	0	0	0
-fsh-generated/resources/Patient-MayJune.json	1597	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	10	17	0	0	0	0	0	0
-fsh-generated/resources/Patient-MuhammedAbdul.json	1267	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	9	13	0	0	0	0	0	0
-fsh-generated/resources/Patient-NancyAnn.json	1284	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	7	12	0	0	0	0	0	0
-fsh-generated/resources/Patient-NielsVendelboe.json	1268	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	7	13	0	0	0	0	0	0
-fsh-generated/resources/Patient-OddHaugen.json	1295	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	7	12	0	0	0	0	0	0
-fsh-generated/resources/Patient-PiaBerggren.json	1264	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	9	17	0	0	0	0	0	0
-fsh-generated/resources/Patient-PigeLevendefodt2016.json	633	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	6	13	0	0	0	0	0	0
-fsh-generated/resources/Patient-PigeLevendefodt2024.json	633	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	7	14	0	0	0	0	0	0
-fsh-generated/resources/Patient-Poul.json	628	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	6	18	0	0	0	0	0	0
-fsh-generated/resources/Patient-Rasmus.json	1421	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	14	14	0	0	0	0	0	0
-fsh-generated/resources/Patient-RikkeBerggren.json	1273	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	8	15	0	0	0	0	0	0
-fsh-generated/resources/Patient-RuddiBerggren.json	1271	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	7	17	0	0	0	0	0	0
-fsh-generated/resources/Patient-Schwendlund.json	1595	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	10	15	0	0	0	0	0	0
-fsh-generated/resources/Patient-SilleJune.json	1296	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	6	20	0	0	0	0	0	0
-fsh-generated/resources/Patient-Sverre.json	1425	1	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	9	15	0	0	0	0	0	0
-fsh-generated/resources/Patient-Torre.json	1424	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	9	18	0	0	0	0	0	0
-fsh-generated/resources/Patient-else.json	679	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	9	17	0	0	0	0	0	0
-fsh-generated/resources/Patient-john.json	842	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	8	16	0	0	0	0	0	0
-fsh-generated/resources/Patient-ukendt-D-eCPR.json	614	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	6	14	0	0	0	0	0	0
-fsh-generated/resources/Patient-ukendt-X-eCPR.json	425	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	6	15	0	0	0	0	0	0
-fsh-generated/resources/Patient-ukendt.json	619	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	6	14	0	0	0	0	0	0
-fsh-generated/resources/Practitioner-42cb9200-f421-4d08-8391-7d51a2503cb4.json	297	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	5	22	0	0	0	0	0	0
-fsh-generated/resources/Practitioner-AbrahamLaege.json	1138	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	9	13	0	0	0	0	0	0
-fsh-generated/resources/Practitioner-HanneSocialraadgiver.json	467	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	6	13	0	0	0	0	0	0
-fsh-generated/resources/Practitioner-SidselSygeplejerske.json	795	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	7	14	0	0	0	0	0	0
-fsh-generated/resources/PractitionerRole-AbrahamPractitionerRole.json	1036	0	0	0	0	0	0	0	0	602	0	0	0	0	0	0	0	0	0	0	9	30	0	0	0	0	0	0
-fsh-generated/resources/PractitionerRole-PlaceholderPractitionerRole.json	630	0	0	0	0	0	0	0	0	578	0	0	0	0	0	0	0	0	0	0	8	22	0	0	0	0	0	0
-fsh-generated/resources/RelatedPerson-AageRelatedToNancy.json	712	1	0	0	0	0	0	0	0	3	0	0	0	0	0	0	0	0	0	0	8	24	0	0	0	0	0	0
-fsh-generated/resources/RelatedPerson-AndersRelatedToAli.json	713	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	8	25	0	0	0	0	0	0
-fsh-generated/resources/RelatedPerson-BrunoRelatedToNancy.json	711	0	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	8	30	0	0	0	0	0	0
-fsh-generated/resources/RelatedPerson-Child.json	697	1	0	0	0	0	0	0	1	3	0	0	0	0	0	0	0	0	0	0	9	73	0	0	0	0	0	0
-fsh-generated/resources/RelatedPerson-EinerRelatedToEK.json	706	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	9	40	0	0	0	0	0	0
-fsh-generated/resources/RelatedPerson-EinerRelatedToEllen.json	718	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	7	28	0	0	0	0	0	0
-fsh-generated/resources/RelatedPerson-EinerRelatedToElse.json	719	1	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	9	21	0	0	0	0	0	0
-fsh-generated/resources/RelatedPerson-EinerRelatedToMagnus.json	714	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	9	33	0	0	0	0	0	0
-fsh-generated/resources/RelatedPerson-EinerRelatedToRasmus.json	714	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	8	22	0	0	0	0	0	0
-fsh-generated/resources/RelatedPerson-KirstenRelatedToAya.json	721	1	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	8	35	0	0	0	0	0	0
-fsh-generated/resources/RelatedPerson-KirstenRelatedToGitte.json	722	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	8	27	0	0	0	0	0	0
-fsh-generated/resources/RelatedPerson-KirstenRelatedToLars.json	723	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	10	18	0	0	0	0	0	0
-fsh-generated/resources/RelatedPerson-KirstenRelatedToPia.json	721	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	9	27	0	0	0	0	0	0
-fsh-generated/resources/RelatedPerson-KirstenRelatedToRikke.json	725	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	8	32	0	0	0	0	0	0
-fsh-generated/resources/RelatedPerson-LonniRelatedToEK.json	708	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	11	41	0	0	0	0	0	0
-fsh-generated/resources/RelatedPerson-LonniRelatedToEiner.json	714	0	0	0	0	0	0	0	1	1	0	0	0	0	0	0	0	0	0	0	8	34	0	0	0	0	0	0
-fsh-generated/resources/RelatedPerson-LonniRelatedToEllen.json	720	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	8	24	0	0	0	0	0	0
-fsh-generated/resources/RelatedPerson-LonniRelatedToElse.json	721	1	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	8	22	0	0	0	0	0	0
-fsh-generated/resources/RelatedPerson-LonniRelatedToMagnus.json	716	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	8	31	0	0	0	0	0	0
-fsh-generated/resources/RelatedPerson-LonniRelatedToRasmus.json	716	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	9	27	0	0	0	0	0	0
-fsh-generated/resources/RelatedPerson-MayJuneGuardianOfSverre.json	732	1	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	7	18	0	0	0	0	0	0
-fsh-generated/resources/RelatedPerson-MayJuneGuardianOfTorre.json	730	0	0	0	0	0	0	0	1	1	0	0	0	0	0	0	0	0	0	0	9	25	0	0	0	0	0	0
-fsh-generated/resources/RelatedPerson-MayJuneRelatedToKnut.json	730	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	8	27	0	0	0	0	0	0
-fsh-generated/resources/RelatedPerson-MayJuneRelatedToOdd.json	729	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	8	31	0	0	0	0	0	0
-fsh-generated/resources/RelatedPerson-MayJuneRelatedToSchwendlund.json	739	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	8	32	0	0	0	0	0	0
-fsh-generated/resources/RelatedPerson-MayJuneRelatedToSille.json	731	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	9	27	0	0	0	0	0	0
-fsh-generated/resources/RelatedPerson-MayJuneRelatedToSverre.json	729	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	9	23	0	0	0	0	0	0
-fsh-generated/resources/RelatedPerson-MayJuneRelatedToTorre.json	727	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	8	20	0	0	0	0	0	0
-fsh-generated/resources/RelatedPerson-NancyGuardianOfAage.json	729	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	10	21	0	0	0	0	0	0
-fsh-generated/resources/RelatedPerson-NancyGuardianOfBrita.json	739	0	0	0	0	0	0	0	1	1	0	0	0	0	0	0	0	0	0	0	9	28	0	0	0	0	0	0
-fsh-generated/resources/RelatedPerson-NancyRelatedToBrita.json	736	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	8	23	0	0	0	0	0	0
-fsh-generated/resources/RelatedPerson-NancyRelatedToGitte.json	735	1	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	10	23	0	0	0	0	0	0
-fsh-generated/resources/RelatedPerson-NancyRelatedToKirsten.json	740	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	7	23	0	0	0	0	0	0
-fsh-generated/resources/RelatedPerson-NancyRelatedToMax.json	732	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	11	17	0	0	0	0	0	0
-fsh-generated/resources/RelatedPerson-NancyRelatedToRuddi.json	736	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	7	26	0	0	0	0	0	0
-fsh-generated/resources/RelatedPerson-RuddiGuardianOfRikke.json	722	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	10	18	0	0	0	0	0	0
-fsh-generated/resources/RelatedPerson-SchwendlundRelatedToKnut.json	732	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	7	19	0	0	0	0	0	0
-fsh-generated/resources/RelatedPerson-SchwendlundRelatedToOdd.json	731	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	9	22	0	0	0	0	0	0
-fsh-generated/resources/RelatedPerson-SchwendlundRelatedToSille.json	733	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	8	21	0	0	0	0	0	0
-fsh-generated/resources/RelatedPerson-SchwendlundRelatedToSverre.json	731	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	9	23	0	0	0	0	0	0
-fsh-generated/resources/RelatedPerson-SchwendlundRelatedToTorre.json	729	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	8	27	0	0	0	0	0	0
-fsh-generated/resources/RelatedPerson-TwoRelations.json	882	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	9	25	0	0	0	0	0	0
-fsh-generated/resources/ServiceRequest-HenvisningFraLageTilSygehus.json	541	1	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	7	37	0	0	0	0	0	0
-fsh-generated/resources/ServiceRequest-JohnsServiceRequest.json	1097	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	8	26	0	0	0	0	0	0
-fsh-generated/resources/ServiceRequest-MaxServiceRequest.json	1095	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	7	33	0	0	0	0	0	0
-fsh-generated/resources/StructureDefinition-ConditionLastAssertedDate.json	1635	0	0	3	0	0	0	0	0	25	0	0	0	0	0	0	0	0	0	0	40	949	0	0	0	1	0	0
-fsh-generated/resources/StructureDefinition-NotFollowedAnymore.json	1345	1	0	3	0	0	0	0	0	4	0	0	0	0	1	0	0	0	0	0	38	210	0	0	0	0	0	0
-fsh-generated/resources/StructureDefinition-dk-core-RegionalSubDivisionCodes.json	1782	0	0	4	0	0	0	0	0	10	0	0	0	0	0	0	0	0	0	0	65	257	0	0	0	1	0	0
-fsh-generated/resources/StructureDefinition-dk-core-authorization-identifier.json	1544	1	0	3	0	0	0	0	0	3	0	0	0	0	1	0	0	1	0	0	50	192	0	0	0	1	0	0
-fsh-generated/resources/StructureDefinition-dk-core-basic-observation.json	3335	0	0	49	0	0	0	0	1	67	0	0	1	0	0	0	0	2	0	0	512	6682	0	0	0	13	1	1
-fsh-generated/resources/StructureDefinition-dk-core-care-provider.json	1478	1	0	3	0	0	0	0	0	3	0	0	0	0	1	0	0	0	0	0	38	208	0	0	0	1	0	1
-fsh-generated/resources/StructureDefinition-dk-core-condition.json	6246	1	0	11	0	0	0	0	0	32	0	0	0	0	0	0	0	1	0	0	298	924	0	1	0	8	0	0
-fsh-generated/resources/StructureDefinition-dk-core-cpr-identifier.json	1741	0	0	3	0	0	0	0	0	3	0	0	0	0	1	0	0	0	0	0	53	236	0	0	0	3	0	1
-fsh-generated/resources/StructureDefinition-dk-core-cvr-identifier.json	1894	1	0	5	0	0	0	0	0	3	0	0	0	0	0	0	0	1	0	0	62	231	0	0	0	1	0	0
-fsh-generated/resources/StructureDefinition-dk-core-d-ecpr-identifier.json	1912	0	0	3	1	0	0	0	0	4	0	0	0	0	1	0	0	0	0	0	59	339	0	0	0	1	0	0
-fsh-generated/resources/StructureDefinition-dk-core-diagnostic-report.json	5470	1	0	6	0	0	0	0	0	6	0	0	0	0	0	0	0	0	0	0	161	327	0	0	0	5	0	0
-fsh-generated/resources/StructureDefinition-dk-core-encounter.json	3165	0	0	13	0	0	0	0	0	7	0	0	0	0	1	0	0	1	0	0	220	347	0	0	0	5	0	1
-fsh-generated/resources/StructureDefinition-dk-core-gln-identifier.json	2030	1	0	4	0	0	0	0	0	3	0	0	0	0	0	0	0	1	0	0	54	240	0	0	0	1	0	0
-fsh-generated/resources/StructureDefinition-dk-core-kombit-org-identifier.json	1354	0	0	4	0	0	0	0	0	2	0	0	0	0	1	0	0	0	0	0	53	242	0	0	0	1	0	0
-fsh-generated/resources/StructureDefinition-dk-core-location.json	1360	0	0	5	0	0	0	0	0	4	0	0	1	0	0	0	0	0	0	0	111	269	0	0	0	2	0	0
-fsh-generated/resources/StructureDefinition-dk-core-minimaldocumentreference.json	4284	1	0	10	0	0	0	0	0	15	0	0	0	0	1	0	0	1	0	0	252	431	0	0	0	7	1	1
-fsh-generated/resources/StructureDefinition-dk-core-municipalityCodes.json	1695	0	0	6	0	0	0	0	0	3	0	0	0	0	1	0	0	1	0	0	54	279	0	0	0	1	0	0
-fsh-generated/resources/StructureDefinition-dk-core-observation.json	12835	1	0	1	0	0	0	0	0	62	0	0	0	0	0	0	0	2	0	0	676	643	1	0	0	17	0	2
-fsh-generated/resources/StructureDefinition-dk-core-organization.json	5795	0	0	12	0	0	0	0	0	17	0	0	0	0	1	0	0	2	0	0	210	341	0	0	0	4	0	1
-fsh-generated/resources/StructureDefinition-dk-core-patient.json	8513	1	0	23	0	0	0	0	0	16	0	0	1	0	0	0	0	1	0	0	303	1172	0	0	0	6	0	1
-fsh-generated/resources/StructureDefinition-dk-core-person-servicerequest.json	6463	0	0	17	0	0	0	0	0	11	0	0	0	0	1	0	0	1	0	0	296	384	0	0	0	5	0	1
-fsh-generated/resources/StructureDefinition-dk-core-planned-end-date.json	1311	1	0	1	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	37	161	0	0	0	2	0	0
-fsh-generated/resources/StructureDefinition-dk-core-planned-start-date.json	1327	0	0	2	0	0	0	0	0	2	0	0	0	0	1	0	0	0	0	0	38	233	0	0	0	0	0	0
-fsh-generated/resources/StructureDefinition-dk-core-practitioner-role.json	1563	0	0	5	0	0	0	0	0	3	0	0	0	0	0	0	0	1	0	0	107	244	0	0	0	3	0	0
-fsh-generated/resources/StructureDefinition-dk-core-practitioner.json	2247	1	0	5	0	0	0	0	0	17	0	0	0	0	1	0	0	0	0	0	117	284	0	0	0	2	0	1
-fsh-generated/resources/StructureDefinition-dk-core-producent-id.json	967	0	0	2	0	0	0	0	0	3	0	0	0	0	1	0	0	0	0	0	50	197	0	0	0	3	0	0
-fsh-generated/resources/StructureDefinition-dk-core-related-person.json	3607	0	0	5	0	0	0	0	0	5	0	0	0	0	0	0	0	1	0	0	142	363	0	0	0	3	1	0
-fsh-generated/resources/StructureDefinition-dk-core-sor-identifier.json	1473	1	0	2	0	0	0	0	0	3	0	0	0	0	1	0	0	0	0	0	57	169	0	0	0	1	0	0
-fsh-generated/resources/StructureDefinition-dk-core-x-ecpr-identifier.json	1824	1	0	1	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	54	217	0	0	0	1	0	0
-fsh-generated/resources/StructureDefinition-ipa-dk-core-condition.json	880	0	0	8	0	0	0	0	0	11	0	0	0	0	1	0	0	1	0	0	219	390	0	0	0	4	0	1
-fsh-generated/resources/StructureDefinition-ipa-dk-core-observation.json	1127	1	0	19	0	0	0	0	0	14	0	0	1	0	0	0	0	3	0	0	453	580	0	0	0	8	0	2
-fsh-generated/resources/StructureDefinition-ipa-dk-core-patient.json	860	0	0	9	1	0	0	0	0	9	0	0	0	0	1	0	0	0	0	0	202	337	0	0	1	5	0	1
-fsh-generated/resources/StructureDefinition-ipa-dk-core-practitioner.json	910	1	0	5	0	0	0	0	0	7	0	0	0	0	0	0	0	1	0	0	99	265	0	0	0	1	0	0
-fsh-generated/resources/StructureDefinition-ipa-dk-core-practitionerrole.json	951	0	0	3	0	0	0	0	0	3	0	0	0	0	1	0	0	0	0	0	98	250	0	0	0	2	0	0
-fsh-generated/resources/ValueSet-DkCoreDeCPRValueSet.json	420	24	0	0	0	0	0	0	1	389	0	0	0	0	0	0	0	0	0	0	10	50	0	0	0	0	0	0
-fsh-generated/resources/ValueSet-DkCoreProfessionGroupValueSet.json	460	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	7	53	0	0	0	1	0	0
-fsh-generated/resources/ValueSet-dk-core-IEEEBasicObservation.json	13723	1	0	0	0	0	0	0	0	641	0	0	0	0	0	0	0	0	0	0	28	62	0	0	0	0	0	0
-fsh-generated/resources/ValueSet-dk-core-LoincBasicObservation.json	1615	0	0	0	0	0	0	0	0	777	0	0	0	0	1	0	0	0	0	0	13	51	0	0	0	1	0	0
-fsh-generated/resources/ValueSet-dk-core-LoincDiagnosticDocumentTypes.json	1076	1	0	0	0	0	0	0	0	682	0	0	0	0	0	0	0	0	0	0	8	716	0	0	0	0	0	0
-fsh-generated/resources/ValueSet-dk-core-LoincLabStudyTypes.json	1260	0	0	0	0	0	0	0	1	650	0	0	0	0	1	0	0	0	0	0	11	687	0	0	0	1	0	0
-fsh-generated/resources/ValueSet-dk-core-MunicipalityCodes.json	560	0	0	0	0	0	0	0	0	4	0	0	0	0	0	0	0	0	0	0	8	65	0	0	0	2	0	0
-fsh-generated/resources/ValueSet-dk-core-NPUBasicObservation.json	1037	0	0	0	0	0	0	0	0	159	0	0	0	0	1	0	0	0	0	0	7	43	0	0	0	0	0	0
-fsh-generated/resources/ValueSet-dk-core-RegionalSubDivisionCodes.json	754	1	0	0	0	0	0	0	0	621	0	0	0	0	1	0	0	0	0	0	12	658	0	0	0	0	0	0
-fsh-generated/resources/ValueSet-dk-core-RelatedPersonRelationshipTypes.json	1688	0	0	0	0	0	0	0	0	1026	0	0	0	0	0	0	0	0	0	0	11	96	0	0	0	1	0	0
-fsh-generated/resources/ValueSet-dk-core-SCTBasicObservation.json	3181	0	0	0	0	0	0	0	0	551	0	0	0	0	1	0	0	0	0	0	18	61	0	0	0	2	0	0
-fsh-generated/resources/ValueSet-dk-core-SCTLaboratorySpecialities.json	1356	1	0	0	0	0	0	0	0	247	0	0	0	0	0	0	0	0	0	0	13	382	0	0	0	1	0	1
-fsh-generated/resources/ValueSet-dk-core-TechniquesSCTCodes.json	999	0	0	0	0	0	0	0	0	174	0	0	0	0	1	0	0	0	0	0	10	39	0	0	0	0	0	0
-fsh-generated/resources/ValueSet-dk-core-UCUM-BasicUnits.json	1358	0	0	0	0	0	0	0	0	593	0	0	0	0	0	0	0	0	0	0	14	39	0	0	0	0	0	0
-fsh-generated/resources/ValueSet-dk-core-encounter-priority.json	611	1	0	0	0	0	0	0	1	505	0	0	0	0	1	0	0	0	0	0	7	496	0	0	0	0	0	0
-fsh-generated/resources/ValueSet-dk-core-practice-setting-code.json	4370	0	0	0	0	0	0	0	0	389	0	0	0	0	0	0	0	0	0	0	18	697	0	0	0	2	0	0
-fsh-generated/resources/ValueSet-dk-core-practice-setting-exclude-lab-code.json	1074	0	0	0	0	0	0	0	0	4	0	0	0	0	1	0	0	0	0	0	8	59	0	0	0	1	0	0
-fsh-generated/resources/ValueSet-dk-core-priority-codes.json	672	0	0	0	0	0	0	0	0	9	0	0	0	0	0	0	0	0	0	0	11	43	0	0	0	0	0	0
-fsh-generated/resources/ValueSet-dk-core-servicerequest-codes.json	12568	1	0	0	0	0	0	0	1	417	0	0	0	0	1	0	0	0	0	0	28	719	0	0	0	2	0	0
-fsh-generated/resources/ValueSet-dk-marital-status.json	1504	0	0	0	0	0	0	0	0	8	0	0	0	0	0	0	0	0	0	0	9	49	0	0	0	0	0	0
-fsh-generated/resources/ValueSet-extended-patient-contactrelationship.json	667	1	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	7	57	0	0	0	1	0	0
-fsh-generated/resources/ValueSet-sor-organization-type.json	5011	0	0	0	0	0	0	0	0	202	0	0	0	0	1	0	0	0	0	0	27	388	0	0	0	2	0	0
-/fsh-generated/includes/fsh-link-references.md	14351	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0
-/fsh-generated/includes/menu.xml	1395	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
-/input/pagecontent/StructureDefinition-dk-core-organization-intro.md	2441	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
-/input/pagecontent/StructureDefinition-dk-core-minimaldocumentreference-intro.md	1983	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
-/input/pagecontent/StructureDefinition-dk-core-patient-notes.md	134	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0
-/input/pagecontent/StructureDefinition-dk-core-practitioner-role-intro.md	220	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
-/input/pagecontent/terminology.xml	1160	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	19	0	0	0	0	0	0
-/input/pagecontent/StructureDefinition-dk-core-condition-intro.md	4752	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
-/input/pagecontent/guidance.md	2026	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
-/input/pagecontent/StructureDefinition-ipa-dk-core-practitionerrole-intro.md	541	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
-/input/pagecontent/StructureDefinition-dk-core-practitioner-intro.md	1967	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
-/input/pagecontent/StructureDefinition-dk-core-diagnostic-report-intro.md	6511	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
-/input/pagecontent/StructureDefinition-dk-core-encounter-intro.md	4659	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0
-/input/pagecontent/StructureDefinition-dk-core-basic-observation-intro.md	6996	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
-/input/pagecontent/StructureDefinition-dk-core-location-intro.md	220	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
-/input/pagecontent/StructureDefinition-ipa-dk-core-practitioner-intro.md	505	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
-/input/pagecontent/StructureDefinition-ipa-dk-core-observation-intro.md	502	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
-/input/pagecontent/index.md	11390	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0
-/input/pagecontent/StructureDefinition-dk-core-observation-intro.md	10648	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
-/input/pagecontent/StructureDefinition-ipa-dk-core-patient-intro.md	872	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
-/input/pagecontent/StructureDefinition-ipa-dk-core-condition-intro.md	487	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
-/input/pagecontent/StructureDefinition-dk-core-related-person-intro.md	4778	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
-/input/pagecontent/StructureDefinition-dk-core-patient-intro.md	7712	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
-/input/pagecontent/StructureDefinition-dk-core-person-servicerequest-intro.md	3294	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0
-/input/pagecontent/StructureDefinition-IPADkCoreObservation-intro.md	491	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
-/input/pagecontent/downloads.md	557	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
-/input/pagecontent/profiles.xml	2036	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	7	0	0	0	0	0	0
-/input/pagecontent/Bundle-ContinuaBundleWithDevice-intro.md	5158	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
-/input/pagecontent/extensions.xml	250	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	8	0	0	0	0	0	0
-/template/config	0	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
-/template/config/_config.yml	140	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
-/input/images	0	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
-/input/images/placeholder.txt	0	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
-/temp/pages/_includes/artifacts.xml	96867	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	2	0	0	0	0	0	0
+Source File	Size	loadResources	load	generateSnapshots	load-configure	scan	loadDepInfo	loadInfo	checkR4R4B	generateNarratives	validate	loadLists	checkConformanceResources	checkConformanceResources2	checkConformanceResources3	generateLogicalMaps	validateExpressions	scanForUsageStats	checkURLsUnique	processProvenanceDetails	translate	generate1	generate2	generateLogicals	makeDependencies	generateExampleZip	generateValidationPack	scanProfilesForR5	scanExamplesForR5
+/fsh-generated/resources/ImplementationGuide-hl7.fhir.dk.core.json	95721	-	0	0	0	0	0	0	5	7	0	0	1	0	0	0	0	1	0	0	0	108	109	0	0	0	7	0	1
+fsh-generated/resources/Bundle-ContinuaBundleWithDevice.json	30424	3	3	0	2	0	0	0	1	862	0	0	0	0	0	0	0	0	0	0	0	19	35	0	0	0	0	0	1
+fsh-generated/resources/Bundle-ElsesTOBS.json	12525	1	2	0	0	0	0	0	1	6	0	0	0	0	0	0	0	0	0	0	0	11	19	0	0	0	0	0	0
+fsh-generated/resources/Bundle-MaxTOKS.json	14196	2	1	0	0	0	0	0	0	4	0	0	0	0	0	0	0	0	0	0	0	12	18	0	0	0	0	0	0
+fsh-generated/resources/CarePlan-ChildhoodVaccinationProgramme.json	4716	0	0	0	0	0	0	0	1	5	0	0	0	0	0	0	0	0	0	0	0	9	11	0	0	0	0	0	0
+fsh-generated/resources/CarePlan-SeasonalVaccinationProgramme65Plus.json	1263	1	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	6	7	0	0	0	0	0	0
+fsh-generated/resources/CodeSystem-DkCoreProfessionGroupCodes.json	1930	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	6	38	0	0	0	0	0	0
+fsh-generated/resources/CodeSystem-address-type-dk-supplement.json	1222	1	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	6	29	0	0	0	1	0	0
+fsh-generated/resources/CodeSystem-address-use-dk-supplement.json	1461	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	6	27	0	0	0	0	0	0
+fsh-generated/resources/CodeSystem-administrative-gender-supplement.json	1074	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	6	27	0	0	0	0	0	0
+fsh-generated/resources/CodeSystem-care-team-status-dk-supplement.json	1793	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	5	24	0	0	0	0	0	0
+fsh-generated/resources/CodeSystem-consent-state-codes-dk-supplement.json	2064	1	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	7	25	0	0	0	0	0	0
+fsh-generated/resources/CodeSystem-days-of-week-dk-supplement.json	2238	0	0	0	0	0	0	0	1	1	0	0	0	0	0	0	0	0	0	0	0	6	33	0	0	0	0	0	0
+fsh-generated/resources/CodeSystem-dk-core-d-ecpr-codes.json	1000	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	6	25	0	0	0	0	0	0
+fsh-generated/resources/CodeSystem-dk-core-municipality-codes-greenland.json	1445	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	6	23	0	0	0	1	0	0
+fsh-generated/resources/CodeSystem-dk-core-municipality-codes.json	17805	2	0	0	0	0	0	0	1	2	0	0	0	0	0	0	0	1	0	0	0	14	45	0	0	0	0	0	0
+fsh-generated/resources/CodeSystem-dk-marital-status.json	757	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	6	22	0	0	0	0	0	0
+fsh-generated/resources/CodeSystem-dk-relatedperson-relationshipcodes.json	1322	1	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	6	23	0	0	0	1	0	0
+fsh-generated/resources/CodeSystem-episode-of-care-status-dk-supplement.json	2381	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	6	24	0	0	0	0	0	0
+fsh-generated/resources/CodeSystem-publication-status-dk-supplement.json	2014	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	6	25	0	0	0	0	0	0
+fsh-generated/resources/CodeSystem-request-status-dk-supplement.json	2336	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	6	24	0	0	0	0	0	0
+fsh-generated/resources/CodeSystem-role-code-dk-supplement.json	3234	1	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	7	26	0	0	0	0	0	0
+fsh-generated/resources/CodeSystem-v2-0131-supplement.json	2232	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	6	31	0	0	0	0	0	0
+fsh-generated/resources/Condition-ConditionPressureUlcer.json	1251	1	0	0	0	0	0	0	0	6	0	0	0	0	0	0	0	0	0	0	0	5	7	0	0	0	0	0	0
+fsh-generated/resources/Condition-ElseGraviditet.json	1009	0	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	5	8	0	0	0	0	0	0
+fsh-generated/resources/Condition-ElseHypertension.json	1038	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	5	6	0	0	0	0	0	0
+fsh-generated/resources/Condition-ElseSalmonellaArthritis.json	1212	0	0	0	0	0	0	0	1	1	0	0	0	0	0	1	0	0	0	0	0	5	7	0	0	0	0	0	0
+fsh-generated/resources/Condition-JohnDiabetes.json	1286	1	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	5	7	0	0	0	0	0	0
+fsh-generated/resources/Condition-JohnFracture.json	1471	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	5	9	0	0	0	0	0	0
+fsh-generated/resources/Condition-JohnMelanoma.json	1128	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	5	7	0	0	0	0	0	0
+fsh-generated/resources/Condition-JohnPacemaker.json	1117	1	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	5	7	0	0	0	0	0	0
+fsh-generated/resources/Device-BPMonitor.C4F312FFFE53F2C9.json	5585	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	7	8	0	0	0	0	0	0
+fsh-generated/resources/Device-Telma.FEEDDADADEADBEEF.json	6209	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	7	8	0	0	0	0	0	0
+fsh-generated/resources/Device-WeightScale.606405FFFECFC604.json	5575	0	0	0	0	0	0	0	1	1	0	0	0	0	0	0	0	0	0	0	0	7	9	0	0	0	0	0	0
+fsh-generated/resources/DiagnosticReport-ElseHomeNursingMeasurements.json	1416	0	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	6	8	0	0	0	0	0	0
+fsh-generated/resources/DiagnosticReport-ElseLaboratoryReport.json	1200	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	6	9	0	0	0	0	0	0
+fsh-generated/resources/DocumentReference-94e65db8-2f0c-4a2c-a7c9-06a160d59a12.json	4337	0	0	0	0	0	0	0	0	4	0	0	0	0	0	0	0	0	0	0	0	7	15	0	0	0	0	0	0
+fsh-generated/resources/DocumentReference-94e65db8-2f0c-4a2c-a7c9-06a160d59a13.json	4099	1	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	6	14	0	0	0	0	0	0
+fsh-generated/resources/Encounter-0c5e4905-5c2e-4254-8837-770c3724cd13.json	1047	0	0	0	0	0	0	0	0	303	0	0	0	0	0	0	0	0	0	0	0	5	7	0	0	0	0	0	0
+fsh-generated/resources/Encounter-915a3cfb-2f3e-477b-8a9d-5d86c30e4929.json	1031	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	5	7	0	0	0	0	0	0
+fsh-generated/resources/Endpoint-OrthopedicDepartmentEndpoint.json	824	1	0	0	0	0	0	0	0	7	0	0	0	0	0	0	0	0	0	0	0	5	7	0	0	0	0	0	0
+fsh-generated/resources/Group-BerggrenFamily.json	1838	0	0	0	0	0	0	0	0	6	0	0	0	0	0	0	0	0	0	0	0	5	16	0	0	0	1	0	0
+fsh-generated/resources/Group-JensenFamily.json	411	0	0	0	0	0	0	0	0	4	0	0	0	0	0	0	0	0	0	0	0	4	7	0	0	0	0	0	0
+fsh-generated/resources/Group-LauridsenFamily.json	1114	0	0	0	0	0	0	0	1	3	0	0	0	0	0	0	0	0	0	0	0	5	10	0	0	0	0	0	0
+fsh-generated/resources/Group-LevendefodtTwins2016.json	471	1	0	0	0	0	0	0	0	3	0	0	0	0	0	0	0	0	0	0	0	4	7	0	0	0	0	0	0
+fsh-generated/resources/Group-LevendefodtTwins2024.json	471	0	0	0	0	0	0	0	0	5	0	0	0	0	0	0	0	0	0	0	0	5	7	0	0	0	0	0	1
+fsh-generated/resources/Group-MosebryggerssenFamily.json	1147	0	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	4	9	0	0	0	0	0	0
+fsh-generated/resources/Immunization-ChildImmunizationDiTeKiPolHib1.json	1076	0	0	0	0	0	0	0	0	3	0	0	0	0	0	0	0	0	0	0	0	5	8	0	0	0	0	0	0
+fsh-generated/resources/Immunization-ChildImmunizationDiTeKiPolHib2.json	1076	1	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	4	7	0	0	0	0	0	0
+fsh-generated/resources/Immunization-ChildImmunizationPneumococcal1.json	1081	0	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	4	7	0	0	0	0	0	0
+fsh-generated/resources/Immunization-ChildImmunizationPneumococcal2.json	1081	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	5	7	0	0	0	0	0	0
+fsh-generated/resources/Immunization-JohnImmunizationCitizenReported.json	1084	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	5	8	0	0	0	0	0	0
+fsh-generated/resources/Immunization-JohnImmunizationInfluvac.json	1067	1	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	5	7	0	0	0	0	0	0
+fsh-generated/resources/Immunization-JohnImmunizationNegativeConsent.json	1213	0	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	4	7	0	0	0	0	0	0
+fsh-generated/resources/Location-ambulance.json	868	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	4	6	0	0	0	0	0	0
+fsh-generated/resources/Location-neuroradiologyUnit.json	888	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	4	7	0	0	0	0	0	0
+fsh-generated/resources/NamingSystem-cpr.json	1272	1	1	0	0	0	0	0	0	1	22	0	0	0	0	0	0	0	0	0	0	5	9	0	0	0	0	0	0
+fsh-generated/resources/NamingSystem-cvr.json	861	0	1	0	0	0	0	0	0	1	6	0	0	0	0	0	0	0	0	0	0	4	8	0	0	0	1	0	0
+fsh-generated/resources/NamingSystem-sor.json	1830	0	1	0	0	0	0	0	0	1	5	0	0	0	0	0	0	0	0	0	0	4	16	0	0	0	0	0	0
+fsh-generated/resources/Observation-CoincidentTimeStamp.0222.json	835	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	4	9	0	0	0	0	0	0
+fsh-generated/resources/Observation-ElseBloodPressure.json	2084	1	0	0	0	0	0	0	1	1	0	0	0	0	0	0	0	0	0	0	0	4	8	0	0	0	0	0	0
+fsh-generated/resources/Observation-ElseBodyTemperature.json	1234	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	4	8	0	0	0	0	0	0
+fsh-generated/resources/Observation-ElseConsciousness.json	1000	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	5	6	0	0	0	0	0	0
+fsh-generated/resources/Observation-ElseHeartRate.json	1223	1	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	1	0	0	0	6	7	0	0	0	0	0	0
+fsh-generated/resources/Observation-ElseINR.json	716	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	4	7	0	0	0	0	0	0
+fsh-generated/resources/Observation-ElseKalium.json	677	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	5	7	0	0	0	0	0	0
+fsh-generated/resources/Observation-ElseNatrium.json	677	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	4	6	0	0	0	0	0	0
+fsh-generated/resources/Observation-ElsePainVRS.json	1031	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	5	6	0	0	0	0	0	0
+fsh-generated/resources/Observation-ElseRespirationRate.json	1222	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	4	7	0	0	0	0	0	0
+fsh-generated/resources/Observation-ElseUrinStix.json	1068	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	4	7	0	0	0	0	0	0
+fsh-generated/resources/Observation-ElsesTOBSscore.json	765	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	4	8	0	0	0	0	0	0
+fsh-generated/resources/Observation-HeartRate.Poul.1974654.json	2251	1	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	5	9	0	0	0	0	0	0
+fsh-generated/resources/Observation-MaxBloodPressure.json	2020	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	4	8	0	0	0	0	0	0
+fsh-generated/resources/Observation-MaxBodyTemperature.json	1167	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	5	7	0	0	0	0	0	0
+fsh-generated/resources/Observation-MaxConsciousness.json	1272	0	0	0	0	0	0	0	1	1	0	0	0	0	0	0	0	0	0	0	0	3	7	0	0	0	0	0	0
+fsh-generated/resources/Observation-MaxGlasgowComaScale.json	2801	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	5	14	0	0	0	0	0	0
+fsh-generated/resources/Observation-MaxHeartRate.json	1158	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	6	7	0	0	0	0	0	0
+fsh-generated/resources/Observation-MaxRespirationRate.json	1220	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	4	10	0	0	0	0	0	0
+fsh-generated/resources/Observation-MaxSaturation.json	1118	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	4	8	0	0	1	0	0	0
+fsh-generated/resources/Observation-MaxVitalSignsPanel.json	1083	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	5	7	0	0	0	0	0	0
+fsh-generated/resources/Observation-ObservationOxySatBasicObservationOrg.json	1030	0	0	0	0	0	0	0	0	5	0	0	0	0	0	0	0	0	0	0	0	3	8	0	0	0	0	0	0
+fsh-generated/resources/Observation-ObservationOxySatObservation.json	2164	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	5	9	0	0	0	0	0	0
+fsh-generated/resources/Observation-ObservationRespiratoryBasicObservation.json	885	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	4	7	0	0	0	0	0	0
+fsh-generated/resources/Observation-Weight.Poul.230221.json	2136	1	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	4	9	0	0	0	0	0	0
+fsh-generated/resources/Organization-154b8c96-a061-45bf-9ce4-1947c7c3c283.json	637	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	4	7	0	0	0	0	0	0
+fsh-generated/resources/Organization-19f9ee18-7677-4caf-88fe-8f6df2f2906e.json	656	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	4	6	0	0	0	0	0	0
+fsh-generated/resources/Organization-8510eec9-180b-4e9c-95b6-02fad9f853d3.json	570	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	4	6	0	0	0	0	0	0
+fsh-generated/resources/Organization-8fa7df76-bec2-4fe2-9a44-750030a0eda0.json	347	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	4	6	0	0	0	0	0	0
+fsh-generated/resources/Organization-CenterForDiabetes.json	576	0	0	0	0	0	0	0	1	1	0	0	0	0	0	0	0	0	0	0	0	4	6	0	0	0	0	0	0
+fsh-generated/resources/Organization-CenterForDiabetesTeamDiabetes.json	658	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	4	6	0	0	0	0	0	0
+fsh-generated/resources/Organization-CenterForDiabetesTeamHjerte.json	656	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	3	6	0	0	0	0	0	0
+fsh-generated/resources/Organization-CenterForDiabetesTeamKvalitet.json	658	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	4	6	0	0	0	0	0	0
+fsh-generated/resources/Organization-KliniskBiokemiHBY.json	290	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	3	13	0	0	0	0	0	0
+fsh-generated/resources/Organization-LaegerneHasserisBymidte.json	710	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	3	6	0	0	0	0	0	0
+fsh-generated/resources/Organization-b08997bb-4476-4dd0-84dd-2e297f809364.json	721	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	4	8	0	0	0	0	0	0
+fsh-generated/resources/Organization-dk-core-organization-1.json	278	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	4	5	0	0	0	0	0	0
+fsh-generated/resources/Parameters-expParam.json	286	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	3	8	0	0	0	0	0	0
+fsh-generated/resources/Patient-283.json	2116	1	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	4	7	0	0	0	0	0	0
+fsh-generated/resources/Patient-37628912-7816-47a3-acd8-396b610be142.json	484	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	3	5	0	0	0	0	0	0
+fsh-generated/resources/Patient-Aage.json	1258	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	4	7	0	0	0	0	0	0
+fsh-generated/resources/Patient-AliJensen.json	1259	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	3	7	0	0	0	0	0	0
+fsh-generated/resources/Patient-AndersJensen.json	1265	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	3	7	0	0	0	0	0	0
+fsh-generated/resources/Patient-AyaBerggren.json	1270	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	4	6	0	0	0	0	0	0
+fsh-generated/resources/Patient-BoVestergaard.json	1268	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	3	6	0	0	0	0	0	0
+fsh-generated/resources/Patient-BritaBerggren.json	1274	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	4	6	0	0	0	0	0	0
+fsh-generated/resources/Patient-Bruno.json	1263	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	4	7	0	0	0	0	0	0
+fsh-generated/resources/Patient-CaesarOestergaard.json	1303	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	3	6	0	0	0	0	0	0
+fsh-generated/resources/Patient-ChildImmunizationPatient.json	456	1	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	4	5	0	0	0	0	0	0
+fsh-generated/resources/Patient-Confidential.json	2071	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	3	7	0	0	0	0	0	0
+fsh-generated/resources/Patient-DrengLevendefodt2016.json	632	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	4	6	0	0	0	0	0	0
+fsh-generated/resources/Patient-DrengLevendefodt2024.json	632	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	4	14	0	0	0	0	0	0
+fsh-generated/resources/Patient-EK.json	1526	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	3	9	0	0	0	0	0	0
+fsh-generated/resources/Patient-Einer.json	1576	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	4	7	0	0	0	0	0	0
+fsh-generated/resources/Patient-EllenLouise.json	1549	1	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	4	7	0	0	0	0	0	0
+fsh-generated/resources/Patient-ElseLauridsen.json	1530	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	4	8	0	0	0	0	0	0
+fsh-generated/resources/Patient-GitteNancy.json	1288	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	3	6	0	0	0	0	0	0
+fsh-generated/resources/Patient-JulianeJoergensen.json	1281	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	4	7	0	0	0	0	0	0
+fsh-generated/resources/Patient-KajaHansen.json	1266	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	4	6	0	0	0	0	0	0
+fsh-generated/resources/Patient-KirstenBerggren.json	1278	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	3	7	0	0	0	0	0	0
+fsh-generated/resources/Patient-KnutOdvar.json	1295	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	5	6	0	0	0	0	0	0
+fsh-generated/resources/Patient-LarsBerggren.json	1270	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	3	6	0	0	0	0	0	0
+fsh-generated/resources/Patient-Lonni.json	1578	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	4	7	0	0	0	0	0	0
+fsh-generated/resources/Patient-Magnus.json	1422	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	4	7	0	0	0	0	0	0
+fsh-generated/resources/Patient-Max.json	684	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	3	6	0	0	0	0	0	0
+fsh-generated/resources/Patient-MaxBerggren.json	1263	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	4	6	0	0	0	0	0	0
+fsh-generated/resources/Patient-MayJune.json	1597	0	0	0	0	0	0	0	1	1	0	0	0	0	0	0	0	0	0	0	0	3	7	0	0	0	0	0	0
+fsh-generated/resources/Patient-MuhammedAbdul.json	1267	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	4	6	0	0	0	0	0	0
+fsh-generated/resources/Patient-NancyAnn.json	1284	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	4	14	0	0	0	0	0	0
+fsh-generated/resources/Patient-NielsVendelboe.json	1268	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	3	7	0	0	0	0	0	0
+fsh-generated/resources/Patient-OddHaugen.json	1295	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	4	8	0	0	0	0	0	0
+fsh-generated/resources/Patient-PiaBerggren.json	1264	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	3	6	0	0	0	0	0	0
+fsh-generated/resources/Patient-PigeLevendefodt2016.json	633	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	4	7	0	0	0	0	0	0
+fsh-generated/resources/Patient-PigeLevendefodt2024.json	633	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	4	6	0	0	0	0	0	0
+fsh-generated/resources/Patient-Poul.json	628	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	3	6	0	0	0	0	0	0
+fsh-generated/resources/Patient-Rasmus.json	1421	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	3	6	0	0	0	0	0	0
+fsh-generated/resources/Patient-RikkeBerggren.json	1273	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	4	6	0	0	0	0	0	0
+fsh-generated/resources/Patient-RuddiBerggren.json	1271	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	3	7	0	0	0	0	0	0
+fsh-generated/resources/Patient-Schwendlund.json	1595	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	4	6	0	0	0	0	0	0
+fsh-generated/resources/Patient-SilleJune.json	1296	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	3	7	0	0	0	0	0	0
+fsh-generated/resources/Patient-Sverre.json	1425	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	4	8	0	0	0	0	0	0
+fsh-generated/resources/Patient-Torre.json	1424	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	3	7	0	0	0	0	0	0
+fsh-generated/resources/Patient-else.json	679	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	4	7	0	0	0	0	0	0
+fsh-generated/resources/Patient-john.json	842	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	4	6	0	0	0	0	0	0
+fsh-generated/resources/Patient-ukendt-D-eCPR.json	614	0	0	0	1	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	3	6	0	0	0	0	0	0
+fsh-generated/resources/Patient-ukendt-X-eCPR.json	425	1	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	4	6	0	0	0	0	0	0
+fsh-generated/resources/Patient-ukendt.json	619	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	3	13	0	0	0	0	0	0
+fsh-generated/resources/Practitioner-42cb9200-f421-4d08-8391-7d51a2503cb4.json	297	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	4	6	0	0	0	0	0	0
+fsh-generated/resources/Practitioner-AbrahamLaege.json	1138	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	3	9	0	0	0	0	0	0
+fsh-generated/resources/Practitioner-HanneSocialraadgiver.json	467	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	4	6	0	0	0	0	0	0
+fsh-generated/resources/Practitioner-SidselSygeplejerske.json	795	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	3	7	0	0	0	0	0	0
+fsh-generated/resources/PractitionerRole-AbrahamPractitionerRole.json	1083	0	0	0	0	0	0	0	0	3	0	0	0	0	0	0	0	0	0	0	0	4	7	0	0	0	0	0	0
+fsh-generated/resources/PractitionerRole-PlaceholderPractitionerRole.json	677	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	4	7	0	0	0	0	0	0
+fsh-generated/resources/RelatedPerson-AageRelatedToNancy.json	712	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	3	5	0	0	0	0	0	0
+fsh-generated/resources/RelatedPerson-AndersRelatedToAli.json	713	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	4	7	0	0	0	0	0	0
+fsh-generated/resources/RelatedPerson-BrunoRelatedToNancy.json	711	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	3	6	0	0	0	0	0	0
+fsh-generated/resources/RelatedPerson-Child.json	697	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	3	5	0	0	0	0	0	0
+fsh-generated/resources/RelatedPerson-EinerRelatedToEK.json	706	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	4	6	0	0	0	0	0	0
+fsh-generated/resources/RelatedPerson-EinerRelatedToEllen.json	718	1	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	3	6	0	0	0	0	0	0
+fsh-generated/resources/RelatedPerson-EinerRelatedToElse.json	719	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	3	6	0	0	0	0	0	1
+fsh-generated/resources/RelatedPerson-EinerRelatedToMagnus.json	714	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	3	5	0	0	0	0	0	0
+fsh-generated/resources/RelatedPerson-EinerRelatedToRasmus.json	714	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	4	6	0	0	0	0	0	0
+fsh-generated/resources/RelatedPerson-KirstenRelatedToAya.json	721	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	4	6	0	0	0	0	0	0
+fsh-generated/resources/RelatedPerson-KirstenRelatedToGitte.json	722	1	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	3	14	0	0	0	0	0	0
+fsh-generated/resources/RelatedPerson-KirstenRelatedToLars.json	723	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	4	6	0	0	0	0	0	0
+fsh-generated/resources/RelatedPerson-KirstenRelatedToPia.json	721	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	3	9	0	0	0	0	0	0
+fsh-generated/resources/RelatedPerson-KirstenRelatedToRikke.json	725	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	3	6	0	0	0	0	0	0
+fsh-generated/resources/RelatedPerson-LonniRelatedToEK.json	708	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	4	5	0	0	0	0	0	0
+fsh-generated/resources/RelatedPerson-LonniRelatedToEiner.json	714	1	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	3	7	0	0	0	0	0	0
+fsh-generated/resources/RelatedPerson-LonniRelatedToEllen.json	720	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	3	6	0	0	0	0	0	0
+fsh-generated/resources/RelatedPerson-LonniRelatedToElse.json	721	0	0	0	0	0	1	0	1	0	0	0	0	0	0	0	0	0	0	0	0	4	7	0	0	0	0	0	0
+fsh-generated/resources/RelatedPerson-LonniRelatedToMagnus.json	716	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	4	6	0	0	0	0	0	0
+fsh-generated/resources/RelatedPerson-LonniRelatedToRasmus.json	716	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	4	6	0	0	0	0	0	0
+fsh-generated/resources/RelatedPerson-MayJuneGuardianOfSverre.json	732	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	3	7	0	0	0	0	0	0
+fsh-generated/resources/RelatedPerson-MayJuneGuardianOfTorre.json	730	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	3	6	0	0	0	0	0	0
+fsh-generated/resources/RelatedPerson-MayJuneRelatedToKnut.json	730	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	4	6	0	0	0	0	0	0
+fsh-generated/resources/RelatedPerson-MayJuneRelatedToOdd.json	729	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	3	7	0	0	0	0	0	0
+fsh-generated/resources/RelatedPerson-MayJuneRelatedToSchwendlund.json	739	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	4	7	0	0	0	0	0	0
+fsh-generated/resources/RelatedPerson-MayJuneRelatedToSille.json	731	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	3	6	0	0	0	0	0	0
+fsh-generated/resources/RelatedPerson-MayJuneRelatedToSverre.json	729	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	3	6	0	0	0	0	0	0
+fsh-generated/resources/RelatedPerson-MayJuneRelatedToTorre.json	727	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	4	6	0	0	0	0	0	0
+fsh-generated/resources/RelatedPerson-NancyGuardianOfAage.json	729	1	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	4	7	0	0	0	0	0	0
+fsh-generated/resources/RelatedPerson-NancyGuardianOfBrita.json	739	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	4	13	0	0	0	0	0	0
+fsh-generated/resources/RelatedPerson-NancyRelatedToBrita.json	736	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	4	7	0	0	0	0	0	0
+fsh-generated/resources/RelatedPerson-NancyRelatedToGitte.json	735	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	5	8	0	0	0	0	0	0
+fsh-generated/resources/RelatedPerson-NancyRelatedToKirsten.json	740	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	4	6	0	0	0	0	0	0
+fsh-generated/resources/RelatedPerson-NancyRelatedToMax.json	732	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	4	6	0	0	0	0	0	0
+fsh-generated/resources/RelatedPerson-NancyRelatedToRuddi.json	736	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	4	6	0	0	0	0	0	0
+fsh-generated/resources/RelatedPerson-RuddiGuardianOfRikke.json	722	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	4	6	0	0	0	0	0	0
+fsh-generated/resources/RelatedPerson-SchwendlundRelatedToKnut.json	732	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	4	7	0	0	0	0	0	0
+fsh-generated/resources/RelatedPerson-SchwendlundRelatedToOdd.json	731	1	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	4	6	0	0	0	0	0	0
+fsh-generated/resources/RelatedPerson-SchwendlundRelatedToSille.json	733	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	4	7	0	0	0	0	0	0
+fsh-generated/resources/RelatedPerson-SchwendlundRelatedToSverre.json	731	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	4	7	0	0	0	0	0	0
+fsh-generated/resources/RelatedPerson-SchwendlundRelatedToTorre.json	729	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	4	7	0	0	0	0	0	0
+fsh-generated/resources/RelatedPerson-TwoRelations.json	882	1	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	3	6	0	0	0	0	0	0
+fsh-generated/resources/ServiceRequest-HenvisningFraLageTilSygehus.json	541	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	4	7	0	0	0	0	0	0
+fsh-generated/resources/ServiceRequest-JohnsServiceRequest.json	1319	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	3	7	0	0	0	0	0	0
+fsh-generated/resources/ServiceRequest-MaxServiceRequest.json	1114	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	4	8	0	0	0	0	0	0
+fsh-generated/resources/StructureDefinition-ConditionLastAssertedDate.json	1635	1	0	4	0	0	0	0	0	7	0	0	0	0	0	0	0	0	0	0	0	7	487	0	0	0	2	0	0
+fsh-generated/resources/StructureDefinition-NotFollowedAnymore.json	1345	1	0	2	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	6	134	0	0	0	0	0	0
+fsh-generated/resources/StructureDefinition-dk-core-RegionalSubDivisionCodes.json	1782	1	0	4	0	0	0	0	0	7	0	0	0	0	0	0	0	0	0	0	0	8	139	0	0	0	1	0	0
+fsh-generated/resources/StructureDefinition-dk-core-authorization-identifier.json	1544	1	0	4	0	0	0	0	0	3	0	0	0	0	0	0	0	0	0	0	0	8	146	0	0	0	1	0	0
+fsh-generated/resources/StructureDefinition-dk-core-basic-observation.json	3335	1	0	80	0	0	0	0	0	35	0	0	0	0	0	0	0	3	0	0	0	78	1075	0	1	0	12	0	2
+fsh-generated/resources/StructureDefinition-dk-core-care-provider.json	1478	1	0	3	0	0	0	0	0	2	0	0	0	0	0	0	0	1	0	0	0	8	125	0	0	0	1	0	0
+fsh-generated/resources/StructureDefinition-dk-core-condition.json	7644	3	0	19	0	0	0	0	0	20	0	0	0	0	0	0	0	1	0	0	0	39	748	0	0	0	4	1	1
+fsh-generated/resources/StructureDefinition-dk-core-cpr-identifier.json	1741	1	0	5	0	0	0	0	0	4	0	0	0	0	0	0	0	0	0	0	0	10	135	0	0	0	1	0	0
+fsh-generated/resources/StructureDefinition-dk-core-cvr-identifier.json	1894	0	0	3	0	0	0	0	0	3	0	0	1	0	0	0	0	0	0	0	0	8	117	0	0	0	1	0	0
+fsh-generated/resources/StructureDefinition-dk-core-d-ecpr-identifier.json	1912	1	0	3	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	8	115	0	0	0	1	0	0
+fsh-generated/resources/StructureDefinition-dk-core-diagnostic-report.json	5470	2	0	8	0	0	0	0	0	8	0	0	0	0	0	0	0	1	0	0	0	19	200	0	0	0	2	0	1
+fsh-generated/resources/StructureDefinition-dk-core-encounter.json	3165	1	0	13	0	0	0	0	0	10	0	0	0	0	0	0	0	1	0	0	0	28	245	0	0	0	3	0	0
+fsh-generated/resources/StructureDefinition-dk-core-endpoint.json	1757	1	0	7	0	0	0	0	0	5	0	0	0	0	0	0	0	0	0	0	0	13	136	0	0	0	1	0	1
+fsh-generated/resources/StructureDefinition-dk-core-gln-identifier.json	2030	1	0	2	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	9	122	0	0	0	1	0	0
+fsh-generated/resources/StructureDefinition-dk-core-immunization.json	15564	4	0	18	0	0	0	0	0	25	0	0	0	0	0	0	0	2	0	0	0	44	366	0	0	0	6	0	1
+fsh-generated/resources/StructureDefinition-dk-core-kombit-org-identifier.json	1354	1	0	3	0	0	0	0	0	4	0	0	0	0	0	0	0	0	0	0	0	11	119	0	0	0	1	0	0
+fsh-generated/resources/StructureDefinition-dk-core-location.json	1360	0	0	6	0	0	0	0	0	4	0	0	0	0	0	0	0	1	0	0	0	16	150	0	0	0	2	0	0
+fsh-generated/resources/StructureDefinition-dk-core-minimaldocumentreference.json	6295	3	0	16	0	0	0	0	0	19	0	0	0	0	0	0	0	1	0	0	0	44	355	0	0	0	6	0	1
+fsh-generated/resources/StructureDefinition-dk-core-municipalityCodes.json	1695	1	0	4	0	0	0	0	0	4	0	0	0	0	0	0	0	0	0	0	0	11	119	0	0	0	1	0	0
+fsh-generated/resources/StructureDefinition-dk-core-observation.json	16332	8	0	1	0	0	0	0	0	37	0	0	0	0	0	0	0	3	0	0	0	99	685	0	0	0	11	0	2
+fsh-generated/resources/StructureDefinition-dk-core-organization.json	5358	3	0	11	0	0	0	0	0	12	0	0	0	0	0	0	0	1	0	0	0	27	251	0	0	0	3	0	0
+fsh-generated/resources/StructureDefinition-dk-core-patient.json	8513	3	0	14	0	0	0	0	0	12	0	0	1	0	0	0	0	1	0	0	0	37	318	0	0	0	5	0	1
+fsh-generated/resources/StructureDefinition-dk-core-person-servicerequest.json	7949	3	0	19	0	0	0	0	1	14	0	0	0	0	0	0	0	2	0	0	0	44	338	0	0	0	5	0	1
+fsh-generated/resources/StructureDefinition-dk-core-planned-end-date.json	1311	1	0	2	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	20	108	0	0	0	1	1	0
+fsh-generated/resources/StructureDefinition-dk-core-planned-start-date.json	1327	1	0	1	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	8	110	0	0	0	0	0	0
+fsh-generated/resources/StructureDefinition-dk-core-practitioner-role.json	1563	1	0	6	0	0	0	0	0	5	0	0	0	0	0	0	0	0	0	0	0	17	162	0	0	0	2	0	0
+fsh-generated/resources/StructureDefinition-dk-core-practitioner.json	2247	1	0	7	0	0	0	0	0	8	0	0	0	0	0	0	0	1	0	0	0	17	162	0	0	0	1	0	1
+fsh-generated/resources/StructureDefinition-dk-core-producent-id.json	967	0	0	2	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	10	114	0	0	0	1	0	0
+fsh-generated/resources/StructureDefinition-dk-core-related-person.json	3607	2	0	7	0	0	0	0	0	8	0	0	0	0	0	0	0	1	0	0	0	21	189	0	0	0	3	0	0
+fsh-generated/resources/StructureDefinition-dk-core-sor-identifier.json	1473	1	0	3	0	0	0	0	0	3	0	0	0	0	0	0	0	0	0	0	0	11	125	0	0	0	0	0	0
+fsh-generated/resources/StructureDefinition-dk-core-x-ecpr-identifier.json	1824	0	0	2	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	9	114	0	0	0	1	0	0
+fsh-generated/resources/StructureDefinition-ipa-dk-core-condition.json	880	1	0	13	0	0	0	0	0	10	0	0	0	0	0	0	0	1	0	0	0	37	278	0	0	0	3	0	1
+fsh-generated/resources/StructureDefinition-ipa-dk-core-observation.json	1127	0	0	25	0	0	0	0	0	25	0	0	0	0	0	0	0	4	0	0	0	79	592	0	0	0	9	0	2
+fsh-generated/resources/StructureDefinition-ipa-dk-core-patient.json	860	0	0	10	0	0	0	0	0	8	0	0	0	0	0	0	0	1	0	0	0	32	271	0	0	0	4	0	1
+fsh-generated/resources/StructureDefinition-ipa-dk-core-practitioner.json	910	1	0	6	1	0	0	0	0	5	0	0	0	0	0	0	0	0	0	0	0	15	175	0	0	0	2	0	0
+fsh-generated/resources/StructureDefinition-ipa-dk-core-practitionerrole.json	951	0	0	4	0	0	0	0	0	5	0	0	0	0	0	0	0	1	0	0	0	16	152	0	0	0	1	0	0
+fsh-generated/resources/ValueSet-DkCoreDeCPRValueSet.json	420	0	0	0	0	0	0	0	0	155	0	0	0	0	0	0	0	0	0	0	0	6	44	0	0	0	1	0	0
+fsh-generated/resources/ValueSet-DkCoreProfessionGroupValueSet.json	460	1	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	4	34	0	0	0	0	0	0
+fsh-generated/resources/ValueSet-dk-core-IEEEBasicObservation.json	13723	0	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	6	41	0	0	0	1	0	1
+fsh-generated/resources/ValueSet-dk-core-LoincBasicObservation.json	1615	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	5	44	0	0	0	1	0	0
+fsh-generated/resources/ValueSet-dk-core-LoincDiagnosticDocumentTypes.json	1076	0	0	0	0	0	0	0	1	1	0	0	0	0	0	0	0	0	0	0	0	5	27	0	0	0	0	0	0
+fsh-generated/resources/ValueSet-dk-core-LoincLabStudyTypes.json	1260	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	4	27	0	0	0	0	0	0
+fsh-generated/resources/ValueSet-dk-core-MunicipalityCodes.json	560	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	4	33	0	0	0	0	0	0
+fsh-generated/resources/ValueSet-dk-core-NPUBasicObservation.json	1037	1	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	5	27	0	0	0	1	0	0
+fsh-generated/resources/ValueSet-dk-core-RegionalSubDivisionCodes.json	807	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	4	27	0	0	0	0	0	0
+fsh-generated/resources/ValueSet-dk-core-RelatedPersonRelationshipTypes.json	1883	0	0	0	0	0	0	0	0	4	0	0	0	0	0	0	0	0	0	0	0	8	43	0	0	0	0	0	0
+fsh-generated/resources/ValueSet-dk-core-SCTBasicObservation.json	3181	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	6	34	0	0	0	1	0	0
+fsh-generated/resources/ValueSet-dk-core-SCTLaboratorySpecialities.json	1356	1	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	6	28	0	0	0	0	0	0
+fsh-generated/resources/ValueSet-dk-core-TechniquesSCTCodes.json	999	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	4	27	0	0	0	0	0	0
+fsh-generated/resources/ValueSet-dk-core-UCUM-BasicUnits.json	1358	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	5	27	0	0	0	1	0	0
+fsh-generated/resources/ValueSet-dk-core-address-type.json	650	0	0	0	0	0	0	0	1	1	0	0	0	0	0	0	0	0	0	0	0	5	34	0	0	0	0	0	0
+fsh-generated/resources/ValueSet-dk-core-address-use.json	643	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	4	28	0	0	0	0	0	0
+fsh-generated/resources/ValueSet-dk-core-administrative-gender.json	710	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	4	27	0	0	0	0	0	0
+fsh-generated/resources/ValueSet-dk-core-care-team-status.json	677	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	4	25	0	0	0	0	0	0
+fsh-generated/resources/ValueSet-dk-core-consent-state-codes.json	698	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	4	26	0	0	0	0	0	0
+fsh-generated/resources/ValueSet-dk-core-days-of-week.json	649	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	5	26	0	0	0	0	0	0
+fsh-generated/resources/ValueSet-dk-core-diagnosis-codes.json	1347	0	0	0	0	0	0	0	0	105	0	0	0	0	0	0	0	0	0	0	0	4	73	0	0	0	6	0	0
+fsh-generated/resources/ValueSet-dk-core-document-event-codes.json	709	0	0	0	0	0	0	0	0	314	0	0	0	0	0	0	0	0	0	0	0	4	36	0	0	0	1	0	0
+fsh-generated/resources/ValueSet-dk-core-encounter-priority.json	611	0	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	4	24	0	0	0	0	0	0
+fsh-generated/resources/ValueSet-dk-core-episode-of-care-status.json	718	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	4	25	0	0	0	0	0	0
+fsh-generated/resources/ValueSet-dk-core-icpc2-codes.json	816	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	4	411	0	0	0	4	0	0
+fsh-generated/resources/ValueSet-dk-core-practice-setting-code.json	4370	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	6	35	0	0	0	1	0	0
+fsh-generated/resources/ValueSet-dk-core-practice-setting-exclude-lab-code.json	1074	1	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	5	36	0	0	0	1	0	0
+fsh-generated/resources/ValueSet-dk-core-priority-codes.json	672	0	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	5	26	0	0	0	1	0	0
+fsh-generated/resources/ValueSet-dk-core-publication-status.json	692	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	4	25	0	0	0	0	0	0
+fsh-generated/resources/ValueSet-dk-core-request-status.json	664	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	4	25	0	0	0	0	0	0
+fsh-generated/resources/ValueSet-dk-core-servicerequest-codes.json	12568	1	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	1	0	0	0	7	38	0	0	0	1	0	0
+fsh-generated/resources/ValueSet-dk-core-sks-observation-codes.json	1163	0	0	0	0	0	0	0	0	95	0	0	0	0	0	0	0	0	0	0	0	4	417	0	0	0	4	0	0
+fsh-generated/resources/ValueSet-dk-core-vaccine-atc-codes.json	911	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	5	41	0	0	0	1	0	0
+fsh-generated/resources/ValueSet-dk-marital-status.json	1533	1	0	0	0	0	0	0	1	1	0	0	0	0	0	0	0	0	0	0	0	4	33	0	0	0	1	0	0
+fsh-generated/resources/ValueSet-extended-patient-contactrelationship.json	967	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	4	32	0	0	0	0	0	0
+fsh-generated/resources/ValueSet-sor-organization-type.json	5011	1	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	7	36	0	0	0	1	0	0
+/fsh-generated/includes/fsh-link-references.md	16367	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0
+/fsh-generated/includes/menu.xml	1395	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0
+/input/pagecontent/StructureDefinition-dk-core-organization-intro.md	2915	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+/input/pagecontent/StructureDefinition-dk-core-minimaldocumentreference-intro.md	1983	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+/input/pagecontent/StructureDefinition-dk-core-patient-notes.md	134	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0
+/input/pagecontent/StructureDefinition-dk-core-practitioner-role-intro.md	220	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+/input/pagecontent/StructureDefinition-dk-core-condition-intro.md	5172	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+/input/pagecontent/guidance.md	2026	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0
+/input/pagecontent/StructureDefinition-ipa-dk-core-practitionerrole-intro.md	541	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+/input/pagecontent/StructureDefinition-dk-core-endpoint-intro.md	573	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+/input/pagecontent/StructureDefinition-dk-core-practitioner-intro.md	2272	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0
+/input/pagecontent/StructureDefinition-dk-core-diagnostic-report-intro.md	6511	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+/input/pagecontent/terminology.md	5820	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0
+/input/pagecontent/StructureDefinition-dk-core-encounter-intro.md	5378	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0
+/input/pagecontent/StructureDefinition-dk-core-basic-observation-intro.md	6996	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+/input/pagecontent/StructureDefinition-dk-core-location-intro.md	220	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+/input/pagecontent/StructureDefinition-ipa-dk-core-practitioner-intro.md	505	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0
+/input/pagecontent/StructureDefinition-ipa-dk-core-observation-intro.md	502	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+/input/pagecontent/index.md	11390	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0
+/input/pagecontent/StructureDefinition-dk-core-observation-intro.md	10648	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0
+/input/pagecontent/StructureDefinition-ipa-dk-core-patient-intro.md	872	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+/input/pagecontent/StructureDefinition-ipa-dk-core-condition-intro.md	1016	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+/input/pagecontent/StructureDefinition-dk-core-related-person-intro.md	4778	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0
+/input/pagecontent/StructureDefinition-dk-core-patient-intro.md	8091	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+/input/pagecontent/StructureDefinition-dk-core-person-servicerequest-intro.md	3294	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0
+/input/pagecontent/StructureDefinition-IPADkCoreObservation-intro.md	491	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+/input/pagecontent/downloads.md	557	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+/input/pagecontent/profiles.xml	2036	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	13	0	0	0	0	0	0
+/input/pagecontent/Bundle-ContinuaBundleWithDevice-intro.md	5163	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0
+/input/pagecontent/extensions.xml	250	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	8	0	0	0	0	0	0
+/input/pagecontent/StructureDefinition-dk-core-immunization-intro.md	9017	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0
+/input/images	0	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+/input/images/terminology-overview.svg	15208	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+/input/images/placeholder.txt	0	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+/temp/pages/_includes/artifacts.xml	216	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	0	0	0	0	0	0	0
+/temp/pages/_includes/fragment-artifacts-table.html	4240	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	1	0	0	0	0	0	0

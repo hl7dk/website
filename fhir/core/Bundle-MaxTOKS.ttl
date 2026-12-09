@@ -1,7 +1,6 @@
 @prefix fhir: <http://hl7.org/fhir/> .
-@prefix loinc: <https://loinc.org/rdf/> .
+@prefix loinc: <http://loinc.org/rdf#> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
-@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix sct: <http://snomed.info/id/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
@@ -10,648 +9,585 @@
 
 <http://hl7.dk/fhir/core/Bundle/MaxTOKS> a fhir:Bundle ;
   fhir:nodeRole fhir:treeRoot ;
-  fhir:id [ fhir:v "MaxTOKS"] ; # 
-  fhir:type [ fhir:v "collection"] ; # 
-  fhir:timestamp [ fhir:v "2023-08-08T13:30:00.000Z"^^xsd:dateTime] ; # 
-  fhir:entry ( [
-     fhir:fullUrl [
-       fhir:v "http://hl7.dk/fhir/core/Patient/Max"^^xsd:anyURI ;
-       fhir:l <http://hl7.dk/fhir/core/Patient/Max>
-     ] ;
-     fhir:resource ( <http://hl7.dk/fhir/core/Patient/Max> )
-  ] [
-     fhir:fullUrl [
-       fhir:v "http://hl7.dk/fhir/core/Observation/MaxConsciousness"^^xsd:anyURI ;
-       fhir:l <http://hl7.dk/fhir/core/Observation/MaxConsciousness>
-     ] ;
-     fhir:resource ( <http://hl7.dk/fhir/core/Observation/MaxConsciousness> )
-  ] [
-     fhir:fullUrl [
-       fhir:v "http://hl7.dk/fhir/core/Observation/MaxBloodPressure"^^xsd:anyURI ;
-       fhir:l <http://hl7.dk/fhir/core/Observation/MaxBloodPressure>
-     ] ;
-     fhir:resource ( <http://hl7.dk/fhir/core/Observation/MaxBloodPressure> )
-  ] [
-     fhir:fullUrl [
-       fhir:v "http://hl7.dk/fhir/core/Observation/MaxBodyTemperature"^^xsd:anyURI ;
-       fhir:l <http://hl7.dk/fhir/core/Observation/MaxBodyTemperature>
-     ] ;
-     fhir:resource ( <http://hl7.dk/fhir/core/Observation/MaxBodyTemperature> )
-  ] [
-     fhir:fullUrl [
-       fhir:v "http://hl7.dk/fhir/core/Observation/MaxHeartRate"^^xsd:anyURI ;
-       fhir:l <http://hl7.dk/fhir/core/Observation/MaxHeartRate>
-     ] ;
-     fhir:resource ( <http://hl7.dk/fhir/core/Observation/MaxHeartRate> )
-  ] [
-     fhir:fullUrl [
-       fhir:v "http://hl7.dk/fhir/core/Observation/MaxRespirationRate"^^xsd:anyURI ;
-       fhir:l <http://hl7.dk/fhir/core/Observation/MaxRespirationRate>
-     ] ;
-     fhir:resource ( <http://hl7.dk/fhir/core/Observation/MaxRespirationRate> )
-  ] [
-     fhir:fullUrl [
-       fhir:v "http://hl7.dk/fhir/core/Observation/MaxGlasgowComaScale"^^xsd:anyURI ;
-       fhir:l <http://hl7.dk/fhir/core/Observation/MaxGlasgowComaScale>
-     ] ;
-     fhir:resource ( <http://hl7.dk/fhir/core/Observation/MaxGlasgowComaScale> )
-  ] ) . # 
+  fhir:Resource.id [ fhir:value "MaxTOKS"] ;
+  fhir:Resource.language [ fhir:value "da"] ;
+  fhir:Bundle.type [ fhir:value "collection"] ;
+  fhir:Bundle.timestamp [ fhir:value "2023-08-08T13:30:00.000Z"^^xsd:dateTime] ;
+  fhir:Bundle.entry [
+     fhir:index 0 ;
+     fhir:Bundle.entry.fullUrl [ fhir:value "http://hl7.dk/fhir/core/Patient/Max" ] ;
+     fhir:Bundle.entry.resource <http://hl7.dk/fhir/core/Patient/Max>
+  ], [
+     fhir:index 1 ;
+     fhir:Bundle.entry.fullUrl [ fhir:value "http://hl7.dk/fhir/core/Observation/MaxConsciousness" ] ;
+     fhir:Bundle.entry.resource <http://hl7.dk/fhir/core/Observation/MaxConsciousness>
+  ], [
+     fhir:index 2 ;
+     fhir:Bundle.entry.fullUrl [ fhir:value "http://hl7.dk/fhir/core/Observation/MaxBloodPressure" ] ;
+     fhir:Bundle.entry.resource <http://hl7.dk/fhir/core/Observation/MaxBloodPressure>
+  ], [
+     fhir:index 3 ;
+     fhir:Bundle.entry.fullUrl [ fhir:value "http://hl7.dk/fhir/core/Observation/MaxBodyTemperature" ] ;
+     fhir:Bundle.entry.resource <http://hl7.dk/fhir/core/Observation/MaxBodyTemperature>
+  ], [
+     fhir:index 4 ;
+     fhir:Bundle.entry.fullUrl [ fhir:value "http://hl7.dk/fhir/core/Observation/MaxHeartRate" ] ;
+     fhir:Bundle.entry.resource <http://hl7.dk/fhir/core/Observation/MaxHeartRate>
+  ], [
+     fhir:index 5 ;
+     fhir:Bundle.entry.fullUrl [ fhir:value "http://hl7.dk/fhir/core/Observation/MaxRespirationRate" ] ;
+     fhir:Bundle.entry.resource <http://hl7.dk/fhir/core/Observation/MaxRespirationRate>
+  ], [
+     fhir:index 6 ;
+     fhir:Bundle.entry.fullUrl [ fhir:value "http://hl7.dk/fhir/core/Observation/MaxGlasgowComaScale" ] ;
+     fhir:Bundle.entry.resource <http://hl7.dk/fhir/core/Observation/MaxGlasgowComaScale>
+  ] .
 
 <http://hl7.dk/fhir/core/Patient/Max> a fhir:Patient ;
-  fhir:id [ fhir:v "Max"] ; # 
-  fhir:meta [
-     fhir:profile ( [
-       fhir:v "http://hl7.dk/fhir/core/StructureDefinition/dk-core-patient"^^xsd:anyURI ;
-       fhir:l <http://hl7.dk/fhir/core/StructureDefinition/dk-core-patient>
-     ] )
-  ] ; # 
-  fhir:text [
-     fhir:status [ fhir:v "generated" ] ;
-     fhir:div [ fhir:v "<div xmlns=\"http://www.w3.org/1999/xhtml\"><a name=\"Patient_Max\"> </a><p class=\"res-header-id\"><b>Generated Narrative: Patient Max</b></p><a name=\"Max\"> </a><a name=\"hcMax\"> </a><div style=\"display: inline-block; background-color: #d9e0e7; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-dk-core-patient.html\">Danish Core Patient Profile</a></p></div><p style=\"border: 1px #661aff solid; background-color: #e6e6ff; padding: 10px;\">Mr. Max Test Berggren(official) Male, DoB: 1972-07-01 ( urn:oid:1.2.208.176.1.2#DK Central Person Registry (CPR)#0107729995)</p><hr/><table class=\"grid\"><tr><td style=\"background-color: #f3f5da\" title=\"Known Marital status of Patient\">Marital Status:</td><td colspan=\"3\"><span title=\"Codes:{http://hl7.dk/fhir/core/CodeSystem/dk-marital-status P}\">Registreret partnerskab</span></td></tr></table></div>"^^rdf:XMLLiteral ]
-  ] ; # 
-  fhir:identifier ( [
-     fhir:system [
-       fhir:v "urn:oid:1.2.208.176.1.2"^^xsd:anyURI ;
-       fhir:l <urn:oid:1.2.208.176.1.2>
+  fhir:Resource.id [ fhir:value "Max"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "http://hl7.dk/fhir/core/StructureDefinition/dk-core-patient" ;
+       fhir:index 0 ;
+       fhir:link <http://hl7.dk/fhir/core/StructureDefinition/dk-core-patient>
+     ]
+  ] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><a name=\"Patient_Max\"> </a><p class=\"res-header-id\"><b>Generated Narrative: Patient Max</b></p><a name=\"Max\"> </a><a name=\"hcMax\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-dk-core-patient.html\">Danish Core Patient Profile</a></p></div><p style=\"border: 1px #661aff solid; background-color: #e6e6ff; padding: 10px;\">Mr. Max Test Berggren(official) Male, DoB: 1972-07-01 ( urn:oid:1.2.208.176.1.2#DkCentralPersonRegistryCpr#0107729995)</p><hr/><table class=\"grid\"><tr><td style=\"background-color: #f3f5da\" title=\"Known Marital status of Patient\">Marital Status:</td><td colspan=\"3\"><span title=\"Codes:{http://hl7.dk/fhir/core/CodeSystem/dk-marital-status P}\">Registered partnership</span></td></tr></table></div>"
+  ] ;
+  fhir:Patient.identifier [
+     fhir:index 0 ;
+     fhir:Identifier.system [ fhir:value "urn:oid:1.2.208.176.1.2" ] ;
+     fhir:Identifier.value [ fhir:value "0107729995" ]
+  ] ;
+  fhir:Patient.name [
+     fhir:index 0 ;
+     fhir:HumanName.use [ fhir:value "official" ] ;
+     fhir:HumanName.text [ fhir:value "Mr. Max Test Berggren" ] ;
+     fhir:HumanName.family [ fhir:value "Berggren" ] ;
+     fhir:HumanName.given [
+       fhir:value "Max" ;
+       fhir:index 0
+     ], [
+       fhir:value "Test" ;
+       fhir:index 1
      ] ;
-     fhir:value [ fhir:v "0107729995" ]
-  ] ) ; # 
-  fhir:name ( [
-     fhir:use [ fhir:v "official" ] ;
-     fhir:text [ fhir:v "Mr. Max Test Berggren" ] ;
-     fhir:family [ fhir:v "Berggren" ] ;
-     fhir:given ( [ fhir:v "Max" ] [ fhir:v "Test" ] ) ;
-     fhir:prefix ( [ fhir:v "Mr" ] )
-  ] ) ; # 
-  fhir:gender [ fhir:v "male"] ; # 
-  fhir:birthDate [ fhir:v "1972-07-01"^^xsd:date] ; # 
-  fhir:maritalStatus [
-     fhir:coding ( [
-       fhir:system [
-         fhir:v "http://hl7.dk/fhir/core/CodeSystem/dk-marital-status"^^xsd:anyURI ;
-         fhir:l <http://hl7.dk/fhir/core/CodeSystem/dk-marital-status>
-       ] ;
-       fhir:code [ fhir:v "P" ]
-     ] )
-  ] . # 
+     fhir:HumanName.prefix [
+       fhir:value "Mr" ;
+       fhir:index 0
+     ]
+  ] ;
+  fhir:Patient.gender [ fhir:value "male"] ;
+  fhir:Patient.birthDate [ fhir:value "1972-07-01"^^xsd:date] ;
+  fhir:Patient.maritalStatus [
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "http://hl7.dk/fhir/core/CodeSystem/dk-marital-status" ] ;
+       fhir:Coding.code [ fhir:value "P" ]
+     ]
+  ] .
 
 <http://hl7.dk/fhir/core/Observation/MaxConsciousness> a fhir:Observation ;
-  fhir:id [ fhir:v "MaxConsciousness"] ; # 
-  fhir:meta [
-     fhir:profile ( [
-       fhir:v "http://hl7.dk/fhir/core/StructureDefinition/dk-core-observation"^^xsd:anyURI ;
-       fhir:l <http://hl7.dk/fhir/core/StructureDefinition/dk-core-observation>
-     ] )
-  ] ; # 
-  fhir:text [
-     fhir:status [ fhir:v "generated" ] ;
-     fhir:div [ fhir:v "<div xmlns=\"http://www.w3.org/1999/xhtml\"><a name=\"Observation_MaxConsciousness\"> </a><p class=\"res-header-id\"><b>Generated Narrative: Observation MaxConsciousness</b></p><a name=\"MaxConsciousness\"> </a><a name=\"hcMaxConsciousness\"> </a><div style=\"display: inline-block; background-color: #d9e0e7; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-dk-core-observation.html\">Danish Core Observation Profile</a></p></div><p><b>status</b>: Final</p><p><b>category</b>: <span title=\"Codes:{http://terminology.hl7.org/CodeSystem/observation-category vital-signs}\">Vital Signs</span></p><p><b>code</b>: <span title=\"Codes:{http://loinc.org 80288-4}\">80288-4</span></p><p><b>subject</b>: <a href=\"Patient-Max.html\">Mr. Max Test Berggren(official) Male, DoB: 1972-07-01 ( urn:oid:1.2.208.176.1.2#DK Central Person Registry (CPR)#0107729995)</a></p><p><b>effective</b>: 2023-08-08 13:30:00+0000</p><p><b>value</b>: <span title=\"Codes:{http://snomed.info/sct 450847001}\">Responds to pain</span></p><p><b>method</b>: <span title=\"Codes:{http://snomed.info/sct 733985002}\">Reported</span></p></div>"^^rdf:XMLLiteral ]
-  ] ; # 
-  fhir:status [ fhir:v "final"] ; # 
-  fhir:category ( [
-     fhir:coding ( [
-       fhir:system [
-         fhir:v "http://terminology.hl7.org/CodeSystem/observation-category"^^xsd:anyURI ;
-         fhir:l <http://terminology.hl7.org/CodeSystem/observation-category>
-       ] ;
-       fhir:code [ fhir:v "vital-signs" ]
-     ] )
-  ] ) ; # 
-  fhir:code [
-     fhir:coding ( [
+  fhir:Resource.id [ fhir:value "MaxConsciousness"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "http://hl7.dk/fhir/core/StructureDefinition/dk-core-observation" ;
+       fhir:index 0 ;
+       fhir:link <http://hl7.dk/fhir/core/StructureDefinition/dk-core-observation>
+     ]
+  ] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><a name=\"Observation_MaxConsciousness\"> </a><p class=\"res-header-id\"><b>Generated Narrative: Observation MaxConsciousness</b></p><a name=\"MaxConsciousness\"> </a><a name=\"hcMaxConsciousness\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-dk-core-observation.html\">Danish Core Observation Profile</a></p></div><p><b>status</b>: Final</p><p><b>category</b>: <span title=\"Codes:{http://terminology.hl7.org/CodeSystem/observation-category vital-signs}\">Vital Signs</span></p><p><b>code</b>: <span title=\"Codes:{http://snomed.info/sct 6942003}, {http://loinc.org 80288-4}\">Level of consciousness</span></p><p><b>subject</b>: <a href=\"Patient-Max.html\">Mr. Max Test Berggren(official) Male, DoB: 1972-07-01 ( urn:oid:1.2.208.176.1.2#DkCentralPersonRegistryCpr#0107729995)</a></p><p><b>effective</b>: 2023-08-08 13:30:00+0000</p><p><b>performer</b>: <a href=\"Practitioner-SidselSygeplejerske.html\">Sidsel Andersen</a></p><p><b>value</b>: <span title=\"Codes:{http://snomed.info/sct 450847001}\">Responds to pain</span></p><p><b>method</b>: <span title=\"Codes:{http://snomed.info/sct 733985002}\">Reported</span></p></div>"
+  ] ;
+  fhir:Observation.status [ fhir:value "final"] ;
+  fhir:Observation.category [
+     fhir:index 0 ;
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "http://terminology.hl7.org/CodeSystem/observation-category" ] ;
+       fhir:Coding.code [ fhir:value "vital-signs" ]
+     ]
+  ] ;
+  fhir:Observation.code [
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       a sct:6942003 ;
+       fhir:Coding.system [ fhir:value "http://snomed.info/sct" ] ;
+       fhir:Coding.version [ fhir:value "http://snomed.info/sct/554471000005108" ] ;
+       fhir:Coding.code [ fhir:value "6942003" ]
+     ], [
+       fhir:index 1 ;
        a loinc:80288-4 ;
-       fhir:system [
-         fhir:v "http://loinc.org"^^xsd:anyURI ;
-         fhir:l <http://loinc.org>
-       ] ;
-       fhir:version [ fhir:v "http://snomed.info/sct/554471000005108" ] ;
-       fhir:code [ fhir:v "80288-4" ]
-     ] )
-  ] ; # 
-  fhir:subject [
-     fhir:l <http://hl7.dk/fhir/core/Patient/Max> ;
-     fhir:reference [ fhir:v "Patient/Max" ]
-  ] ; # 
-  fhir:effective [
-     a fhir:DateTime ;
-     fhir:v "2023-08-08T13:30:00.000Z"^^xsd:dateTime
-  ] ; # 
-  fhir:value [
-     a fhir:CodeableConcept ;
-     fhir:coding ( [
+       fhir:Coding.system [ fhir:value "http://loinc.org" ] ;
+       fhir:Coding.code [ fhir:value "80288-4" ]
+     ]
+  ] ;
+  fhir:Observation.subject [
+     fhir:link <http://hl7.dk/fhir/core/Patient/Max> ;
+     fhir:Reference.reference [ fhir:value "Patient/Max" ]
+  ] ;
+  fhir:Observation.effectiveDateTime [ fhir:value "2023-08-08T13:30:00.000Z"^^xsd:dateTime] ;
+  fhir:Observation.performer [
+     fhir:index 0 ;
+     fhir:link <http://hl7.dk/fhir/core/Practitioner/SidselSygeplejerske> ;
+     fhir:Reference.reference [ fhir:value "Practitioner/SidselSygeplejerske" ]
+  ] ;
+  fhir:Observation.valueCodeableConcept [
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
        a sct:450847001 ;
-       fhir:system [
-         fhir:v "http://snomed.info/sct"^^xsd:anyURI ;
-         fhir:l <http://snomed.info/sct>
-       ] ;
-       fhir:version [ fhir:v "http://snomed.info/sct/554471000005108" ] ;
-       fhir:code [ fhir:v "450847001" ]
-     ] )
-  ] ; # 
-  fhir:method [
-     fhir:coding ( [
+       fhir:Coding.system [ fhir:value "http://snomed.info/sct" ] ;
+       fhir:Coding.version [ fhir:value "http://snomed.info/sct/554471000005108" ] ;
+       fhir:Coding.code [ fhir:value "450847001" ]
+     ]
+  ] ;
+  fhir:Observation.method [
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
        a sct:733985002 ;
-       fhir:system [
-         fhir:v "http://snomed.info/sct"^^xsd:anyURI ;
-         fhir:l <http://snomed.info/sct>
-       ] ;
-       fhir:version [ fhir:v "http://snomed.info/sct/554471000005108" ] ;
-       fhir:code [ fhir:v "733985002" ] ;
-       fhir:display [ fhir:v "Reported" ]
-     ] )
-  ] . # 
+       fhir:Coding.system [ fhir:value "http://snomed.info/sct" ] ;
+       fhir:Coding.version [ fhir:value "http://snomed.info/sct/554471000005108" ] ;
+       fhir:Coding.code [ fhir:value "733985002" ] ;
+       fhir:Coding.display [ fhir:value "Reported" ]
+     ]
+  ] .
 
 <http://hl7.dk/fhir/core/Observation/MaxBloodPressure> a fhir:Observation ;
-  fhir:id [ fhir:v "MaxBloodPressure"] ; # 
-  fhir:meta [
-     fhir:profile ( [
-       fhir:v "http://hl7.dk/fhir/core/StructureDefinition/dk-core-basic-observation"^^xsd:anyURI ;
-       fhir:l <http://hl7.dk/fhir/core/StructureDefinition/dk-core-basic-observation>
-     ] )
-  ] ; # 
-  fhir:text [
-     fhir:status [ fhir:v "generated" ] ;
-     fhir:div [ fhir:v "<div xmlns=\"http://www.w3.org/1999/xhtml\"><a name=\"Observation_MaxBloodPressure\"> </a><p class=\"res-header-id\"><b>Generated Narrative: Observation MaxBloodPressure</b></p><a name=\"MaxBloodPressure\"> </a><a name=\"hcMaxBloodPressure\"> </a><div style=\"display: inline-block; background-color: #d9e0e7; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-dk-core-basic-observation.html\">Danish Core Basic Observation Profile</a></p></div><p><b>status</b>: Final</p><p><b>category</b>: <span title=\"Codes:{http://terminology.hl7.org/CodeSystem/observation-category vital-signs}\">Vital Signs</span></p><p><b>code</b>: <span title=\"Codes:{http://loinc.org 85354-9}, {urn:oid:1.2.208.176.2.4 ZZ3160}\">Blood pressure panel with all children optional</span></p><p><b>subject</b>: <a href=\"Patient-Max.html\">Mr. Max Test Berggren(official) Male, DoB: 1972-07-01 ( urn:oid:1.2.208.176.1.2#DK Central Person Registry (CPR)#0107729995)</a></p><p><b>effective</b>: 2023-08-08 13:30:00+0000</p><p><b>method</b>: <span title=\"Codes:{http://snomed.info/sct 272391002}\">måling</span></p><blockquote><p><b>component</b></p><p><b>code</b>: <span title=\"Codes:{http://loinc.org 8480-6}, {http://snomed.info/sct 407554009}\">Systolic blood pressure</span></p><p><b>value</b>: 156 mmHg<span style=\"background: LightGoldenRodYellow\"> (Details: UCUM  codemm[Hg] = 'mm[Hg]')</span></p></blockquote><blockquote><p><b>component</b></p><p><b>code</b>: <span title=\"Codes:{http://loinc.org 8462-4}, {http://snomed.info/sct 407555005}\">Diastolic blood pressure</span></p><p><b>value</b>: 78 mmHg<span style=\"background: LightGoldenRodYellow\"> (Details: UCUM  codemm[Hg] = 'mm[Hg]')</span></p></blockquote></div>"^^rdf:XMLLiteral ]
-  ] ; # 
-  fhir:status [ fhir:v "final"] ; # 
-  fhir:category ( [
-     fhir:coding ( [
-       fhir:system [
-         fhir:v "http://terminology.hl7.org/CodeSystem/observation-category"^^xsd:anyURI ;
-         fhir:l <http://terminology.hl7.org/CodeSystem/observation-category>
-       ] ;
-       fhir:code [ fhir:v "vital-signs" ]
-     ] )
-  ] ) ; # 
-  fhir:code [
-     fhir:coding ( [
+  fhir:Resource.id [ fhir:value "MaxBloodPressure"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "http://hl7.dk/fhir/core/StructureDefinition/dk-core-basic-observation" ;
+       fhir:index 0 ;
+       fhir:link <http://hl7.dk/fhir/core/StructureDefinition/dk-core-basic-observation>
+     ]
+  ] ;
+  fhir:Resource.language [ fhir:value "da"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\" xml:lang=\"da\" lang=\"da\"><a name=\"Observation_MaxBloodPressure\"> </a><p class=\"res-header-id\"><b>Generated Narrative: Observation MaxBloodPressure</b></p><a name=\"MaxBloodPressure\"> </a><a name=\"hcMaxBloodPressure\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Language: da</p><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-dk-core-basic-observation.html\">Danish Core Basic Observation Profile</a></p></div><p><b>status</b>: Final</p><p><b>category</b>: <span title=\"Codes:{http://terminology.hl7.org/CodeSystem/observation-category vital-signs}\">Vital Signs</span></p><p><b>code</b>: <span title=\"Codes:{http://loinc.org 85354-9}, {urn:oid:1.2.208.176.2.4 ZZ3160}\">Blood pressure panel with all children optional</span></p><p><b>subject</b>: <a href=\"Patient-Max.html\">Mr. Max Test Berggren(official) Male, DoB: 1972-07-01 ( urn:oid:1.2.208.176.1.2#DkCentralPersonRegistryCpr#0107729995)</a></p><p><b>effective</b>: 2023-08-08 13:30:00+0000</p><p><b>performer</b>: <a href=\"Practitioner-SidselSygeplejerske.html\">Sidsel Andersen</a></p><p><b>method</b>: <span title=\"Codes:{http://snomed.info/sct 272391002}\">måling</span></p><blockquote><p><b>component</b></p><p><b>code</b>: <span title=\"Codes:{http://loinc.org 8480-6}, {http://snomed.info/sct 407554009}\">Systolic blood pressure</span></p><p><b>value</b>: 156 mmHg<span style=\"background: LightGoldenRodYellow\"> (Details: UCUM  codemm[Hg] = 'mm[Hg]')</span></p></blockquote><blockquote><p><b>component</b></p><p><b>code</b>: <span title=\"Codes:{http://loinc.org 8462-4}, {http://snomed.info/sct 407555005}\">Diastolic blood pressure</span></p><p><b>value</b>: 78 mmHg<span style=\"background: LightGoldenRodYellow\"> (Details: UCUM  codemm[Hg] = 'mm[Hg]')</span></p></blockquote></div>"
+  ] ;
+  fhir:Observation.status [ fhir:value "final"] ;
+  fhir:Observation.category [
+     fhir:index 0 ;
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "http://terminology.hl7.org/CodeSystem/observation-category" ] ;
+       fhir:Coding.code [ fhir:value "vital-signs" ]
+     ]
+  ] ;
+  fhir:Observation.code [
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
        a loinc:85354-9 ;
-       fhir:system [
-         fhir:v "http://loinc.org"^^xsd:anyURI ;
-         fhir:l <http://loinc.org>
-       ] ;
-       fhir:code [ fhir:v "85354-9" ]
-     ] [
-       fhir:system [
-         fhir:v "urn:oid:1.2.208.176.2.4"^^xsd:anyURI ;
-         fhir:l <urn:oid:1.2.208.176.2.4>
-       ] ;
-       fhir:code [ fhir:v "ZZ3160" ]
-     ] )
-  ] ; # 
-  fhir:subject [
-     fhir:l <http://hl7.dk/fhir/core/Patient/Max> ;
-     fhir:reference [ fhir:v "Patient/Max" ]
-  ] ; # 
-  fhir:effective [
-     a fhir:DateTime ;
-     fhir:v "2023-08-08T13:30:00.000Z"^^xsd:dateTime
-  ] ; # 
-  fhir:method [
-     fhir:coding ( [
+       fhir:Coding.system [ fhir:value "http://loinc.org" ] ;
+       fhir:Coding.code [ fhir:value "85354-9" ]
+     ], [
+       fhir:index 1 ;
+       fhir:Coding.system [ fhir:value "urn:oid:1.2.208.176.2.4" ] ;
+       fhir:Coding.code [ fhir:value "ZZ3160" ]
+     ]
+  ] ;
+  fhir:Observation.subject [
+     fhir:link <http://hl7.dk/fhir/core/Patient/Max> ;
+     fhir:Reference.reference [ fhir:value "Patient/Max" ]
+  ] ;
+  fhir:Observation.effectiveDateTime [ fhir:value "2023-08-08T13:30:00.000Z"^^xsd:dateTime] ;
+  fhir:Observation.performer [
+     fhir:index 0 ;
+     fhir:link <http://hl7.dk/fhir/core/Practitioner/SidselSygeplejerske> ;
+     fhir:Reference.reference [ fhir:value "Practitioner/SidselSygeplejerske" ]
+  ] ;
+  fhir:Observation.method [
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
        a sct:272391002 ;
-       fhir:system [
-         fhir:v "http://snomed.info/sct"^^xsd:anyURI ;
-         fhir:l <http://snomed.info/sct>
-       ] ;
-       fhir:version [ fhir:v "http://snomed.info/sct/554471000005108" ] ;
-       fhir:code [ fhir:v "272391002" ] ;
-       fhir:display [ fhir:v "måling" ]
-     ] )
-  ] ; # 
-  fhir:component ( [
-     fhir:code [
-       fhir:coding ( [
+       fhir:Coding.system [ fhir:value "http://snomed.info/sct" ] ;
+       fhir:Coding.version [ fhir:value "http://snomed.info/sct/554471000005108" ] ;
+       fhir:Coding.code [ fhir:value "272391002" ] ;
+       fhir:Coding.display [ fhir:value "måling" ]
+     ]
+  ] ;
+  fhir:Observation.component [
+     fhir:index 0 ;
+     fhir:Observation.component.code [
+       fhir:CodeableConcept.coding [
+         fhir:index 0 ;
          a loinc:8480-6 ;
-         fhir:system [
-           fhir:v "http://loinc.org"^^xsd:anyURI ;
-           fhir:l <http://loinc.org>
-         ] ;
-         fhir:code [ fhir:v "8480-6" ]
-       ] [
+         fhir:Coding.system [ fhir:value "http://loinc.org" ] ;
+         fhir:Coding.code [ fhir:value "8480-6" ]
+       ], [
+         fhir:index 1 ;
          a sct:407554009 ;
-         fhir:system [
-           fhir:v "http://snomed.info/sct"^^xsd:anyURI ;
-           fhir:l <http://snomed.info/sct>
-         ] ;
-         fhir:version [ fhir:v "http://snomed.info/sct/554471000005108" ] ;
-         fhir:code [ fhir:v "407554009" ]
-       ] )
+         fhir:Coding.system [ fhir:value "http://snomed.info/sct" ] ;
+         fhir:Coding.version [ fhir:value "http://snomed.info/sct/554471000005108" ] ;
+         fhir:Coding.code [ fhir:value "407554009" ]
+       ]
      ] ;
-     fhir:value [
-       a fhir:Quantity ;
-       fhir:value [ fhir:v "156"^^xsd:decimal ] ;
-       fhir:unit [ fhir:v "mmHg" ] ;
-       fhir:system [
-         fhir:v "http://unitsofmeasure.org"^^xsd:anyURI ;
-         fhir:l <http://unitsofmeasure.org>
-       ] ;
-       fhir:code [ fhir:v "mm[Hg]" ]
+     fhir:Observation.component.valueQuantity [
+       fhir:Quantity.value [ fhir:value "156"^^xsd:decimal ] ;
+       fhir:Quantity.unit [ fhir:value "mmHg" ] ;
+       fhir:Quantity.system [ fhir:value "http://unitsofmeasure.org" ] ;
+       fhir:Quantity.code [ fhir:value "mm[Hg]" ]
      ]
-  ] [
-     fhir:code [
-       fhir:coding ( [
+  ], [
+     fhir:index 1 ;
+     fhir:Observation.component.code [
+       fhir:CodeableConcept.coding [
+         fhir:index 0 ;
          a loinc:8462-4 ;
-         fhir:system [
-           fhir:v "http://loinc.org"^^xsd:anyURI ;
-           fhir:l <http://loinc.org>
-         ] ;
-         fhir:code [ fhir:v "8462-4" ]
-       ] [
+         fhir:Coding.system [ fhir:value "http://loinc.org" ] ;
+         fhir:Coding.code [ fhir:value "8462-4" ]
+       ], [
+         fhir:index 1 ;
          a sct:407555005 ;
-         fhir:system [
-           fhir:v "http://snomed.info/sct"^^xsd:anyURI ;
-           fhir:l <http://snomed.info/sct>
-         ] ;
-         fhir:version [ fhir:v "http://snomed.info/sct/554471000005108" ] ;
-         fhir:code [ fhir:v "407555005" ]
-       ] )
+         fhir:Coding.system [ fhir:value "http://snomed.info/sct" ] ;
+         fhir:Coding.version [ fhir:value "http://snomed.info/sct/554471000005108" ] ;
+         fhir:Coding.code [ fhir:value "407555005" ]
+       ]
      ] ;
-     fhir:value [
-       a fhir:Quantity ;
-       fhir:value [ fhir:v "78"^^xsd:decimal ] ;
-       fhir:unit [ fhir:v "mmHg" ] ;
-       fhir:system [
-         fhir:v "http://unitsofmeasure.org"^^xsd:anyURI ;
-         fhir:l <http://unitsofmeasure.org>
-       ] ;
-       fhir:code [ fhir:v "mm[Hg]" ]
+     fhir:Observation.component.valueQuantity [
+       fhir:Quantity.value [ fhir:value "78"^^xsd:decimal ] ;
+       fhir:Quantity.unit [ fhir:value "mmHg" ] ;
+       fhir:Quantity.system [ fhir:value "http://unitsofmeasure.org" ] ;
+       fhir:Quantity.code [ fhir:value "mm[Hg]" ]
      ]
-  ] ) . # 
+  ] .
 
 <http://hl7.dk/fhir/core/Observation/MaxBodyTemperature> a fhir:Observation ;
-  fhir:id [ fhir:v "MaxBodyTemperature"] ; # 
-  fhir:meta [
-     fhir:profile ( [
-       fhir:v "http://hl7.dk/fhir/core/StructureDefinition/dk-core-basic-observation"^^xsd:anyURI ;
-       fhir:l <http://hl7.dk/fhir/core/StructureDefinition/dk-core-basic-observation>
-     ] )
-  ] ; # 
-  fhir:text [
-     fhir:status [ fhir:v "generated" ] ;
-     fhir:div [ fhir:v "<div xmlns=\"http://www.w3.org/1999/xhtml\"><a name=\"Observation_MaxBodyTemperature\"> </a><p class=\"res-header-id\"><b>Generated Narrative: Observation MaxBodyTemperature</b></p><a name=\"MaxBodyTemperature\"> </a><a name=\"hcMaxBodyTemperature\"> </a><div style=\"display: inline-block; background-color: #d9e0e7; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-dk-core-basic-observation.html\">Danish Core Basic Observation Profile</a></p></div><p><b>status</b>: Final</p><p><b>category</b>: <span title=\"Codes:{http://terminology.hl7.org/CodeSystem/observation-category vital-signs}\">Vital Signs</span></p><p><b>code</b>: <span title=\"Codes:{http://loinc.org 8310-5}, {urn:oid:1.2.208.176.2.4 ZZ0253}\">Body temperature</span></p><p><b>subject</b>: <a href=\"Patient-Max.html\">Mr. Max Test Berggren(official) Male, DoB: 1972-07-01 ( urn:oid:1.2.208.176.1.2#DK Central Person Registry (CPR)#0107729995)</a></p><p><b>effective</b>: 2023-08-08 13:30:00+0000</p><p><b>value</b>: 37 grader celcius<span style=\"background: LightGoldenRodYellow\"> (Details: UCUM  codeCel = 'Cel')</span></p><p><b>method</b>: <span title=\"Codes:{http://snomed.info/sct 272391002}\">måling</span></p></div>"^^rdf:XMLLiteral ]
-  ] ; # 
-  fhir:status [ fhir:v "final"] ; # 
-  fhir:category ( [
-     fhir:coding ( [
-       fhir:system [
-         fhir:v "http://terminology.hl7.org/CodeSystem/observation-category"^^xsd:anyURI ;
-         fhir:l <http://terminology.hl7.org/CodeSystem/observation-category>
-       ] ;
-       fhir:code [ fhir:v "vital-signs" ]
-     ] )
-  ] ) ; # 
-  fhir:code [
-     fhir:coding ( [
+  fhir:Resource.id [ fhir:value "MaxBodyTemperature"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "http://hl7.dk/fhir/core/StructureDefinition/dk-core-basic-observation" ;
+       fhir:index 0 ;
+       fhir:link <http://hl7.dk/fhir/core/StructureDefinition/dk-core-basic-observation>
+     ]
+  ] ;
+  fhir:Resource.language [ fhir:value "da"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\" xml:lang=\"da\" lang=\"da\"><a name=\"Observation_MaxBodyTemperature\"> </a><p class=\"res-header-id\"><b>Generated Narrative: Observation MaxBodyTemperature</b></p><a name=\"MaxBodyTemperature\"> </a><a name=\"hcMaxBodyTemperature\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Language: da</p><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-dk-core-basic-observation.html\">Danish Core Basic Observation Profile</a></p></div><p><b>status</b>: Final</p><p><b>category</b>: <span title=\"Codes:{http://terminology.hl7.org/CodeSystem/observation-category vital-signs}\">Vital Signs</span></p><p><b>code</b>: <span title=\"Codes:{http://loinc.org 8310-5}, {urn:oid:1.2.208.176.2.4 ZZ0253}\">Body temperature</span></p><p><b>subject</b>: <a href=\"Patient-Max.html\">Mr. Max Test Berggren(official) Male, DoB: 1972-07-01 ( urn:oid:1.2.208.176.1.2#DkCentralPersonRegistryCpr#0107729995)</a></p><p><b>effective</b>: 2023-08-08 13:30:00+0000</p><p><b>performer</b>: <a href=\"Practitioner-SidselSygeplejerske.html\">Sidsel Andersen</a></p><p><b>value</b>: 37 grader celcius<span style=\"background: LightGoldenRodYellow\"> (Details: UCUM  codeCel = 'Cel')</span></p><p><b>method</b>: <span title=\"Codes:{http://snomed.info/sct 272391002}\">måling</span></p></div>"
+  ] ;
+  fhir:Observation.status [ fhir:value "final"] ;
+  fhir:Observation.category [
+     fhir:index 0 ;
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "http://terminology.hl7.org/CodeSystem/observation-category" ] ;
+       fhir:Coding.code [ fhir:value "vital-signs" ]
+     ]
+  ] ;
+  fhir:Observation.code [
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
        a loinc:8310-5 ;
-       fhir:system [
-         fhir:v "http://loinc.org"^^xsd:anyURI ;
-         fhir:l <http://loinc.org>
-       ] ;
-       fhir:code [ fhir:v "8310-5" ]
-     ] [
-       fhir:system [
-         fhir:v "urn:oid:1.2.208.176.2.4"^^xsd:anyURI ;
-         fhir:l <urn:oid:1.2.208.176.2.4>
-       ] ;
-       fhir:code [ fhir:v "ZZ0253" ]
-     ] )
-  ] ; # 
-  fhir:subject [
-     fhir:l <http://hl7.dk/fhir/core/Patient/Max> ;
-     fhir:reference [ fhir:v "Patient/Max" ]
-  ] ; # 
-  fhir:effective [
-     a fhir:DateTime ;
-     fhir:v "2023-08-08T13:30:00.000Z"^^xsd:dateTime
-  ] ; # 
-  fhir:value [
-     a fhir:Quantity ;
-     fhir:value [ fhir:v "37"^^xsd:decimal ] ;
-     fhir:unit [ fhir:v "grader celcius" ] ;
-     fhir:system [
-       fhir:v "http://unitsofmeasure.org"^^xsd:anyURI ;
-       fhir:l <http://unitsofmeasure.org>
-     ] ;
-     fhir:code [ fhir:v "Cel" ]
-  ] ; # 
-  fhir:method [
-     fhir:coding ( [
+       fhir:Coding.system [ fhir:value "http://loinc.org" ] ;
+       fhir:Coding.code [ fhir:value "8310-5" ]
+     ], [
+       fhir:index 1 ;
+       fhir:Coding.system [ fhir:value "urn:oid:1.2.208.176.2.4" ] ;
+       fhir:Coding.code [ fhir:value "ZZ0253" ]
+     ]
+  ] ;
+  fhir:Observation.subject [
+     fhir:link <http://hl7.dk/fhir/core/Patient/Max> ;
+     fhir:Reference.reference [ fhir:value "Patient/Max" ]
+  ] ;
+  fhir:Observation.effectiveDateTime [ fhir:value "2023-08-08T13:30:00.000Z"^^xsd:dateTime] ;
+  fhir:Observation.performer [
+     fhir:index 0 ;
+     fhir:link <http://hl7.dk/fhir/core/Practitioner/SidselSygeplejerske> ;
+     fhir:Reference.reference [ fhir:value "Practitioner/SidselSygeplejerske" ]
+  ] ;
+  fhir:Observation.valueQuantity [
+     fhir:Quantity.value [ fhir:value "37"^^xsd:decimal ] ;
+     fhir:Quantity.unit [ fhir:value "grader celcius" ] ;
+     fhir:Quantity.system [ fhir:value "http://unitsofmeasure.org" ] ;
+     fhir:Quantity.code [ fhir:value "Cel" ]
+  ] ;
+  fhir:Observation.method [
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
        a sct:272391002 ;
-       fhir:system [
-         fhir:v "http://snomed.info/sct"^^xsd:anyURI ;
-         fhir:l <http://snomed.info/sct>
-       ] ;
-       fhir:version [ fhir:v "http://snomed.info/sct/554471000005108" ] ;
-       fhir:code [ fhir:v "272391002" ] ;
-       fhir:display [ fhir:v "måling" ]
-     ] )
-  ] . # 
+       fhir:Coding.system [ fhir:value "http://snomed.info/sct" ] ;
+       fhir:Coding.version [ fhir:value "http://snomed.info/sct/554471000005108" ] ;
+       fhir:Coding.code [ fhir:value "272391002" ] ;
+       fhir:Coding.display [ fhir:value "måling" ]
+     ]
+  ] .
 
 <http://hl7.dk/fhir/core/Observation/MaxHeartRate> a fhir:Observation ;
-  fhir:id [ fhir:v "MaxHeartRate"] ; # 
-  fhir:meta [
-     fhir:profile ( [
-       fhir:v "http://hl7.dk/fhir/core/StructureDefinition/dk-core-basic-observation"^^xsd:anyURI ;
-       fhir:l <http://hl7.dk/fhir/core/StructureDefinition/dk-core-basic-observation>
-     ] )
-  ] ; # 
-  fhir:text [
-     fhir:status [ fhir:v "generated" ] ;
-     fhir:div [ fhir:v "<div xmlns=\"http://www.w3.org/1999/xhtml\"><a name=\"Observation_MaxHeartRate\"> </a><p class=\"res-header-id\"><b>Generated Narrative: Observation MaxHeartRate</b></p><a name=\"MaxHeartRate\"> </a><a name=\"hcMaxHeartRate\"> </a><div style=\"display: inline-block; background-color: #d9e0e7; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-dk-core-basic-observation.html\">Danish Core Basic Observation Profile</a></p></div><p><b>status</b>: Final</p><p><b>category</b>: <span title=\"Codes:{http://terminology.hl7.org/CodeSystem/observation-category vital-signs}\">Vital Signs</span></p><p><b>code</b>: <span title=\"Codes:{http://loinc.org 8867-4}, {urn:oid:1.2.208.176.2.4 ZZ3140}\">Heart rate</span></p><p><b>subject</b>: <a href=\"Patient-Max.html\">Mr. Max Test Berggren(official) Male, DoB: 1972-07-01 ( urn:oid:1.2.208.176.1.2#DK Central Person Registry (CPR)#0107729995)</a></p><p><b>effective</b>: 2023-08-08 13:30:00+0000</p><p><b>value</b>: 68 slag/minut<span style=\"background: LightGoldenRodYellow\"> (Details: UCUM  code/min = '/min')</span></p><p><b>method</b>: <span title=\"Codes:{http://snomed.info/sct 272391002}\">måling</span></p></div>"^^rdf:XMLLiteral ]
-  ] ; # 
-  fhir:status [ fhir:v "final"] ; # 
-  fhir:category ( [
-     fhir:coding ( [
-       fhir:system [
-         fhir:v "http://terminology.hl7.org/CodeSystem/observation-category"^^xsd:anyURI ;
-         fhir:l <http://terminology.hl7.org/CodeSystem/observation-category>
-       ] ;
-       fhir:code [ fhir:v "vital-signs" ]
-     ] )
-  ] ) ; # 
-  fhir:code [
-     fhir:coding ( [
+  fhir:Resource.id [ fhir:value "MaxHeartRate"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "http://hl7.dk/fhir/core/StructureDefinition/dk-core-basic-observation" ;
+       fhir:index 0 ;
+       fhir:link <http://hl7.dk/fhir/core/StructureDefinition/dk-core-basic-observation>
+     ]
+  ] ;
+  fhir:Resource.language [ fhir:value "da"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\" xml:lang=\"da\" lang=\"da\"><a name=\"Observation_MaxHeartRate\"> </a><p class=\"res-header-id\"><b>Generated Narrative: Observation MaxHeartRate</b></p><a name=\"MaxHeartRate\"> </a><a name=\"hcMaxHeartRate\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Language: da</p><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-dk-core-basic-observation.html\">Danish Core Basic Observation Profile</a></p></div><p><b>status</b>: Final</p><p><b>category</b>: <span title=\"Codes:{http://terminology.hl7.org/CodeSystem/observation-category vital-signs}\">Vital Signs</span></p><p><b>code</b>: <span title=\"Codes:{http://loinc.org 8867-4}, {urn:oid:1.2.208.176.2.4 ZZ3140}\">Heart rate</span></p><p><b>subject</b>: <a href=\"Patient-Max.html\">Mr. Max Test Berggren(official) Male, DoB: 1972-07-01 ( urn:oid:1.2.208.176.1.2#DkCentralPersonRegistryCpr#0107729995)</a></p><p><b>effective</b>: 2023-08-08 13:30:00+0000</p><p><b>performer</b>: <a href=\"Practitioner-SidselSygeplejerske.html\">Sidsel Andersen</a></p><p><b>value</b>: 68 slag/minut<span style=\"background: LightGoldenRodYellow\"> (Details: UCUM  code/min = '/min')</span></p><p><b>method</b>: <span title=\"Codes:{http://snomed.info/sct 272391002}\">måling</span></p></div>"
+  ] ;
+  fhir:Observation.status [ fhir:value "final"] ;
+  fhir:Observation.category [
+     fhir:index 0 ;
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "http://terminology.hl7.org/CodeSystem/observation-category" ] ;
+       fhir:Coding.code [ fhir:value "vital-signs" ]
+     ]
+  ] ;
+  fhir:Observation.code [
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
        a loinc:8867-4 ;
-       fhir:system [
-         fhir:v "http://loinc.org"^^xsd:anyURI ;
-         fhir:l <http://loinc.org>
-       ] ;
-       fhir:code [ fhir:v "8867-4" ]
-     ] [
-       fhir:system [
-         fhir:v "urn:oid:1.2.208.176.2.4"^^xsd:anyURI ;
-         fhir:l <urn:oid:1.2.208.176.2.4>
-       ] ;
-       fhir:code [ fhir:v "ZZ3140" ]
-     ] )
-  ] ; # 
-  fhir:subject [
-     fhir:l <http://hl7.dk/fhir/core/Patient/Max> ;
-     fhir:reference [ fhir:v "Patient/Max" ]
-  ] ; # 
-  fhir:effective [
-     a fhir:DateTime ;
-     fhir:v "2023-08-08T13:30:00.000Z"^^xsd:dateTime
-  ] ; # 
-  fhir:value [
-     a fhir:Quantity ;
-     fhir:value [ fhir:v "68"^^xsd:decimal ] ;
-     fhir:unit [ fhir:v "slag/minut" ] ;
-     fhir:system [
-       fhir:v "http://unitsofmeasure.org"^^xsd:anyURI ;
-       fhir:l <http://unitsofmeasure.org>
-     ] ;
-     fhir:code [ fhir:v "/min" ]
-  ] ; # 
-  fhir:method [
-     fhir:coding ( [
+       fhir:Coding.system [ fhir:value "http://loinc.org" ] ;
+       fhir:Coding.code [ fhir:value "8867-4" ]
+     ], [
+       fhir:index 1 ;
+       fhir:Coding.system [ fhir:value "urn:oid:1.2.208.176.2.4" ] ;
+       fhir:Coding.code [ fhir:value "ZZ3140" ]
+     ]
+  ] ;
+  fhir:Observation.subject [
+     fhir:link <http://hl7.dk/fhir/core/Patient/Max> ;
+     fhir:Reference.reference [ fhir:value "Patient/Max" ]
+  ] ;
+  fhir:Observation.effectiveDateTime [ fhir:value "2023-08-08T13:30:00.000Z"^^xsd:dateTime] ;
+  fhir:Observation.performer [
+     fhir:index 0 ;
+     fhir:link <http://hl7.dk/fhir/core/Practitioner/SidselSygeplejerske> ;
+     fhir:Reference.reference [ fhir:value "Practitioner/SidselSygeplejerske" ]
+  ] ;
+  fhir:Observation.valueQuantity [
+     fhir:Quantity.value [ fhir:value "68"^^xsd:decimal ] ;
+     fhir:Quantity.unit [ fhir:value "slag/minut" ] ;
+     fhir:Quantity.system [ fhir:value "http://unitsofmeasure.org" ] ;
+     fhir:Quantity.code [ fhir:value "/min" ]
+  ] ;
+  fhir:Observation.method [
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
        a sct:272391002 ;
-       fhir:system [
-         fhir:v "http://snomed.info/sct"^^xsd:anyURI ;
-         fhir:l <http://snomed.info/sct>
-       ] ;
-       fhir:version [ fhir:v "http://snomed.info/sct/554471000005108" ] ;
-       fhir:code [ fhir:v "272391002" ] ;
-       fhir:display [ fhir:v "måling" ]
-     ] )
-  ] . # 
+       fhir:Coding.system [ fhir:value "http://snomed.info/sct" ] ;
+       fhir:Coding.version [ fhir:value "http://snomed.info/sct/554471000005108" ] ;
+       fhir:Coding.code [ fhir:value "272391002" ] ;
+       fhir:Coding.display [ fhir:value "måling" ]
+     ]
+  ] .
 
 <http://hl7.dk/fhir/core/Observation/MaxRespirationRate> a fhir:Observation ;
-  fhir:id [ fhir:v "MaxRespirationRate"] ; # 
-  fhir:meta [
-     fhir:profile ( [
-       fhir:v "http://hl7.dk/fhir/core/StructureDefinition/dk-core-basic-observation"^^xsd:anyURI ;
-       fhir:l <http://hl7.dk/fhir/core/StructureDefinition/dk-core-basic-observation>
-     ] )
-  ] ; # 
-  fhir:text [
-     fhir:status [ fhir:v "generated" ] ;
-     fhir:div [ fhir:v "<div xmlns=\"http://www.w3.org/1999/xhtml\"><a name=\"Observation_MaxRespirationRate\"> </a><p class=\"res-header-id\"><b>Generated Narrative: Observation MaxRespirationRate</b></p><a name=\"MaxRespirationRate\"> </a><a name=\"hcMaxRespirationRate\"> </a><div style=\"display: inline-block; background-color: #d9e0e7; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-dk-core-basic-observation.html\">Danish Core Basic Observation Profile</a></p></div><p><b>status</b>: Final</p><p><b>category</b>: <span title=\"Codes:{http://terminology.hl7.org/CodeSystem/observation-category vital-signs}\">Vital Signs</span></p><p><b>code</b>: <span title=\"Codes:{http://loinc.org 9279-1}, {http://snomed.info/sct 86290005}\">Respiratory rate</span></p><p><b>subject</b>: <a href=\"Patient-Max.html\">Mr. Max Test Berggren(official) Male, DoB: 1972-07-01 ( urn:oid:1.2.208.176.1.2#DK Central Person Registry (CPR)#0107729995)</a></p><p><b>effective</b>: 2023-08-08 13:30:00+0000</p><p><b>value</b>: 13 /min<span style=\"background: LightGoldenRodYellow\"> (Details: UCUM  code/min = '/min')</span></p><p><b>method</b>: <span title=\"Codes:{http://snomed.info/sct 272391002}\">måling</span></p></div>"^^rdf:XMLLiteral ]
-  ] ; # 
-  fhir:status [ fhir:v "final"] ; # 
-  fhir:category ( [
-     fhir:coding ( [
-       fhir:system [
-         fhir:v "http://terminology.hl7.org/CodeSystem/observation-category"^^xsd:anyURI ;
-         fhir:l <http://terminology.hl7.org/CodeSystem/observation-category>
-       ] ;
-       fhir:code [ fhir:v "vital-signs" ]
-     ] )
-  ] ) ; # 
-  fhir:code [
-     fhir:coding ( [
+  fhir:Resource.id [ fhir:value "MaxRespirationRate"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "http://hl7.dk/fhir/core/StructureDefinition/dk-core-basic-observation" ;
+       fhir:index 0 ;
+       fhir:link <http://hl7.dk/fhir/core/StructureDefinition/dk-core-basic-observation>
+     ]
+  ] ;
+  fhir:Resource.language [ fhir:value "da"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\" xml:lang=\"da\" lang=\"da\"><a name=\"Observation_MaxRespirationRate\"> </a><p class=\"res-header-id\"><b>Generated Narrative: Observation MaxRespirationRate</b></p><a name=\"MaxRespirationRate\"> </a><a name=\"hcMaxRespirationRate\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Language: da</p><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-dk-core-basic-observation.html\">Danish Core Basic Observation Profile</a></p></div><p><b>status</b>: Final</p><p><b>category</b>: <span title=\"Codes:{http://terminology.hl7.org/CodeSystem/observation-category vital-signs}\">Vital Signs</span></p><p><b>code</b>: <span title=\"Codes:{http://loinc.org 9279-1}, {http://snomed.info/sct 86290005}\">Respiratory rate</span></p><p><b>subject</b>: <a href=\"Patient-Max.html\">Mr. Max Test Berggren(official) Male, DoB: 1972-07-01 ( urn:oid:1.2.208.176.1.2#DkCentralPersonRegistryCpr#0107729995)</a></p><p><b>effective</b>: 2023-08-08 13:30:00+0000</p><p><b>performer</b>: <a href=\"Practitioner-SidselSygeplejerske.html\">Sidsel Andersen</a></p><p><b>value</b>: 13 /min<span style=\"background: LightGoldenRodYellow\"> (Details: UCUM  code/min = '/min')</span></p><p><b>method</b>: <span title=\"Codes:{http://snomed.info/sct 272391002}\">måling</span></p></div>"
+  ] ;
+  fhir:Observation.status [ fhir:value "final"] ;
+  fhir:Observation.category [
+     fhir:index 0 ;
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "http://terminology.hl7.org/CodeSystem/observation-category" ] ;
+       fhir:Coding.code [ fhir:value "vital-signs" ]
+     ]
+  ] ;
+  fhir:Observation.code [
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
        a loinc:9279-1 ;
-       fhir:system [
-         fhir:v "http://loinc.org"^^xsd:anyURI ;
-         fhir:l <http://loinc.org>
-       ] ;
-       fhir:code [ fhir:v "9279-1" ]
-     ] [
+       fhir:Coding.system [ fhir:value "http://loinc.org" ] ;
+       fhir:Coding.code [ fhir:value "9279-1" ]
+     ], [
+       fhir:index 1 ;
        a sct:86290005 ;
-       fhir:system [
-         fhir:v "http://snomed.info/sct"^^xsd:anyURI ;
-         fhir:l <http://snomed.info/sct>
-       ] ;
-       fhir:version [ fhir:v "http://snomed.info/sct/554471000005108" ] ;
-       fhir:code [ fhir:v "86290005" ]
-     ] )
-  ] ; # 
-  fhir:subject [
-     fhir:l <http://hl7.dk/fhir/core/Patient/Max> ;
-     fhir:reference [ fhir:v "Patient/Max" ]
-  ] ; # 
-  fhir:effective [
-     a fhir:DateTime ;
-     fhir:v "2023-08-08T13:30:00.000Z"^^xsd:dateTime
-  ] ; # 
-  fhir:value [
-     a fhir:Quantity ;
-     fhir:value [ fhir:v "13"^^xsd:decimal ] ;
-     fhir:unit [ fhir:v "/min" ] ;
-     fhir:system [
-       fhir:v "http://unitsofmeasure.org"^^xsd:anyURI ;
-       fhir:l <http://unitsofmeasure.org>
-     ] ;
-     fhir:code [ fhir:v "/min" ]
-  ] ; # 
-  fhir:method [
-     fhir:coding ( [
+       fhir:Coding.system [ fhir:value "http://snomed.info/sct" ] ;
+       fhir:Coding.version [ fhir:value "http://snomed.info/sct/554471000005108" ] ;
+       fhir:Coding.code [ fhir:value "86290005" ]
+     ]
+  ] ;
+  fhir:Observation.subject [
+     fhir:link <http://hl7.dk/fhir/core/Patient/Max> ;
+     fhir:Reference.reference [ fhir:value "Patient/Max" ]
+  ] ;
+  fhir:Observation.effectiveDateTime [ fhir:value "2023-08-08T13:30:00.000Z"^^xsd:dateTime] ;
+  fhir:Observation.performer [
+     fhir:index 0 ;
+     fhir:link <http://hl7.dk/fhir/core/Practitioner/SidselSygeplejerske> ;
+     fhir:Reference.reference [ fhir:value "Practitioner/SidselSygeplejerske" ]
+  ] ;
+  fhir:Observation.valueQuantity [
+     fhir:Quantity.value [ fhir:value "13"^^xsd:decimal ] ;
+     fhir:Quantity.unit [ fhir:value "/min" ] ;
+     fhir:Quantity.system [ fhir:value "http://unitsofmeasure.org" ] ;
+     fhir:Quantity.code [ fhir:value "/min" ]
+  ] ;
+  fhir:Observation.method [
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
        a sct:272391002 ;
-       fhir:system [
-         fhir:v "http://snomed.info/sct"^^xsd:anyURI ;
-         fhir:l <http://snomed.info/sct>
-       ] ;
-       fhir:version [ fhir:v "http://snomed.info/sct/554471000005108" ] ;
-       fhir:code [ fhir:v "272391002" ] ;
-       fhir:display [ fhir:v "måling" ]
-     ] )
-  ] . # 
+       fhir:Coding.system [ fhir:value "http://snomed.info/sct" ] ;
+       fhir:Coding.version [ fhir:value "http://snomed.info/sct/554471000005108" ] ;
+       fhir:Coding.code [ fhir:value "272391002" ] ;
+       fhir:Coding.display [ fhir:value "måling" ]
+     ]
+  ] .
 
 <http://hl7.dk/fhir/core/Observation/MaxGlasgowComaScale> a fhir:Observation ;
-  fhir:id [ fhir:v "MaxGlasgowComaScale"] ; # 
-  fhir:meta [
-     fhir:profile ( [
-       fhir:v "http://hl7.dk/fhir/core/StructureDefinition/dk-core-observation"^^xsd:anyURI ;
-       fhir:l <http://hl7.dk/fhir/core/StructureDefinition/dk-core-observation>
-     ] )
-  ] ; # 
-  fhir:text [
-     fhir:status [ fhir:v "generated" ] ;
-     fhir:div [ fhir:v "<div xmlns=\"http://www.w3.org/1999/xhtml\"><a name=\"Observation_MaxGlasgowComaScale\"> </a><p class=\"res-header-id\"><b>Generated Narrative: Observation MaxGlasgowComaScale</b></p><a name=\"MaxGlasgowComaScale\"> </a><a name=\"hcMaxGlasgowComaScale\"> </a><div style=\"display: inline-block; background-color: #d9e0e7; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-dk-core-observation.html\">Danish Core Observation Profile</a></p></div><p><b>status</b>: Final</p><p><b>code</b>: <span title=\"Codes:{http://snomed.info/sct 248241002}\">Glasgow coma score</span></p><p><b>subject</b>: <a href=\"Patient-Max.html\">Mr. Max Test Berggren(official) Male, DoB: 1972-07-01 ( urn:oid:1.2.208.176.1.2#DK Central Person Registry (CPR)#0107729995)</a></p><p><b>effective</b>: 2023-08-08 13:30:00+0000</p><p><b>value</b>: 13 score<span style=\"background: LightGoldenRodYellow\"> (Details: UCUM  code{score} = '{score}')</span></p><blockquote><p><b>referenceRange</b></p><p><b>high</b>: 8 score<span style=\"background: LightGoldenRodYellow\"> (Details: UCUM  code{score} = '{score}')</span></p><p><b>type</b>: <span title=\"Codes:\">Severe TBI</span></p></blockquote><blockquote><p><b>referenceRange</b></p><p><b>low</b>: 9 score<span style=\"background: LightGoldenRodYellow\"> (Details: UCUM  code{score} = '{score}')</span></p><p><b>high</b>: 12 score<span style=\"background: LightGoldenRodYellow\"> (Details: UCUM  code{score} = '{score}')</span></p><p><b>type</b>: <span title=\"Codes:\">Moderate TBI</span></p></blockquote><blockquote><p><b>referenceRange</b></p><p><b>low</b>: 13 score<span style=\"background: LightGoldenRodYellow\"> (Details: UCUM  code{score} = '{score}')</span></p><p><b>type</b>: <span title=\"Codes:\">Mild TBI</span></p></blockquote><blockquote><p><b>component</b></p><p><b>code</b>: <span title=\"Codes:{http://loinc.org 9268-4}\">Glasgow coma score motor</span></p><p><b>value</b>: <span title=\"Codes:{http://loinc.org LA6566-9}\">Localizing pain</span></p></blockquote><blockquote><p><b>component</b></p><p><b>code</b>: <span title=\"Codes:{http://loinc.org 9270-0}\">Glasgow coma score verbal</span></p><p><b>value</b>: <span title=\"Codes:{http://loinc.org LA6560-2}\">Confused</span></p></blockquote><blockquote><p><b>component</b></p><p><b>code</b>: <span title=\"Codes:{http://loinc.org 9267-6}\">Glasgow coma score eye opening</span></p><p><b>value</b>: <span title=\"Codes:{http://loinc.org LA6556-0}\">Eyes open spontaneously</span></p></blockquote></div>"^^rdf:XMLLiteral ]
-  ] ; # 
-  fhir:status [ fhir:v "final"] ; # 
-  fhir:code [
-     fhir:coding ( [
+  fhir:Resource.id [ fhir:value "MaxGlasgowComaScale"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "http://hl7.dk/fhir/core/StructureDefinition/dk-core-observation" ;
+       fhir:index 0 ;
+       fhir:link <http://hl7.dk/fhir/core/StructureDefinition/dk-core-observation>
+     ]
+  ] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><a name=\"Observation_MaxGlasgowComaScale\"> </a><p class=\"res-header-id\"><b>Generated Narrative: Observation MaxGlasgowComaScale</b></p><a name=\"MaxGlasgowComaScale\"> </a><a name=\"hcMaxGlasgowComaScale\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-dk-core-observation.html\">Danish Core Observation Profile</a></p></div><p><b>status</b>: Final</p><p><b>code</b>: <span title=\"Codes:{http://snomed.info/sct 248241002}\">Glasgow coma score</span></p><p><b>subject</b>: <a href=\"Patient-Max.html\">Mr. Max Test Berggren(official) Male, DoB: 1972-07-01 ( urn:oid:1.2.208.176.1.2#DkCentralPersonRegistryCpr#0107729995)</a></p><p><b>effective</b>: 2023-08-08 13:30:00+0000</p><p><b>performer</b>: <a href=\"Practitioner-SidselSygeplejerske.html\">Sidsel Andersen</a></p><p><b>value</b>: 13 score<span style=\"background: LightGoldenRodYellow\"> (Details: UCUM  code{score} = '{score}')</span></p><blockquote><p><b>referenceRange</b></p><p><b>high</b>: 8 score<span style=\"background: LightGoldenRodYellow\"> (Details: UCUM  code{score} = '{score}')</span></p><p><b>type</b>: <span title=\"Codes:\">Severe TBI</span></p></blockquote><blockquote><p><b>referenceRange</b></p><p><b>low</b>: 9 score<span style=\"background: LightGoldenRodYellow\"> (Details: UCUM  code{score} = '{score}')</span></p><p><b>high</b>: 12 score<span style=\"background: LightGoldenRodYellow\"> (Details: UCUM  code{score} = '{score}')</span></p><p><b>type</b>: <span title=\"Codes:\">Moderate TBI</span></p></blockquote><blockquote><p><b>referenceRange</b></p><p><b>low</b>: 13 score<span style=\"background: LightGoldenRodYellow\"> (Details: UCUM  code{score} = '{score}')</span></p><p><b>type</b>: <span title=\"Codes:\">Mild TBI</span></p></blockquote><blockquote><p><b>component</b></p><p><b>code</b>: <span title=\"Codes:{http://loinc.org 9268-4}\">Glasgow coma score motor</span></p><p><b>value</b>: <span title=\"Codes:{http://loinc.org LA6566-9}\">Localizing pain</span></p></blockquote><blockquote><p><b>component</b></p><p><b>code</b>: <span title=\"Codes:{http://loinc.org 9270-0}\">Glasgow coma score verbal</span></p><p><b>value</b>: <span title=\"Codes:{http://loinc.org LA6560-2}\">Confused</span></p></blockquote><blockquote><p><b>component</b></p><p><b>code</b>: <span title=\"Codes:{http://loinc.org 9267-6}\">Glasgow coma score eye opening</span></p><p><b>value</b>: <span title=\"Codes:{http://loinc.org LA6556-0}\">Eyes open spontaneously</span></p></blockquote></div>"
+  ] ;
+  fhir:Observation.status [ fhir:value "final"] ;
+  fhir:Observation.code [
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
        a sct:248241002 ;
-       fhir:system [
-         fhir:v "http://snomed.info/sct"^^xsd:anyURI ;
-         fhir:l <http://snomed.info/sct>
-       ] ;
-       fhir:version [ fhir:v "http://snomed.info/sct/554471000005108" ] ;
-       fhir:code [ fhir:v "248241002" ]
-     ] )
-  ] ; # 
-  fhir:subject [
-     fhir:l <http://hl7.dk/fhir/core/Patient/Max> ;
-     fhir:reference [ fhir:v "Patient/Max" ]
-  ] ; # 
-  fhir:effective [
-     a fhir:DateTime ;
-     fhir:v "2023-08-08T13:30:00.000Z"^^xsd:dateTime
-  ] ; # 
-  fhir:value [
-     a fhir:Quantity ;
-     fhir:value [ fhir:v "13"^^xsd:decimal ] ;
-     fhir:unit [ fhir:v "score" ] ;
-     fhir:system [
-       fhir:v "http://unitsofmeasure.org"^^xsd:anyURI ;
-       fhir:l <http://unitsofmeasure.org>
-     ] ;
-     fhir:code [ fhir:v "{score}" ]
-  ] ; # 
-  fhir:referenceRange ( [
-     fhir:high [
-       fhir:value [ fhir:v "8"^^xsd:decimal ] ;
-       fhir:unit [ fhir:v "score" ] ;
-       fhir:system [
-         fhir:v "http://unitsofmeasure.org"^^xsd:anyURI ;
-         fhir:l <http://unitsofmeasure.org>
-       ] ;
-       fhir:code [ fhir:v "{score}" ]
-     ] ;
-     fhir:type [
-       fhir:text [ fhir:v "Severe TBI" ]
+       fhir:Coding.system [ fhir:value "http://snomed.info/sct" ] ;
+       fhir:Coding.version [ fhir:value "http://snomed.info/sct/554471000005108" ] ;
+       fhir:Coding.code [ fhir:value "248241002" ]
      ]
-  ] [
-     fhir:low [
-       fhir:value [ fhir:v "9"^^xsd:decimal ] ;
-       fhir:unit [ fhir:v "score" ] ;
-       fhir:system [
-         fhir:v "http://unitsofmeasure.org"^^xsd:anyURI ;
-         fhir:l <http://unitsofmeasure.org>
-       ] ;
-       fhir:code [ fhir:v "{score}" ]
+  ] ;
+  fhir:Observation.subject [
+     fhir:link <http://hl7.dk/fhir/core/Patient/Max> ;
+     fhir:Reference.reference [ fhir:value "Patient/Max" ]
+  ] ;
+  fhir:Observation.effectiveDateTime [ fhir:value "2023-08-08T13:30:00.000Z"^^xsd:dateTime] ;
+  fhir:Observation.performer [
+     fhir:index 0 ;
+     fhir:link <http://hl7.dk/fhir/core/Practitioner/SidselSygeplejerske> ;
+     fhir:Reference.reference [ fhir:value "Practitioner/SidselSygeplejerske" ]
+  ] ;
+  fhir:Observation.valueQuantity [
+     fhir:Quantity.value [ fhir:value "13"^^xsd:decimal ] ;
+     fhir:Quantity.unit [ fhir:value "score" ] ;
+     fhir:Quantity.system [ fhir:value "http://unitsofmeasure.org" ] ;
+     fhir:Quantity.code [ fhir:value "{score}" ]
+  ] ;
+  fhir:Observation.referenceRange [
+     fhir:index 0 ;
+     fhir:Observation.referenceRange.high [
+       fhir:Quantity.value [ fhir:value "8"^^xsd:decimal ] ;
+       fhir:Quantity.unit [ fhir:value "score" ] ;
+       fhir:Quantity.system [ fhir:value "http://unitsofmeasure.org" ] ;
+       fhir:Quantity.code [ fhir:value "{score}" ]
      ] ;
-     fhir:high [
-       fhir:value [ fhir:v "12"^^xsd:decimal ] ;
-       fhir:unit [ fhir:v "score" ] ;
-       fhir:system [
-         fhir:v "http://unitsofmeasure.org"^^xsd:anyURI ;
-         fhir:l <http://unitsofmeasure.org>
-       ] ;
-       fhir:code [ fhir:v "{score}" ]
-     ] ;
-     fhir:type [
-       fhir:text [ fhir:v "Moderate TBI" ]
+     fhir:Observation.referenceRange.type [
+       fhir:CodeableConcept.text [ fhir:value "Severe TBI" ]
      ]
-  ] [
-     fhir:low [
-       fhir:value [ fhir:v "13"^^xsd:decimal ] ;
-       fhir:unit [ fhir:v "score" ] ;
-       fhir:system [
-         fhir:v "http://unitsofmeasure.org"^^xsd:anyURI ;
-         fhir:l <http://unitsofmeasure.org>
-       ] ;
-       fhir:code [ fhir:v "{score}" ]
+  ], [
+     fhir:index 1 ;
+     fhir:Observation.referenceRange.low [
+       fhir:Quantity.value [ fhir:value "9"^^xsd:decimal ] ;
+       fhir:Quantity.unit [ fhir:value "score" ] ;
+       fhir:Quantity.system [ fhir:value "http://unitsofmeasure.org" ] ;
+       fhir:Quantity.code [ fhir:value "{score}" ]
      ] ;
-     fhir:type [
-       fhir:text [ fhir:v "Mild TBI" ]
+     fhir:Observation.referenceRange.high [
+       fhir:Quantity.value [ fhir:value "12"^^xsd:decimal ] ;
+       fhir:Quantity.unit [ fhir:value "score" ] ;
+       fhir:Quantity.system [ fhir:value "http://unitsofmeasure.org" ] ;
+       fhir:Quantity.code [ fhir:value "{score}" ]
+     ] ;
+     fhir:Observation.referenceRange.type [
+       fhir:CodeableConcept.text [ fhir:value "Moderate TBI" ]
      ]
-  ] ) ; # 
-  fhir:component ( [
-     fhir:code [
-       fhir:coding ( [
+  ], [
+     fhir:index 2 ;
+     fhir:Observation.referenceRange.low [
+       fhir:Quantity.value [ fhir:value "13"^^xsd:decimal ] ;
+       fhir:Quantity.unit [ fhir:value "score" ] ;
+       fhir:Quantity.system [ fhir:value "http://unitsofmeasure.org" ] ;
+       fhir:Quantity.code [ fhir:value "{score}" ]
+     ] ;
+     fhir:Observation.referenceRange.type [
+       fhir:CodeableConcept.text [ fhir:value "Mild TBI" ]
+     ]
+  ] ;
+  fhir:Observation.component [
+     fhir:index 0 ;
+     fhir:Observation.component.code [
+       fhir:CodeableConcept.coding [
+         fhir:index 0 ;
          a loinc:9268-4 ;
-         fhir:system [
-           fhir:v "http://loinc.org"^^xsd:anyURI ;
-           fhir:l <http://loinc.org>
-         ] ;
-         fhir:code [ fhir:v "9268-4" ] ;
-         fhir:display [ fhir:v "Glasgow coma score motor" ]
-       ] )
+         fhir:Coding.system [ fhir:value "http://loinc.org" ] ;
+         fhir:Coding.code [ fhir:value "9268-4" ] ;
+         fhir:Coding.display [ fhir:value "Glasgow coma score motor" ]
+       ]
      ] ;
-     fhir:value [
-       a fhir:CodeableConcept ;
-       fhir:coding ( [
+     fhir:Observation.component.valueCodeableConcept [
+       fhir:CodeableConcept.coding [
+         fhir:index 0 ;
          a loinc:LA6566-9 ;
-         fhir:system [
-           fhir:v "http://loinc.org"^^xsd:anyURI ;
-           fhir:l <http://loinc.org>
-         ] ;
-         fhir:code [ fhir:v "LA6566-9" ] ;
-         fhir:display [ fhir:v "Localizing pain" ]
-       ] )
+         fhir:Coding.system [ fhir:value "http://loinc.org" ] ;
+         fhir:Coding.code [ fhir:value "LA6566-9" ] ;
+         fhir:Coding.display [ fhir:value "Localizing pain" ]
+       ]
      ]
-  ] [
-     fhir:code [
-       fhir:coding ( [
+  ], [
+     fhir:index 1 ;
+     fhir:Observation.component.code [
+       fhir:CodeableConcept.coding [
+         fhir:index 0 ;
          a loinc:9270-0 ;
-         fhir:system [
-           fhir:v "http://loinc.org"^^xsd:anyURI ;
-           fhir:l <http://loinc.org>
-         ] ;
-         fhir:code [ fhir:v "9270-0" ] ;
-         fhir:display [ fhir:v "Glasgow coma score verbal" ]
-       ] )
+         fhir:Coding.system [ fhir:value "http://loinc.org" ] ;
+         fhir:Coding.code [ fhir:value "9270-0" ] ;
+         fhir:Coding.display [ fhir:value "Glasgow coma score verbal" ]
+       ]
      ] ;
-     fhir:value [
-       a fhir:CodeableConcept ;
-       fhir:coding ( [
+     fhir:Observation.component.valueCodeableConcept [
+       fhir:CodeableConcept.coding [
+         fhir:index 0 ;
          a loinc:LA6560-2 ;
-         fhir:system [
-           fhir:v "http://loinc.org"^^xsd:anyURI ;
-           fhir:l <http://loinc.org>
-         ] ;
-         fhir:code [ fhir:v "LA6560-2" ] ;
-         fhir:display [ fhir:v "Confused" ]
-       ] )
+         fhir:Coding.system [ fhir:value "http://loinc.org" ] ;
+         fhir:Coding.code [ fhir:value "LA6560-2" ] ;
+         fhir:Coding.display [ fhir:value "Confused" ]
+       ]
      ]
-  ] [
-     fhir:code [
-       fhir:coding ( [
+  ], [
+     fhir:index 2 ;
+     fhir:Observation.component.code [
+       fhir:CodeableConcept.coding [
+         fhir:index 0 ;
          a loinc:9267-6 ;
-         fhir:system [
-           fhir:v "http://loinc.org"^^xsd:anyURI ;
-           fhir:l <http://loinc.org>
-         ] ;
-         fhir:code [ fhir:v "9267-6" ] ;
-         fhir:display [ fhir:v "Glasgow coma score eye opening" ]
-       ] )
+         fhir:Coding.system [ fhir:value "http://loinc.org" ] ;
+         fhir:Coding.code [ fhir:value "9267-6" ] ;
+         fhir:Coding.display [ fhir:value "Glasgow coma score eye opening" ]
+       ]
      ] ;
-     fhir:value [
-       a fhir:CodeableConcept ;
-       fhir:coding ( [
+     fhir:Observation.component.valueCodeableConcept [
+       fhir:CodeableConcept.coding [
+         fhir:index 0 ;
          a loinc:LA6556-0 ;
-         fhir:system [
-           fhir:v "http://loinc.org"^^xsd:anyURI ;
-           fhir:l <http://loinc.org>
-         ] ;
-         fhir:code [ fhir:v "LA6556-0" ] ;
-         fhir:display [ fhir:v "Eyes open spontaneously" ]
-       ] )
+         fhir:Coding.system [ fhir:value "http://loinc.org" ] ;
+         fhir:Coding.code [ fhir:value "LA6556-0" ] ;
+         fhir:Coding.display [ fhir:value "Eyes open spontaneously" ]
+       ]
      ]
-  ] ) . # 
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<http://hl7.dk/fhir/core/Bundle/MaxTOKS.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
 
 # -------------------------------------------------------------------------------------
 

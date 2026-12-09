@@ -1,6 +1,5 @@
 @prefix fhir: <http://hl7.org/fhir/> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
-@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix sct: <http://snomed.info/id/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
@@ -9,61 +8,61 @@
 
 <http://hl7.dk/fhir/core/Observation/ElseUrinStix> a fhir:Observation ;
   fhir:nodeRole fhir:treeRoot ;
-  fhir:id [ fhir:v "ElseUrinStix"] ; # 
-  fhir:meta [
-     fhir:profile ( [
-       fhir:v "http://hl7.dk/fhir/core/StructureDefinition/dk-core-observation"^^xsd:anyURI ;
-       fhir:l <http://hl7.dk/fhir/core/StructureDefinition/dk-core-observation>
-     ] )
-  ] ; # 
-  fhir:text [
-     fhir:status [ fhir:v "generated" ] ;
-     fhir:div [ fhir:v "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: Observation ElseUrinStix</b></p><a name=\"ElseUrinStix\"> </a><a name=\"hcElseUrinStix\"> </a><div style=\"display: inline-block; background-color: #d9e0e7; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-dk-core-observation.html\">Danish Core Observation Profile</a></p></div><p><b>status</b>: Final</p><p><b>code</b>: <span title=\"Codes:{http://npu-terminology.org NPU03987}, {http://snomed.info/sct 252385000}\">U—Leukocytes; arb.c.(proc.) = ?</span></p><p><b>subject</b>: <a href=\"Patient-else.html\">Else Test Lauridsen(official) Female, DoB: 1991-02-02 ( urn:oid:1.2.208.176.1.2#DK Central Person Registry (CPR)#0201919990)</a></p><p><b>effective</b>: 2023-09-12 17:45:00+0000</p><p><b>value</b>: Påviselige leukocytter</p><p><b>method</b>: <span title=\"Codes:{http://snomed.info/sct 272391002}\">måling</span></p></div>"^^rdf:XMLLiteral ]
-  ] ; # 
-  fhir:status [ fhir:v "final"] ; # 
-  fhir:code [
-     fhir:coding ( [
-       fhir:system [
-         fhir:v "http://npu-terminology.org"^^xsd:anyURI ;
-         fhir:l <http://npu-terminology.org>
-       ] ;
-       fhir:code [ fhir:v "NPU03987" ] ;
-       fhir:display [ fhir:v "U—Leukocytes; arb.c.(proc.) = ?" ]
-     ] [
+  fhir:Resource.id [ fhir:value "ElseUrinStix"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "http://hl7.dk/fhir/core/StructureDefinition/dk-core-observation" ;
+       fhir:index 0 ;
+       fhir:link <http://hl7.dk/fhir/core/StructureDefinition/dk-core-observation>
+     ]
+  ] ;
+  fhir:Resource.language [ fhir:value "da"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\" xml:lang=\"da\" lang=\"da\"><p class=\"res-header-id\"><b>Generated Narrative: Observation ElseUrinStix</b></p><a name=\"ElseUrinStix\"> </a><a name=\"hcElseUrinStix\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Language: da</p><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-dk-core-observation.html\">Danish Core Observation Profile</a></p></div><p><b>status</b>: Final</p><p><b>code</b>: <span title=\"Codes:{http://npu-terminology.org NPU03987}, {http://snomed.info/sct 252385000}\">U—Leukocytes; arb.c.(proc.) = ?</span></p><p><b>subject</b>: <a href=\"Patient-else.html\">Else Test Lauridsen(official) Female, DoB: 1991-02-02 ( urn:oid:1.2.208.176.1.2#DkCentralPersonRegistryCpr#0201919990)</a></p><p><b>effective</b>: 2023-09-12 17:45:00+0000</p><p><b>performer</b>: <a href=\"Practitioner-SidselSygeplejerske.html\">Sidsel Andersen</a></p><p><b>value</b>: Påviselige leukocytter</p><p><b>method</b>: <span title=\"Codes:{http://snomed.info/sct 272391002}\">måling</span></p></div>"
+  ] ;
+  fhir:Observation.status [ fhir:value "final"] ;
+  fhir:Observation.code [
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "http://npu-terminology.org" ] ;
+       fhir:Coding.code [ fhir:value "NPU03987" ] ;
+       fhir:Coding.display [ fhir:value "U—Leukocytes; arb.c.(proc.) = ?" ]
+     ], [
+       fhir:index 1 ;
        a sct:252385000 ;
-       fhir:system [
-         fhir:v "http://snomed.info/sct"^^xsd:anyURI ;
-         fhir:l <http://snomed.info/sct>
-       ] ;
-       fhir:version [ fhir:v "http://snomed.info/sct/554471000005108" ] ;
-       fhir:code [ fhir:v "252385000" ] ;
-       fhir:display [ fhir:v "Urine dipstick for leukocyte esterase (procedure)" ]
-     ] )
-  ] ; # 
-  fhir:subject [
-     fhir:l <http://hl7.dk/fhir/core/Patient/else> ;
-     fhir:reference [ fhir:v "Patient/else" ]
-  ] ; # 
-  fhir:effective [
-     a fhir:DateTime ;
-     fhir:v "2023-09-12T17:45:00.000Z"^^xsd:dateTime
-  ] ; # 
-  fhir:value [
-     a fhir:String ;
-     fhir:v "Påviselige leukocytter"
-  ] ; # 
-  fhir:method [
-     fhir:coding ( [
+       fhir:Coding.system [ fhir:value "http://snomed.info/sct" ] ;
+       fhir:Coding.version [ fhir:value "http://snomed.info/sct/554471000005108" ] ;
+       fhir:Coding.code [ fhir:value "252385000" ] ;
+       fhir:Coding.display [ fhir:value "måling af leukocytesterase vha. urinstix" ]
+     ]
+  ] ;
+  fhir:Observation.subject [
+     fhir:link <http://hl7.dk/fhir/core/Patient/else> ;
+     fhir:Reference.reference [ fhir:value "Patient/else" ]
+  ] ;
+  fhir:Observation.effectiveDateTime [ fhir:value "2023-09-12T17:45:00.000Z"^^xsd:dateTime] ;
+  fhir:Observation.performer [
+     fhir:index 0 ;
+     fhir:link <http://hl7.dk/fhir/core/Practitioner/SidselSygeplejerske> ;
+     fhir:Reference.reference [ fhir:value "Practitioner/SidselSygeplejerske" ]
+  ] ;
+  fhir:Observation.valueString [ fhir:value "Påviselige leukocytter"] ;
+  fhir:Observation.method [
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
        a sct:272391002 ;
-       fhir:system [
-         fhir:v "http://snomed.info/sct"^^xsd:anyURI ;
-         fhir:l <http://snomed.info/sct>
-       ] ;
-       fhir:version [ fhir:v "http://snomed.info/sct/554471000005108" ] ;
-       fhir:code [ fhir:v "272391002" ] ;
-       fhir:display [ fhir:v "måling" ]
-     ] )
-  ] . # 
+       fhir:Coding.system [ fhir:value "http://snomed.info/sct" ] ;
+       fhir:Coding.version [ fhir:value "http://snomed.info/sct/554471000005108" ] ;
+       fhir:Coding.code [ fhir:value "272391002" ] ;
+       fhir:Coding.display [ fhir:value "måling" ]
+     ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<http://hl7.dk/fhir/core/Observation/ElseUrinStix.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
 
 # -------------------------------------------------------------------------------------
 

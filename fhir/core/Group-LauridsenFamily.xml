@@ -3,7 +3,133 @@
 <Group xmlns="http://hl7.org/fhir">
   <id value="LauridsenFamily"/>
   <text>
-    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Generated Narrative: Group LauridsenFamily</b></p><a name="LauridsenFamily"> </a><a name="hcLauridsenFamily"> </a><p><b>type</b>: Person</p><p><b>actual</b>: true</p><p><b>name</b>: Lauridsen familien</p><p><b>quantity</b>: 7</p><blockquote><p><b>member</b></p><p><b>entity</b>: <a href="Patient-Einer.html">Einer Test Lauridsen (far)</a></p></blockquote><blockquote><p><b>member</b></p><p><b>entity</b>: <a href="Patient-Lonni.html">Lonni Test Lauridsen (mor)</a></p></blockquote><blockquote><p><b>member</b></p><p><b>entity</b>: <a href="Patient-Magnus.html">Magnus Test Lauridsen (søn, tvilling)</a></p></blockquote><blockquote><p><b>member</b></p><p><b>entity</b>: <a href="Patient-Rasmus.html">Rasmus Test Lauridsen (søn, tvilling)</a></p></blockquote><blockquote><p><b>member</b></p><p><b>entity</b>: <a href="Patient-ElseLauridsen.html">Else Test Lauridsen (datter, trilling)</a></p></blockquote><blockquote><p><b>member</b></p><p><b>entity</b>: <a href="Patient-EllenLouise.html">Ellen Louise Test Lauridsen (datter, trilling)</a></p></blockquote><blockquote><p><b>member</b></p><p><b>entity</b>: <a href="Patient-EK.html">EK Test Lauridsen (søn, trilling)</a></p></blockquote></div>
+    <status value="extensions"/><div xmlns="http://www.w3.org/1999/xhtml">
+  <table class="narrative-table">
+    <tbody>
+<tr>
+
+
+<th colspan="2" scope="row" class="row-header"><a name="metadata"> </a>Metadata</th>
+
+
+</tr>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<tr>
+
+
+<th scope="row" class="row-header">Type</th>
+
+
+
+<td class="content-container">Person</td>
+
+
+</tr>
+
+
+<tr>
+
+
+<th scope="row" class="row-header">Actual</th>
+
+
+
+<td class="content-container">true</td>
+
+
+</tr>
+
+
+
+
+
+<tr>
+
+
+<th scope="row" class="row-header">Quantity</th>
+
+
+
+<td class="content-container">7</td>
+
+
+</tr>
+
+
+
+
+<tr>
+  <th colspan="2" scope="row" class="row-header">Generated using version 0.5.6 of the sample-content-ig Liquid templates</th>
+</tr>
+
+    </tbody>
+  </table>
+</div>
   </text>
   <type value="person"/>
   <actual value="true"/>

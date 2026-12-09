@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Group xmlns="http://hl7.org/fhir">
+  <id value="MosebryggerssenFamily"/>
+  <text>
+    <status value="extensions"/><div xmlns="http://www.w3.org/1999/xhtml">
+  <table class="narrative-table">
+    <tbody>
+<tr>
+
+
+<th colspan="2" scope="row" class="row-header"><a name="metadata"> </a>Metadata</th>
+
+
+</tr>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<tr>
+
+
+<th scope="row" class="row-header">Type</th>
+
+
+
+<td class="content-container">Person</td>
+
+
+</tr>
+
+
+<tr>
+
+
+<th scope="row" class="row-header">Actual</th>
+
+
+
+<td class="content-container">true</td>
+
+
+</tr>
+
+
+
+
+
+<tr>
+
+
+<th scope="row" class="row-header">Quantity</th>
+
+
+
+<td class="content-container">7</td>
+
+
+</tr>
+
+
+
+
+<tr>
+  <th colspan="2" scope="row" class="row-header">Generated using version 0.5.6 of the sample-content-ig Liquid templates</th>
+</tr>
+
+    </tbody>
+  </table>
+</div>
+  </text>
+  <type value="person"/>
+  <actual value="true"/>
+  <name value="Mosebryggersen familien"/>
+  <quantity value="7"/>
+  <member>
+    <entity>
+      <reference value="Patient/Schwendlund"/>
+      <display value="Schwendlund Test Mosebryggersen (far)"/>
+    </entity>
+  </member>
+  <member>
+    <entity>
+      <reference value="Patient/MayJune"/>
+      <display value="May June Test Moberg (mor)"/>
+    </entity>
+  </member>
+  <member>
+    <entity>
+      <reference value="Patient/OddHaugen"/>
+      <display value="Odd Haugen Test Mosebryggersen (søn)"/>
+    </entity>
+  </member>
+  <member>
+    <entity>
+      <reference value="Patient/KnutOdvar"/>
+      <display value="Knut Odvar Test Mosebryggersen (søn)"/>
+    </entity>
+  </member>
+  <member>
+    <entity>
+      <reference value="Patient/SilleJune"/>
+      <display value="Sille June Test Mosebrygersen (datter)"/>
+    </entity>
+  </member>
+  <member>
+    <entity>
+      <reference value="Patient/Sverre"/>
+      <display value="Sverre Test Mosebryggersen (søn, tvilling)"/>
+    </entity>
+  </member>
+  <member>
+    <entity>
+      <reference value="Patient/Torre"/>
+      <display value="Torre Test Mosebryggersen (søn, tvilling)"/>
+    </entity>
+  </member>
+</Group>

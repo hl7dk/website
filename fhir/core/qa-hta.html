@@ -1,6 +1,6 @@
 <!DOCTYPE HTML>
 <html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
-<head>
+<head><meta http-equiv="Content-Security-Policy" content="script-src &#39;self&#39; https://*.googletagmanager.com https://hl7.org/fhir/history-cm.js https://hl7.org/fhir/assets-hist/js/jquery.js https://hl7.org/fhir/plain-lang.js; object-src &#39;none&#39;; base-uri &#39;none&#39;"/>
   <title>HL7 FHIR Implementation Guide: DK Core : Validation Results</title>
   <link href="fhir.css" rel="stylesheet"/>
 </head>
@@ -16,6 +16,9 @@ The content of this page is being developed with the HTA committee, and is subje
  <li><a href="#cs3">urn:iso:std:iso:3166:-2</a>: To be resolved</li>
  <li><a href="#cs4">http://snomed.info/sct</a>: All OK</li>
  <li><a href="#cs5">http://unitsofmeasure.org</a>: To be resolved</li>
+ <li><a href="#cs6">http://hl7.dk/fhir/core/CodeSystem/icd10-danish-extensions</a>: To be resolved</li>
+ <li><a href="#cs7">urn:oid:1.2.208.176.2.4</a>: To be resolved</li>
+ <li><a href="#cs8">http://www.whocc.no/atc</a>: To be resolved</li>
 </ul>
 <h2>urn:iso:std:iso:11073:10101 (ISO/IEEE 11073 Medical Device Communication Nomenclature)</h2><a name="cs0">
 <table class="grid">
@@ -207,6 +210,90 @@ The content of this page is being developed with the HTA committee, and is subje
   <td><p>This material contains content from UCUM (http://ucum.org). UCUM is copyright © 1999-2024, Regenstrief Institute, Inc. and is available under the license at http://ucum.org/license.</p>
 </td>
   <td></td>
+ </tr>
+</table>
+<h2>http://hl7.dk/fhir/core/CodeSystem/icd10-danish-extensions (Danish extensions and deviations to ICD-10)</h2><a name="cs6">
+<table class="grid">
+ <tr><td>Uses</td><td>1</td></tr>
+ <tr><td>Expected Copyright</td><td><i>(copyright expectations unknown)</i></td></tr>
+ <tr><td>Approved:</td><td>To be resolved</td></tr>
+</table>
+<p></p>
+<table class="grid">
+ <tr>
+  <td>URL</td>
+  <td>Name</td>
+  <td>Copyright</td>
+  <td>Notes</td>
+ </tr>
+ <tr>
+  <td><a href="ValueSet-dk-core-diagnosis-codes.html">dk-core-diagnosis-codes</a></td>
+  <td>DK Core Diagnosis Codes</td>
+  <td></td>
+  <td></td>
+ </tr>
+</table>
+<h2>urn:oid:1.2.208.176.2.4 (SKS - Sundhedsvaesenets Klassifikations System (Danish))</h2><a name="cs7">
+<table class="grid">
+ <tr><td>Uses</td><td>4</td></tr>
+ <tr><td>Expected Copyright</td><td><i>(copyright expectations unknown)</i></td></tr>
+ <tr><td>Approved:</td><td>To be resolved</td></tr>
+</table>
+<p></p>
+<table class="grid">
+ <tr>
+  <td>URL</td>
+  <td>Name</td>
+  <td>Copyright</td>
+  <td>Notes</td>
+ </tr>
+ <tr>
+  <td><a href="ValueSet-dk-core-document-event-codes.html">dk-core-document-event-codes</a></td>
+  <td>DK Core Document Event Codes</td>
+  <td></td>
+  <td></td>
+ </tr>
+ <tr>
+  <td><a href="ValueSet-dk-core-sks-observation-codes.html">dk-core-sks-observation-codes</a></td>
+  <td>DK Core SKS Observation Codes</td>
+  <td></td>
+  <td></td>
+ </tr>
+ <tr>
+  <td><a href="ValueSet-dk-core-sks-observation-codes.html">dk-core-sks-observation-codes</a></td>
+  <td>DK Core SKS Observation Codes</td>
+  <td></td>
+  <td></td>
+ </tr>
+ <tr>
+  <td><a href="ValueSet-dk-core-sks-observation-codes.html">dk-core-sks-observation-codes</a></td>
+  <td>DK Core SKS Observation Codes</td>
+  <td></td>
+  <td></td>
+ </tr>
+</table>
+<h2>http://www.whocc.no/atc (WHO ATC)</h2><a name="cs8">
+<table class="grid">
+ <tr><td>Uses</td><td>1</td></tr>
+ <tr><td>Expected Copyright</td><td><p>This artifact includes content from Anatomical Therapeutic Chemical (ATC) classification system. ATC codes are copyright World Health Organization (WHO) Collaborating Centre for Drug Statistics Methodology. Terms &amp; Conditions in https://www.whocc.no/use_of_atc_ddd/</p>
+</td></tr>
+ <tr><td>Approved:</td><td>To be resolved</td></tr>
+</table>
+<p></p>
+<table class="grid">
+ <tr>
+  <td>URL</td>
+  <td>Name</td>
+  <td>Copyright</td>
+  <td>Notes</td>
+ </tr>
+ <tr>
+  <td><a href="ValueSet-dk-core-vaccine-atc-codes.html">dk-core-vaccine-atc-codes</a></td>
+  <td>DK Vaccine ATC Codes</td>
+  <td><p>This value set includes content from the WHO ATC classification, which is copyright © World Health Organization Collaborating Centre for Drug Statistics Methodology. See https://www.who.int/tools/atc-ddd-toolkit/atc-classification</p>
+</td>
+  <td><li style="background-color: #fccccc">The copyright statement is wrong</li>
+</td>
  </tr>
 </table>
 </body>

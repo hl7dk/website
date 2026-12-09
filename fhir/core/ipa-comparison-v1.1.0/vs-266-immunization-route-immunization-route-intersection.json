@@ -1,0 +1,41 @@
+{
+  "resourceType" : "ValueSet",
+  "id" : "e10dae71-4576-4ba3-8a7f-332daa2b384d-72",
+  "url" : "http://hl7.org/fhir/comparison/ValueSet/e10dae71-4576-4ba3-8a7f-332daa2b384d-72",
+  "name" : "IntersectionImmunizationRouteCodesAndImmunizationRouteCodes",
+  "title" : "Intersection of Immunization Route Codes And Immunization Route Codes",
+  "status" : "draft",
+  "date" : "2026-12-09T19:51:33+01:00",
+  "compose" : {
+    "include" : [{
+      "concept" : [{
+        "code" : "IDINJ",
+        "display" : "Injection, intradermal"
+      },
+      {
+        "code" : "IM",
+        "display" : "Injection, intramuscular"
+      },
+      {
+        "code" : "NASINHLC",
+        "display" : "Inhalation, nasal"
+      },
+      {
+        "code" : "IVINJ",
+        "display" : "Injection, intravenous"
+      },
+      {
+        "code" : "PO",
+        "display" : "Swallow, oral"
+      },
+      {
+        "code" : "SQ",
+        "display" : "Injection, subcutaneous"
+      },
+      {
+        "code" : "TRNSDERM",
+        "display" : "Transdermal"
+      }]
+    }]
+  }
+}

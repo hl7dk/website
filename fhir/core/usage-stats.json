@@ -1,6 +1,6 @@
 {
   "package": "hl7.fhir.dk.core",
-  "version": "3.7.0",
+  "version": "3.8.0",
   "fhirVersion": "4.0.1",
   "jurisdiction": "DK",
   "extensions": [
@@ -85,6 +85,18 @@
       {
         "url": "http://hl7.dk/fhir/core/StructureDefinition/dk-core-encounter",
         "title": "Danish Core Encounter Profile"
+      }
+    ],
+    "Endpoint": [
+      {
+        "url": "http://hl7.dk/fhir/core/StructureDefinition/dk-core-endpoint",
+        "title": "Danish Core Endpoint Profile"
+      }
+    ],
+    "Immunization": [
+      {
+        "url": "http://hl7.dk/fhir/core/StructureDefinition/dk-core-immunization",
+        "title": "Danish Core Immunization Profile"
       }
     ],
     "Location": [
@@ -208,15 +220,14 @@
     "http://hl7.org/fhir/StructureDefinition/structuredefinition-imposeProfile": [
       "StructureDefinition"
     ],
+    "http://hl7.org/fhir/StructureDefinition/valueset-supplement": [
+      "ValueSet"
+    ],
     "http://hl7.org/fhir/tools/StructureDefinition/expansion-parameters": [
       "ImplementationGuide.definition"
     ],
     "http://hl7.org/fhir/tools/StructureDefinition/ig-internal-dependency": [
       "ImplementationGuide.definition"
-    ],
-    "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name": [
-      "ImplementationGuide.definition.page",
-      "ImplementationGuide.definition.page.page"
     ],
     "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter": [
       "ImplementationGuide.definition"
@@ -224,15 +235,24 @@
     "http://hl7.org/fhir/tools/StructureDefinition/implementationguide-dependency-comment": [
       "ImplementationGuide.dependsOn"
     ],
+    "http://hl7.org/fhir/tools/StructureDefinition/implied-type-slice": [
+      "StructureDefinition.snapshot.element"
+    ],
     "http://hl7.org/fhir/tools/StructureDefinition/resource-information": [
       "ImplementationGuide.definition.resource"
     ],
     "http://hl7.org/fhir/tools/StructureDefinition/snapshot-base-version": [
       "StructureDefinition.snapshot"
     ],
+    "http://hl7.org/fhir/tools/StructureDefinition/type-profile-constraints": [
+      "StructureDefinition.snapshot.element.type.profile"
+    ],
     "http://hl7.org/fhir/uv/phd/StructureDefinition/CoincidentTimeStampReference": [
       "Bundle.entry.resource",
       "Observation"
+    ],
+    "https://profiles.ihe.net/ITI/MHD/StructureDefinition/ihe-HomeCommunityId": [
+      "DocumentReference"
     ]
   }
 }

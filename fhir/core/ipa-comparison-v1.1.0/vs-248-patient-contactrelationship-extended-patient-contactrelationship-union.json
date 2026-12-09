@@ -1,0 +1,28 @@
+{
+  "resourceType" : "ValueSet",
+  "id" : "e10dae71-4576-4ba3-8a7f-332daa2b384d-20",
+  "url" : "http://hl7.org/fhir/comparison/ValueSet/e10dae71-4576-4ba3-8a7f-332daa2b384d-20",
+  "name" : "UnionPatientContactRelationshipAndExtendedPatientContactRelationship",
+  "title" : "Union of Patient Contact Relationship  And DK Extended Patient Contact Relationship",
+  "status" : "active",
+  "date" : "2026-12-09T19:51:33+01:00",
+  "jurisdiction" : [{
+    "coding" : [{
+      "system" : "urn:iso:std:iso:3166",
+      "code" : "DK",
+      "display" : "Denmark"
+    }]
+  }],
+  "compose" : {
+    "include" : [{
+      "filter" : [{
+        "property" : "concept",
+        "op" : "is-not-a",
+        "value" : "O"
+      }]
+    },
+    {
+      "valueSet" : ["http://hl7.dk/fhir/core/ValueSet/dk-core-RelatedPersonRelationshipTypes"]
+    }]
+  }
+}

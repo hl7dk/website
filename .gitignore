@@ -1,3 +1,8 @@
 *.DS_Store
 fhir/ig-build-zips
 full-ig.zip
+
+# FHIR IG build artifacts (any version folder)
+fhir/core/*/expansions.json
+fhir/core/*/expansions.xml
+fhir/core/*/qa-tx.html

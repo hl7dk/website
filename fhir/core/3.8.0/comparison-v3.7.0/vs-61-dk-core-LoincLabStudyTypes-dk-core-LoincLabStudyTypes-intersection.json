@@ -1,0 +1,41 @@
+{
+  "resourceType" : "ValueSet",
+  "id" : "b816dd42-8cea-41f3-8227-84b38901f483-180",
+  "url" : "http://hl7.org/fhir/comparison/ValueSet/b816dd42-8cea-41f3-8227-84b38901f483-180",
+  "name" : "IntersectionLoincLabStudyTypesAndLoincLabStudyTypes",
+  "title" : "Intersection of DK Core Laboratory study types And DK Core Laboratory study types",
+  "status" : "active",
+  "date" : "2026-12-09T19:40:25+01:00",
+  "jurisdiction" : [{
+    "coding" : [{
+      "system" : "urn:iso:std:iso:3166",
+      "code" : "DK",
+      "display" : "Denmark"
+    }]
+  }],
+  "compose" : {
+    "include" : [{
+      "concept" : [{
+        "code" : "18717-9"
+      },
+      {
+        "code" : "18719-5"
+      },
+      {
+        "code" : "18722-9"
+      },
+      {
+        "code" : "18723-7"
+      },
+      {
+        "code" : "18725-2"
+      },
+      {
+        "code" : "18728-6"
+      },
+      {
+        "code" : "26436-6"
+      }]
+    }]
+  }
+}

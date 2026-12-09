@@ -1,0 +1,29 @@
+{
+  "resourceType" : "ValueSet",
+  "id" : "e10dae71-4576-4ba3-8a7f-332daa2b384d-66",
+  "url" : "http://hl7.org/fhir/comparison/ValueSet/e10dae71-4576-4ba3-8a7f-332daa2b384d-66",
+  "name" : "IntersectionImmunizationOriginCodesAndImmunizationOriginCodes",
+  "title" : "Intersection of Immunization Origin Codes And Immunization Origin Codes",
+  "status" : "draft",
+  "date" : "2026-12-09T19:51:33+01:00",
+  "compose" : {
+    "include" : [{
+      "concept" : [{
+        "code" : "provider",
+        "display" : "Other Provider"
+      },
+      {
+        "code" : "record",
+        "display" : "Written Record"
+      },
+      {
+        "code" : "recall",
+        "display" : "Parent/Guardian/Patient Recall"
+      },
+      {
+        "code" : "school",
+        "display" : "School Record"
+      }]
+    }]
+  }
+}

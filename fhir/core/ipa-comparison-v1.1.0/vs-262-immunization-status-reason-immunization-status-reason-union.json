@@ -1,0 +1,32 @@
+{
+  "resourceType" : "ValueSet",
+  "id" : "e10dae71-4576-4ba3-8a7f-332daa2b384d-59",
+  "url" : "http://hl7.org/fhir/comparison/ValueSet/e10dae71-4576-4ba3-8a7f-332daa2b384d-59",
+  "name" : "UnionImmunizationStatusReasonCodesAndImmunizationStatusReasonCodes",
+  "title" : "Union of Immunization Status Reason Codes And Immunization Status Reason Codes",
+  "status" : "draft",
+  "date" : "2026-12-09T19:51:33+01:00",
+  "compose" : {
+    "include" : [{
+      "concept" : [{
+        "code" : "IMMUNE"
+      },
+      {
+        "code" : "MEDPREC"
+      },
+      {
+        "code" : "OSTOCK"
+      },
+      {
+        "code" : "PATOBJ"
+      }]
+    },
+    {
+      "filter" : [{
+        "property" : "concept",
+        "op" : "is-a",
+        "value" : "310376006"
+      }]
+    }]
+  }
+}

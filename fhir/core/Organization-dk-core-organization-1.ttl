@@ -1,6 +1,5 @@
 @prefix fhir: <http://hl7.org/fhir/> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
-@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
@@ -8,24 +7,28 @@
 
 <http://hl7.dk/fhir/core/Organization/dk-core-organization-1> a fhir:Organization ;
   fhir:nodeRole fhir:treeRoot ;
-  fhir:id [ fhir:v "dk-core-organization-1"] ; # 
-  fhir:meta [
-     fhir:profile ( [
-       fhir:v "http://hl7.dk/fhir/core/StructureDefinition/dk-core-organization"^^xsd:anyURI ;
-       fhir:l <http://hl7.dk/fhir/core/StructureDefinition/dk-core-organization>
-     ] )
-  ] ; # 
-  fhir:text [
-     fhir:status [ fhir:v "generated" ] ;
-     fhir:div [ fhir:v "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: Organization dk-core-organization-1</b></p><a name=\"dk-core-organization-1\"> </a><a name=\"hcdk-core-organization-1\"> </a><div style=\"display: inline-block; background-color: #d9e0e7; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-dk-core-organization.html\">Danish Core Organization Profile</a></p></div><p><b>identifier</b>: <a href=\"NamingSystem-cvr.html\" title=\"Det Centrale Virksomhedsregister (CVR) er statens stamregister for virksomhedsoplysninger.\">DK Central Business Register (CVR)</a>/64942212</p></div>"^^rdf:XMLLiteral ]
-  ] ; # 
-  fhir:identifier ( [
-     fhir:system [
-       fhir:v "http://cvr.dk"^^xsd:anyURI ;
-       fhir:l <http://cvr.dk>
-     ] ;
-     fhir:value [ fhir:v "64942212" ]
-  ] ) . # 
+  fhir:Resource.id [ fhir:value "dk-core-organization-1"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "http://hl7.dk/fhir/core/StructureDefinition/dk-core-organization" ;
+       fhir:index 0 ;
+       fhir:link <http://hl7.dk/fhir/core/StructureDefinition/dk-core-organization>
+     ]
+  ] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: Organization dk-core-organization-1</b></p><a name=\"dk-core-organization-1\"> </a><a name=\"hcdk-core-organization-1\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-dk-core-organization.html\">Danish Core Organization Profile</a></p></div><p style=\"border: 1px #661aff solid; background-color: #e6e6ff; padding: 10px;\">Unnamed Organization (http://cvr.dk#DkCentralBusinessRegisterCvr#64942212)</p><hr/></div>"
+  ] ;
+  fhir:Organization.identifier [
+     fhir:index 0 ;
+     fhir:Identifier.system [ fhir:value "http://cvr.dk" ] ;
+     fhir:Identifier.value [ fhir:value "64942212" ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<http://hl7.dk/fhir/core/Organization/dk-core-organization-1.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
 
 # -------------------------------------------------------------------------------------
 

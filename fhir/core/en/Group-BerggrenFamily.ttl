@@ -1,0 +1,112 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<http://hl7.dk/fhir/core/Group/BerggrenFamily> a fhir:Group ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "BerggrenFamily"] ;
+  fhir:Resource.language [ fhir:value "en"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "extensions" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\">\n  <table class=\"narrative-table\">\n    <tbody>\n<tr>\n\n\n<th colspan=\"2\" scope=\"row\" class=\"row-header\"><a name=\"metadata\"> </a>Metadata</th>\n\n\n</tr>\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n<tr>\n\n\n<th scope=\"row\" class=\"row-header\">Type</th>\n\n\n\n<td class=\"content-container\">Person</td>\n\n\n</tr>\n\n\n<tr>\n\n\n<th scope=\"row\" class=\"row-header\">Actual</th>\n\n\n\n<td class=\"content-container\">true</td>\n\n\n</tr>\n\n\n\n\n\n<tr>\n\n\n<th scope=\"row\" class=\"row-header\">Quantity</th>\n\n\n\n<td class=\"content-container\">12</td>\n\n\n</tr>\n\n\n\n\n<tr>\n  <th colspan=\"2\" scope=\"row\" class=\"row-header\">Generated using version 0.5.6 of the sample-content-ig Liquid templates</th>\n</tr>\n\n    </tbody>\n  </table>\n</div>"
+  ] ;
+  fhir:Group.type [ fhir:value "person"] ;
+  fhir:Group.actual [ fhir:value "true"^^xsd:boolean] ;
+  fhir:Group.name [ fhir:value "Berggren familien"] ;
+  fhir:Group.quantity [ fhir:value "12"^^xsd:nonNegativeInteger] ;
+  fhir:Group.member [
+     fhir:index -1 ;
+     fhir:Group.member.entity [
+       fhir:link <http://hl7.dk/fhir/core/Patient/Aage> ;
+       fhir:Reference.reference [ fhir:value "Patient/Aage" ] ;
+       fhir:Reference.display [ fhir:value "Åge Test Berggren (bedstefar/oldefar)" ]
+     ]
+  ], [
+     fhir:index -1 ;
+     fhir:Group.member.entity [
+       fhir:link <http://hl7.dk/fhir/core/Patient/NancyAnn> ;
+       fhir:Reference.reference [ fhir:value "Patient/NancyAnn" ] ;
+       fhir:Reference.display [ fhir:value "Nancy Ann Test Berggren (bedstemor)" ]
+     ]
+  ], [
+     fhir:index -1 ;
+     fhir:Group.member.entity [
+       fhir:link <http://hl7.dk/fhir/core/Patient/Bruno> ;
+       fhir:Reference.reference [ fhir:value "Patient/Bruno" ] ;
+       fhir:Reference.display [ fhir:value "Bruno Test Elmer (Nancys bror)" ]
+     ]
+  ], [
+     fhir:index -1 ;
+     fhir:Group.member.entity [
+       fhir:link <http://hl7.dk/fhir/core/Patient/MaxBerggren> ;
+       fhir:Reference.reference [ fhir:value "Patient/MaxBerggren" ] ;
+       fhir:Reference.display [ fhir:value "Max Test Berggren (Nancys søn)" ]
+     ]
+  ], [
+     fhir:index -1 ;
+     fhir:Group.member.entity [
+       fhir:link <http://hl7.dk/fhir/core/Patient/RuddiBerggren> ;
+       fhir:Reference.reference [ fhir:value "Patient/RuddiBerggren" ] ;
+       fhir:Reference.display [ fhir:value "Ruddi Test Berggren (Nancys søn)" ]
+     ]
+  ], [
+     fhir:index -1 ;
+     fhir:Group.member.entity [
+       fhir:link <http://hl7.dk/fhir/core/Patient/KirstenBerggren> ;
+       fhir:Reference.reference [ fhir:value "Patient/KirstenBerggren" ] ;
+       fhir:Reference.display [ fhir:value "Kirsten Test Berggren (Nancys datter)" ]
+     ]
+  ], [
+     fhir:index -1 ;
+     fhir:Group.member.entity [
+       fhir:link <http://hl7.dk/fhir/core/Patient/BritaBerggren> ;
+       fhir:Reference.reference [ fhir:value "Patient/BritaBerggren" ] ;
+       fhir:Reference.display [ fhir:value "Brita Test Berggren (Nancys datter)" ]
+     ]
+  ], [
+     fhir:index -1 ;
+     fhir:Group.member.entity [
+       fhir:link <http://hl7.dk/fhir/core/Patient/PiaBerggren> ;
+       fhir:Reference.reference [ fhir:value "Patient/PiaBerggren" ] ;
+       fhir:Reference.display [ fhir:value "Pia Test Berggren (Kirstens datter)" ]
+     ]
+  ], [
+     fhir:index -1 ;
+     fhir:Group.member.entity [
+       fhir:link <http://hl7.dk/fhir/core/Patient/GitteNancy> ;
+       fhir:Reference.reference [ fhir:value "Patient/GitteNancy" ] ;
+       fhir:Reference.display [ fhir:value "Gitte Nancy Test Berggren (Kirstens datter)" ]
+     ]
+  ], [
+     fhir:index -1 ;
+     fhir:Group.member.entity [
+       fhir:link <http://hl7.dk/fhir/core/Patient/LarsBerggren> ;
+       fhir:Reference.reference [ fhir:value "Patient/LarsBerggren" ] ;
+       fhir:Reference.display [ fhir:value "Lars Test Berggren (Kirstens søn)" ]
+     ]
+  ], [
+     fhir:index -1 ;
+     fhir:Group.member.entity [
+       fhir:link <http://hl7.dk/fhir/core/Patient/RikkeBerggren> ;
+       fhir:Reference.reference [ fhir:value "Patient/RikkeBerggren" ] ;
+       fhir:Reference.display [ fhir:value "Rikke Test Berggren (Kirstens datter)" ]
+     ]
+  ], [
+     fhir:index -1 ;
+     fhir:Group.member.entity [
+       fhir:link <http://hl7.dk/fhir/core/Patient/AyaBerggren> ;
+       fhir:Reference.reference [ fhir:value "Patient/AyaBerggren" ] ;
+       fhir:Reference.display [ fhir:value "Aya Test Berggren (Kirstens datter)" ]
+     ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<http://hl7.dk/fhir/core/Group/BerggrenFamily.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

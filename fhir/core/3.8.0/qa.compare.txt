@@ -1,0 +1,1455 @@
+DKCore : Validation Results
+=========================================
+
+err = 4, warn = 184, info = 176, broken links = 3
+$--
+Generated $--. FHIR version $-- for hl7.fhir.dk.core#$-- (canonical = http://hl7.dk/fhir/core)
+ Build Errors : 3 / 1 / 0
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Bundle-ContinuaBundleWithDevice : 0 / 3 / 58
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Bundle-ElsesTOBS : 0 / 3 / 33
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Bundle-MaxTOKS : 0 / 7 / 36
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/CarePlan-ChildhoodVaccinationProgramme : 0 / 0 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/CarePlan-SeasonalVaccinationProgramme65Plus : 0 / 0 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/CodeSystem-DkCoreProfessionGroupCodes : 0 / 2 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/CodeSystem-address-type-dk-supplement : 0 / 4 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/CodeSystem-address-use-dk-supplement : 0 / 4 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/CodeSystem-administrative-gender-supplement : 0 / 4 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/CodeSystem-care-team-status-dk-supplement : 0 / 4 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/CodeSystem-consent-state-codes-dk-supplement : 0 / 4 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/CodeSystem-days-of-week-dk-supplement : 0 / 4 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/CodeSystem-dk-core-d-ecpr-codes : 0 / 2 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/CodeSystem-dk-core-municipality-codes : 0 / 2 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/CodeSystem-dk-core-municipality-codes-greenland : 0 / 2 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/CodeSystem-dk-marital-status : 0 / 2 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/CodeSystem-dk-relatedperson-relationshipcodes : 0 / 1 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/CodeSystem-episode-of-care-status-dk-supplement : 0 / 4 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/CodeSystem-publication-status-dk-supplement : 0 / 4 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/CodeSystem-request-status-dk-supplement : 0 / 4 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/CodeSystem-role-code-dk-supplement : 0 / 4 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/CodeSystem-v2-0131-supplement : 0 / 4 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Condition-ConditionPressureUlcer : 0 / 1 / 2
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Condition-ElseGraviditet : 0 / 0 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Condition-ElseHypertension : 0 / 0 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Condition-ElseSalmonellaArthritis : 1 / 2 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Condition-JohnDiabetes : 1 / 0 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Condition-JohnFracture : 0 / 0 / 3
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Condition-JohnMelanoma : 0 / 0 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Condition-JohnPacemaker : 0 / 0 / 2
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Device-BPMonitor.C4F312FFFE53F2C9 : 0 / 3 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Device-Telma.FEEDDADADEADBEEF : 0 / 0 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Device-WeightScale.606405FFFECFC604 : 0 / 2 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/DiagnosticReport-ElseHomeNursingMeasurements : 0 / 0 / 3
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/DiagnosticReport-ElseLaboratoryReport : 0 / 0 / 4
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/DocumentReference-94e65db8-2f0c-4a2c-a7c9-06a160d59a12 : 0 / 4 / 13
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/DocumentReference-94e65db8-2f0c-4a2c-a7c9-06a160d59a13 : 0 / 4 / 12
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Encounter-0c5e4905-5c2e-4254-8837-770c3724cd13 : 0 / 0 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Encounter-915a3cfb-2f3e-477b-8a9d-5d86c30e4929 : 0 / 0 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Endpoint-OrthopedicDepartmentEndpoint : 0 / 0 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Group-BerggrenFamily : 0 / 0 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Group-JensenFamily : 0 / 0 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Group-LauridsenFamily : 0 / 0 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Group-LevendefodtTwins2016 : 0 / 0 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Group-LevendefodtTwins2024 : 0 / 0 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Group-MosebryggerssenFamily : 0 / 0 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Immunization-ChildImmunizationDiTeKiPolHib1 : 0 / 1 / 2
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Immunization-ChildImmunizationDiTeKiPolHib2 : 0 / 1 / 2
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Immunization-ChildImmunizationPneumococcal1 : 0 / 1 / 2
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Immunization-ChildImmunizationPneumococcal2 : 0 / 1 / 2
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Immunization-JohnImmunizationCitizenReported : 0 / 1 / 2
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Immunization-JohnImmunizationInfluvac : 0 / 1 / 2
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Immunization-JohnImmunizationNegativeConsent : 0 / 1 / 2
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/ImplementationGuide-hl7.fhir.dk.core : 0 / 0 / 2
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Location-ambulance : 0 / 0 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Location-neuroradiologyUnit : 0 / 0 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/NamingSystem-cpr : 0 / 0 / 2
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/NamingSystem-cvr : 0 / 0 / 2
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/NamingSystem-sor : 0 / 0 / 2
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Observation-CoincidentTimeStamp.0222 : 0 / 0 / 4
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Observation-ElseBloodPressure : 0 / 0 / 5
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Observation-ElseBodyTemperature : 0 / 0 / 3
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Observation-ElseConsciousness : 0 / 0 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Observation-ElseHeartRate : 0 / 0 / 3
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Observation-ElseINR : 0 / 0 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Observation-ElseKalium : 0 / 0 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Observation-ElseNatrium : 0 / 0 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Observation-ElsePainVRS : 0 / 1 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Observation-ElseRespirationRate : 0 / 0 / 3
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Observation-ElseUrinStix : 0 / 0 / 2
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Observation-ElsesTOBSscore : 0 / 1 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Observation-HeartRate.Poul.1974654 : 0 / 0 / 17
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Observation-MaxBloodPressure : 0 / 0 / 5
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Observation-MaxBodyTemperature : 0 / 0 / 3
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Observation-MaxConsciousness : 0 / 1 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Observation-MaxGlasgowComaScale : 0 / 5 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Observation-MaxHeartRate : 0 / 0 / 3
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Observation-MaxRespirationRate : 0 / 0 / 3
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Observation-MaxSaturation : 0 / 1 / 3
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Observation-MaxVitalSignsPanel : 0 / 0 / 2
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Observation-ObservationOxySatBasicObservationOrg : 0 / 0 / 4
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Observation-ObservationOxySatObservation : 0 / 0 / 6
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Observation-ObservationRespiratoryBasicObservation : 0 / 0 / 2
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Observation-Weight.Poul.230221 : 0 / 0 / 18
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Organization-154b8c96-a061-45bf-9ce4-1947c7c3c283 : 0 / 2 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Organization-19f9ee18-7677-4caf-88fe-8f6df2f2906e : 0 / 1 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Organization-8510eec9-180b-4e9c-95b6-02fad9f853d3 : 0 / 1 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Organization-8fa7df76-bec2-4fe2-9a44-750030a0eda0 : 0 / 1 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Organization-CenterForDiabetes : 0 / 1 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Organization-CenterForDiabetesTeamDiabetes : 0 / 1 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Organization-CenterForDiabetesTeamHjerte : 0 / 1 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Organization-CenterForDiabetesTeamKvalitet : 0 / 1 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Organization-KliniskBiokemiHBY : 0 / 1 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Organization-LaegerneHasserisBymidte : 0 / 2 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Organization-b08997bb-4476-4dd0-84dd-2e297f809364 : 0 / 2 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Organization-dk-core-organization-1 : 0 / 0 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Parameters-expParam : 0 / 0 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Patient-283 : 0 / 1 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Patient-37628912-7816-47a3-acd8-396b610be142 : 0 / 0 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Patient-Aage : 0 / 0 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Patient-AliJensen : 0 / 0 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Patient-AndersJensen : 0 / 0 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Patient-AyaBerggren : 0 / 0 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Patient-BoVestergaard : 0 / 0 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Patient-BritaBerggren : 0 / 0 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Patient-Bruno : 0 / 0 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Patient-CaesarOestergaard : 0 / 0 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Patient-ChildImmunizationPatient : 0 / 0 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Patient-Confidential : 0 / 0 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Patient-DrengLevendefodt2016 : 0 / 0 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Patient-DrengLevendefodt2024 : 0 / 0 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Patient-EK : 0 / 0 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Patient-Einer : 0 / 0 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Patient-EllenLouise : 0 / 0 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Patient-ElseLauridsen : 0 / 0 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Patient-GitteNancy : 0 / 0 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Patient-JulianeJoergensen : 0 / 0 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Patient-KajaHansen : 0 / 0 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Patient-KirstenBerggren : 0 / 0 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Patient-KnutOdvar : 0 / 0 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Patient-LarsBerggren : 0 / 0 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Patient-Lonni : 0 / 0 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Patient-Magnus : 0 / 0 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Patient-Max : 0 / 0 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Patient-MaxBerggren : 0 / 0 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Patient-MayJune : 0 / 0 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Patient-MuhammedAbdul : 0 / 0 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Patient-NancyAnn : 0 / 0 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Patient-NielsVendelboe : 0 / 0 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Patient-OddHaugen : 0 / 0 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Patient-PiaBerggren : 0 / 0 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Patient-PigeLevendefodt2016 : 0 / 0 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Patient-PigeLevendefodt2024 : 0 / 0 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Patient-Poul : 0 / 0 / 5
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Patient-Rasmus : 0 / 0 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Patient-RikkeBerggren : 0 / 0 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Patient-RuddiBerggren : 0 / 0 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Patient-Schwendlund : 0 / 0 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Patient-SilleJune : 0 / 0 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Patient-Sverre : 0 / 0 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Patient-Torre : 0 / 0 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Patient-else : 0 / 0 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Patient-john : 0 / 1 / 2
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Patient-ukendt : 0 / 1 / 3
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Patient-ukendt-D-eCPR : 0 / 1 / 2
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Patient-ukendt-X-eCPR : 0 / 1 / 2
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Practitioner-42cb9200-f421-4d08-8391-7d51a2503cb4 : 0 / 0 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Practitioner-AbrahamLaege : 0 / 2 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Practitioner-HanneSocialraadgiver : 0 / 0 / 2
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/Practitioner-SidselSygeplejerske : 0 / 1 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/PractitionerRole-AbrahamPractitionerRole : 0 / 0 / 2
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/PractitionerRole-PlaceholderPractitionerRole : 0 / 0 / 2
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/RelatedPerson-AageRelatedToNancy : 0 / 0 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/RelatedPerson-AndersRelatedToAli : 0 / 0 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/RelatedPerson-BrunoRelatedToNancy : 0 / 0 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/RelatedPerson-Child : 0 / 0 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/RelatedPerson-EinerRelatedToEK : 0 / 0 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/RelatedPerson-EinerRelatedToEllen : 0 / 0 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/RelatedPerson-EinerRelatedToElse : 0 / 0 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/RelatedPerson-EinerRelatedToMagnus : 0 / 0 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/RelatedPerson-EinerRelatedToRasmus : 0 / 0 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/RelatedPerson-KirstenRelatedToAya : 0 / 0 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/RelatedPerson-KirstenRelatedToGitte : 0 / 0 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/RelatedPerson-KirstenRelatedToLars : 0 / 0 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/RelatedPerson-KirstenRelatedToPia : 0 / 0 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/RelatedPerson-KirstenRelatedToRikke : 0 / 0 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/RelatedPerson-LonniRelatedToEK : 0 / 0 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/RelatedPerson-LonniRelatedToEiner : 0 / 0 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/RelatedPerson-LonniRelatedToEllen : 0 / 0 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/RelatedPerson-LonniRelatedToElse : 0 / 0 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/RelatedPerson-LonniRelatedToMagnus : 0 / 0 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/RelatedPerson-LonniRelatedToRasmus : 0 / 0 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/RelatedPerson-MayJuneGuardianOfSverre : 0 / 0 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/RelatedPerson-MayJuneGuardianOfTorre : 0 / 0 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/RelatedPerson-MayJuneRelatedToKnut : 0 / 0 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/RelatedPerson-MayJuneRelatedToOdd : 0 / 0 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/RelatedPerson-MayJuneRelatedToSchwendlund : 0 / 0 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/RelatedPerson-MayJuneRelatedToSille : 0 / 0 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/RelatedPerson-MayJuneRelatedToSverre : 0 / 0 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/RelatedPerson-MayJuneRelatedToTorre : 0 / 0 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/RelatedPerson-NancyGuardianOfAage : 0 / 0 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/RelatedPerson-NancyGuardianOfBrita : 0 / 0 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/RelatedPerson-NancyRelatedToBrita : 0 / 0 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/RelatedPerson-NancyRelatedToGitte : 0 / 0 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/RelatedPerson-NancyRelatedToKirsten : 0 / 0 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/RelatedPerson-NancyRelatedToMax : 0 / 0 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/RelatedPerson-NancyRelatedToRuddi : 0 / 0 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/RelatedPerson-RuddiGuardianOfRikke : 0 / 0 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/RelatedPerson-SchwendlundRelatedToKnut : 0 / 0 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/RelatedPerson-SchwendlundRelatedToOdd : 0 / 0 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/RelatedPerson-SchwendlundRelatedToSille : 0 / 0 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/RelatedPerson-SchwendlundRelatedToSverre : 0 / 0 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/RelatedPerson-SchwendlundRelatedToTorre : 0 / 0 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/RelatedPerson-TwoRelations : 0 / 0 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/ServiceRequest-HenvisningFraLageTilSygehus : 0 / 0 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/ServiceRequest-JohnsServiceRequest : 1 / 0 / 2
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/ServiceRequest-MaxServiceRequest : 0 / 0 / 2
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/StructureDefinition-ConditionLastAssertedDate : 0 / 0 / 2
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/StructureDefinition-NotFollowedAnymore : 0 / 1 / 2
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/StructureDefinition-dk-core-RegionalSubDivisionCodes : 0 / 0 / 2
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/StructureDefinition-dk-core-authorization-identifier : 0 / 0 / 2
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/StructureDefinition-dk-core-basic-observation : 0 / 0 / 3
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/StructureDefinition-dk-core-care-provider : 0 / 0 / 2
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/StructureDefinition-dk-core-condition : 0 / 2 / 2
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/StructureDefinition-dk-core-cpr-identifier : 0 / 0 / 2
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/StructureDefinition-dk-core-cvr-identifier : 0 / 0 / 2
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/StructureDefinition-dk-core-d-ecpr-identifier : 0 / 0 / 2
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/StructureDefinition-dk-core-diagnostic-report : 0 / 0 / 2
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/StructureDefinition-dk-core-encounter : 0 / 1 / 2
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/StructureDefinition-dk-core-endpoint : 0 / 0 / 2
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/StructureDefinition-dk-core-gln-identifier : 0 / 0 / 2
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/StructureDefinition-dk-core-immunization : 0 / 0 / 2
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/StructureDefinition-dk-core-kombit-org-identifier : 0 / 0 / 2
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/StructureDefinition-dk-core-location : 0 / 1 / 2
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/StructureDefinition-dk-core-minimaldocumentreference : 0 / 0 / 2
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/StructureDefinition-dk-core-municipalityCodes : 0 / 0 / 2
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/StructureDefinition-dk-core-observation : 0 / 0 / 2
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/StructureDefinition-dk-core-organization : 0 / 0 / 2
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/StructureDefinition-dk-core-patient : 0 / 2 / 2
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/StructureDefinition-dk-core-person-servicerequest : 0 / 0 / 2
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/StructureDefinition-dk-core-planned-end-date : 0 / 0 / 2
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/StructureDefinition-dk-core-planned-start-date : 0 / 0 / 2
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/StructureDefinition-dk-core-practitioner : 0 / 0 / 2
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/StructureDefinition-dk-core-practitioner-role : 0 / 0 / 2
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/StructureDefinition-dk-core-producent-id : 0 / 0 / 2
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/StructureDefinition-dk-core-related-person : 0 / 0 / 2
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/StructureDefinition-dk-core-sor-identifier : 0 / 0 / 2
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/StructureDefinition-dk-core-x-ecpr-identifier : 0 / 0 / 2
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/StructureDefinition-ipa-dk-core-condition : 0 / 2 / 2
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/StructureDefinition-ipa-dk-core-observation : 0 / 0 / 2
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/StructureDefinition-ipa-dk-core-patient : 0 / 1 / 3
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/StructureDefinition-ipa-dk-core-practitioner : 0 / 1 / 2
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/StructureDefinition-ipa-dk-core-practitionerrole : 0 / 1 / 2
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/ValueSet-DkCoreDeCPRValueSet : 0 / 1 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/ValueSet-DkCoreProfessionGroupValueSet : 0 / 1 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/ValueSet-dk-core-IEEEBasicObservation : 0 / 1 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/ValueSet-dk-core-LoincBasicObservation : 0 / 1 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/ValueSet-dk-core-LoincDiagnosticDocumentTypes : 0 / 1 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/ValueSet-dk-core-LoincLabStudyTypes : 0 / 1 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/ValueSet-dk-core-MunicipalityCodes : 0 / 1 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/ValueSet-dk-core-NPUBasicObservation : 0 / 1 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/ValueSet-dk-core-RegionalSubDivisionCodes : 1 / 1 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/ValueSet-dk-core-RelatedPersonRelationshipTypes : 0 / 1 / 2
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/ValueSet-dk-core-SCTBasicObservation : 0 / 1 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/ValueSet-dk-core-SCTLaboratorySpecialities : 0 / 1 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/ValueSet-dk-core-TechniquesSCTCodes : 0 / 1 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/ValueSet-dk-core-UCUM-BasicUnits : 0 / 1 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/ValueSet-dk-core-address-type : 0 / 1 / 2
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/ValueSet-dk-core-address-use : 0 / 1 / 2
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/ValueSet-dk-core-administrative-gender : 0 / 1 / 2
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/ValueSet-dk-core-care-team-status : 0 / 1 / 2
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/ValueSet-dk-core-consent-state-codes : 0 / 1 / 2
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/ValueSet-dk-core-days-of-week : 0 / 1 / 2
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/ValueSet-dk-core-diagnosis-codes : 0 / 3 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/ValueSet-dk-core-document-event-codes : 0 / 1 / 2
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/ValueSet-dk-core-encounter-priority : 0 / 1 / 2
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/ValueSet-dk-core-episode-of-care-status : 0 / 1 / 2
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/ValueSet-dk-core-icpc2-codes : 0 / 1 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/ValueSet-dk-core-practice-setting-code : 0 / 2 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/ValueSet-dk-core-practice-setting-exclude-lab-code : 0 / 1 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/ValueSet-dk-core-priority-codes : 0 / 2 / 3
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/ValueSet-dk-core-publication-status : 0 / 1 / 2
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/ValueSet-dk-core-request-status : 0 / 1 / 2
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/ValueSet-dk-core-servicerequest-codes : 0 / 2 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/ValueSet-dk-core-sks-observation-codes : 0 / 1 / 6
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/ValueSet-dk-core-vaccine-atc-codes : 0 / 1 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/ValueSet-dk-marital-status : 0 / 1 / 1
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/ValueSet-extended-patient-contactrelationship : 0 / 1 / 2
+ /Users/jkiddo/work/temp/ig-builds/hl7.fhir.dk.core#3.8.0/fsh-generated/resources/ValueSet-sor-organization-type : 0 / 9 / 1
+</table>
+
+== n/a ==
+ERROR: en/downloads.html#/html/body/div/div/div/div/div/ul/li/a at Line 198, column 8: The link 'examples.xml.zip' for "XML" cannot be resolved
+ERROR: en/downloads.html#/html/body/div/div/div/div/div/ul/li/a at Line 199, column 8: The link 'examples.json.zip' for "JSON" cannot be resolved
+ERROR: en/downloads.html#/html/body/div/div/div/div/div/ul/li/a at Line 207, column 8: The link 'package.tgz' for "Downloadable Copy" cannot be resolved
+WARNING: 5: The HTML fragment 'expansion-params.xhtml' is not included anywhere in the produced implementation guide
+
+
+== fsh-generated/resources/Bundle-ContinuaBundleWithDevice.json ==
+INFORMATION: Bundle/ContinuaBundleWithDevice: Bundle.entry[0].resource/*Patient/Poul*/.name[0]: This element does not match any known slice defined in the profile http://hl7.dk/fhir/core/StructureDefinition/dk-core-patient|3.8.0 (this may not be a problem, but you should check that it's not intended to match a slice)
+WARNING: Bundle/ContinuaBundleWithDevice: Bundle.entry[2].resource/*Device/BPMonitor.C4F312FFFE53F2C9*/.manufacturer: value should not start or finish with whitespace 'A&D Medical '
+WARNING: Bundle/ContinuaBundleWithDevice: Bundle.entry[2].resource/*Device/BPMonitor.C4F312FFFE53F2C9*/.modelNumber: value should not start or finish with whitespace 'UA-651BLE '
+WARNING: Bundle/ContinuaBundleWithDevice: Bundle.entry[2].resource/*Device/BPMonitor.C4F312FFFE53F2C9*/.version[3].value: value should not start or finish with whitespace 'BLP009_02_005 '
+INFORMATION: Bundle/ContinuaBundleWithDevice: Bundle.entry[3].resource/*Observation/BatteryLevel.0944*/.category[0]: None of the codings provided are in the value set 'Observation Category Codes' (http://hl7.org/fhir/ValueSet/observation-category|4.0.1), and a coding is recommended to come from this value set (codes = http://hl7.org/fhir/uv/phd/CodeSystem/PhdObservationCategories#phd)
+INFORMATION: Bundle/ContinuaBundleWithDevice: Bundle.entry[5].resource/*Observation/BloodPressure.Poul.643992*/.category[1]: This element does not match any known slice defined in the profile http://hl7.org/fhir/StructureDefinition/bp|4.0.1 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: Bundle/ContinuaBundleWithDevice: Bundle.entry[5].resource/*Observation/BloodPressure.Poul.643992*/.component[2]: This element does not match any known slice defined in the profile http://hl7.org/fhir/StructureDefinition/bp|4.0.1 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: Bundle/ContinuaBundleWithDevice: Bundle.entry[5].resource/*Observation/BloodPressure.Poul.643992*/.category[1]: None of the codings provided are in the value set 'Observation Category Codes' (http://hl7.org/fhir/ValueSet/observation-category|4.0.1), and a coding is recommended to come from this value set (codes = http://hl7.org/fhir/uv/phd/CodeSystem/PhdObservationCategories#phd)
+INFORMATION: Bundle/ContinuaBundleWithDevice: Bundle.entry[5].resource/*Observation/BloodPressure.Poul.643992*/.code: This CodeableConcept has the codes urn:iso:std:iso:11073:10101#150020 and http://loinc.org#85354-9, but the ConceptMap http://loinc.org/cm/mdc maps urn:iso:std:iso:11073:10101#150020 to 76533-9. Check that these codes belong together
+INFORMATION: Bundle/ContinuaBundleWithDevice: Bundle.entry[5].resource/*Observation/BloodPressure.Poul.643992*/.component[0].code: This CodeableConcept has the codes urn:iso:std:iso:11073:10101#150021 and http://loinc.org#8480-6, but the ConceptMap http://loinc.org/cm/mdc maps urn:iso:std:iso:11073:10101#150021 to 76534-7. Check that these codes belong together
+INFORMATION: Bundle/ContinuaBundleWithDevice: Bundle.entry[5].resource/*Observation/BloodPressure.Poul.643992*/.component[0].code.coding[1]: This element does not match any known slice defined in the profile http://hl7.org/fhir/StructureDefinition/bp|4.0.1 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: Bundle/ContinuaBundleWithDevice: Bundle.entry[5].resource/*Observation/BloodPressure.Poul.643992*/.component[1].code: This CodeableConcept has the codes urn:iso:std:iso:11073:10101#150022 and http://loinc.org#8462-4, but the ConceptMap http://loinc.org/cm/mdc maps urn:iso:std:iso:11073:10101#150022 to 76535-4. Check that these codes belong together
+INFORMATION: Bundle/ContinuaBundleWithDevice: Bundle.entry[5].resource/*Observation/BloodPressure.Poul.643992*/.component[1].code.coding[1]: This element does not match any known slice defined in the profile http://hl7.org/fhir/StructureDefinition/bp|4.0.1 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: Bundle/ContinuaBundleWithDevice: Bundle.entry[5].resource/*Observation/BloodPressure.Poul.643992*/.code.coding[2]: Reference to experimental CodeSystem urn:oid:1.2.208.176.2.4|2026-03-16
+INFORMATION: Bundle/ContinuaBundleWithDevice: Bundle.entry[5].resource/*Observation/BloodPressure.Poul.643992*/.identifier[0]: This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/phd/StructureDefinition/PhdCompoundNumericObservation|2.0.1 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: Bundle/ContinuaBundleWithDevice: Bundle.entry[5].resource/*Observation/BloodPressure.Poul.643992*/.category[0]: This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/phd/StructureDefinition/PhdCompoundNumericObservation|2.0.1 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: Bundle/ContinuaBundleWithDevice: Bundle.entry[5].resource/*Observation/BloodPressure.Poul.643992*/.component[0].code.coding[0]: This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/phd/StructureDefinition/PhdCompoundNumericObservation|2.0.1 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: Bundle/ContinuaBundleWithDevice: Bundle.entry[5].resource/*Observation/BloodPressure.Poul.643992*/.component[1].code.coding[0]: This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/phd/StructureDefinition/PhdCompoundNumericObservation|2.0.1 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: Bundle/ContinuaBundleWithDevice: Bundle.entry[5].resource/*Observation/BloodPressure.Poul.643992*/.category[1]: This element does not match any known slice defined in the profile http://hl7.org/fhir/StructureDefinition/vitalsigns|4.0.1 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: Bundle/ContinuaBundleWithDevice: Bundle.entry[6].resource/*Observation/HeartRate.Poul.1974654*/.category[1]: This element does not match any known slice defined in the profile http://hl7.org/fhir/StructureDefinition/heartrate|4.0.1 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: Bundle/ContinuaBundleWithDevice: Bundle.entry[6].resource/*Observation/HeartRate.Poul.1974654*/.category[1]: None of the codings provided are in the value set 'Observation Category Codes' (http://hl7.org/fhir/ValueSet/observation-category|4.0.1), and a coding is recommended to come from this value set (codes = http://hl7.org/fhir/uv/phd/CodeSystem/PhdObservationCategories#phd)
+INFORMATION: Bundle/ContinuaBundleWithDevice: Bundle.entry[6].resource/*Observation/HeartRate.Poul.1974654*/.code: This CodeableConcept has the codes urn:iso:std:iso:11073:10101#149546 and http://loinc.org#8867-4, but the ConceptMap http://loinc.org/cm/mdc maps urn:iso:std:iso:11073:10101#149546 to 76477-9. Check that these codes belong together
+INFORMATION: Bundle/ContinuaBundleWithDevice: Bundle.entry[6].resource/*Observation/HeartRate.Poul.1974654*/.identifier[0]: This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/phd/StructureDefinition/PhdNumericObservation|2.0.1 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: Bundle/ContinuaBundleWithDevice: Bundle.entry[6].resource/*Observation/HeartRate.Poul.1974654*/.category[0]: This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/phd/StructureDefinition/PhdNumericObservation|2.0.1 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: Bundle/ContinuaBundleWithDevice: Bundle.entry[6].resource/*Observation/HeartRate.Poul.1974654*/.category[1]: This element does not match any known slice defined in the profile http://hl7.org/fhir/StructureDefinition/vitalsigns|4.0.1 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: Bundle/ContinuaBundleWithDevice: Bundle.entry[7].resource/*Observation/BloodPressureStatus.Poul.133527*/.category[0]: None of the codings provided are in the value set 'Observation Category Codes' (http://hl7.org/fhir/ValueSet/observation-category|4.0.1), and a coding is recommended to come from this value set (codes = http://hl7.org/fhir/uv/phd/CodeSystem/PhdObservationCategories#phd)
+INFORMATION: Bundle/ContinuaBundleWithDevice: Bundle.entry[7].resource/*Observation/BloodPressureStatus.Poul.133527*/.component[0].code.coding[0]: This element does not match any known slice defined in the profile http://hl7.dk/fhir/core/StructureDefinition/dk-core-observation|3.8.0 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: Bundle/ContinuaBundleWithDevice: Bundle.entry[7].resource/*Observation/BloodPressureStatus.Poul.133527*/.identifier[0]: This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/phd/StructureDefinition/PhdBitsEnumerationObservation|2.0.1 (this may not be a problem, but you should check that it's not intended to match a slice)
+
+
+== fsh-generated/resources/Bundle-ElsesTOBS.json ==
+INFORMATION: Bundle/ElsesTOBS: Bundle.entry[0].resource/*Patient/else*/.maritalStatus.coding[0].display: There are no valid display names found for the code http://terminology.hl7.org/CodeSystem/v3-MaritalStatus#M for language(s) 'da'. The display is 'Married' which is a valid display for the default language
+INFORMATION: Bundle/ElsesTOBS: Bundle.entry[1].resource/*Observation/ElseConsciousness*/.method.coding[0].display: There are no valid display names found for the code http://snomed.info/sct#733985002 for language(s) 'da'. The display is 'Reported' which is a valid display for the default language
+WARNING: Bundle/ElsesTOBS: Bundle.entry[1].resource/*Observation/ElseConsciousness*/.method.coding[0]: There are no valid display names found for the code http://snomed.info/sct#733985002 for language(s) 'da'. The display is 'Reported' which is a valid display for the default language (for 'http://snomed.info/sct#733985002')
+INFORMATION: Bundle/ElsesTOBS: Bundle.entry[2].resource/*Observation/ElseBloodPressure*/.component[0].code.coding[1]: This element does not match any known slice defined in the profile http://hl7.org/fhir/StructureDefinition/bp|4.0.1 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: Bundle/ElsesTOBS: Bundle.entry[2].resource/*Observation/ElseBloodPressure*/.component[1].code.coding[1]: This element does not match any known slice defined in the profile http://hl7.org/fhir/StructureDefinition/bp|4.0.1 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: Bundle/ElsesTOBS: Bundle.entry[2].resource/*Observation/ElseBloodPressure*/.code.coding[1]: Reference to draft ValueSet http://hl7.dk/fhir/core/ValueSet/dk-core-SCTBasicObservation|3.8.0
+INFORMATION: Bundle/ElsesTOBS: Bundle.entry[3].resource/*Observation/ElseBodyTemperature*/.code.coding[1]: Reference to draft ValueSet http://hl7.dk/fhir/core/ValueSet/dk-core-SCTBasicObservation|3.8.0
+INFORMATION: Bundle/ElsesTOBS: Bundle.entry[4].resource/*Observation/ElseHeartRate*/.code.coding[1]: Reference to draft ValueSet http://hl7.dk/fhir/core/ValueSet/dk-core-SCTBasicObservation|3.8.0
+INFORMATION: Bundle/ElsesTOBS: Bundle.entry[5].resource/*Observation/ElseRespirationRate*/.code.coding[1]: Reference to draft ValueSet http://hl7.dk/fhir/core/ValueSet/dk-core-SCTBasicObservation|3.8.0
+WARNING: Bundle/ElsesTOBS: Bundle.entry[6].resource/*Observation/ElsesTOBSscore*/.code.coding[0].system: A definition for CodeSystem 'http://medcomfhir.dk/ig/terminology/CodeSystem/medcom-observation-codes' could not be found, so the code cannot be validated
+WARNING: Bundle/ElsesTOBS: Bundle.entry[7].resource/*Practitioner/SidselSygeplejerske*/.qualification[0].identifier[0].system: No definition could be found for URL value 'https://autregweb.sst.dk'
+
+
+== fsh-generated/resources/Bundle-MaxTOKS.json ==
+WARNING: Bundle/MaxTOKS: Bundle.entry[1].resource/*Observation/MaxConsciousness*/.code.coding[1].system: A definition for the code system 'http://loinc.org' could not be found, so this coding was not checked. The CodeableConcept is still valid: another coding is in the value set
+INFORMATION: Bundle/MaxTOKS: Bundle.entry[1].resource/*Observation/MaxConsciousness*/.method.coding[0].display: There are no valid display names found for the code http://snomed.info/sct#733985002 for language(s) 'da'. The display is 'Reported' which is a valid display for the default language
+WARNING: Bundle/MaxTOKS: Bundle.entry[1].resource/*Observation/MaxConsciousness*/.method.coding[0]: There are no valid display names found for the code http://snomed.info/sct#733985002 for language(s) 'da'. The display is 'Reported' which is a valid display for the default language (for 'http://snomed.info/sct#733985002')
+INFORMATION: Bundle/MaxTOKS: Bundle.entry[2].resource/*Observation/MaxBloodPressure*/.component[0].code.coding[1]: This element does not match any known slice defined in the profile http://hl7.org/fhir/StructureDefinition/bp|4.0.1 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: Bundle/MaxTOKS: Bundle.entry[2].resource/*Observation/MaxBloodPressure*/.component[1].code.coding[1]: This element does not match any known slice defined in the profile http://hl7.org/fhir/StructureDefinition/bp|4.0.1 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: Bundle/MaxTOKS: Bundle.entry[2].resource/*Observation/MaxBloodPressure*/.code.coding[1]: Reference to experimental CodeSystem urn:oid:1.2.208.176.2.4|2026-03-16
+INFORMATION: Bundle/MaxTOKS: Bundle.entry[3].resource/*Observation/MaxBodyTemperature*/.code.coding[1]: Reference to experimental CodeSystem urn:oid:1.2.208.176.2.4|2026-03-16
+INFORMATION: Bundle/MaxTOKS: Bundle.entry[4].resource/*Observation/MaxHeartRate*/.code.coding[1]: Reference to experimental CodeSystem urn:oid:1.2.208.176.2.4|2026-03-16
+INFORMATION: Bundle/MaxTOKS: Bundle.entry[5].resource/*Observation/MaxRespirationRate*/.code.coding[1]: Reference to draft ValueSet http://hl7.dk/fhir/core/ValueSet/dk-core-SCTBasicObservation|3.8.0
+WARNING: Bundle/MaxTOKS: Bundle.entry[6].resource/*Observation/MaxGlasgowComaScale*/.value.ofType(Quantity): UCUM Codes that contain human readable annotations like {score} can be misleading (e.g. they are ignored when comparing units). Best Practice is not to depend on annotations in the UCUM code, so this usage should be checked
+WARNING: Bundle/MaxTOKS: Bundle.entry[6].resource/*Observation/MaxGlasgowComaScale*/.referenceRange[0].high: UCUM Codes that contain human readable annotations like {score} can be misleading (e.g. they are ignored when comparing units). Best Practice is not to depend on annotations in the UCUM code, so this usage should be checked
+WARNING: Bundle/MaxTOKS: Bundle.entry[6].resource/*Observation/MaxGlasgowComaScale*/.referenceRange[1].low: UCUM Codes that contain human readable annotations like {score} can be misleading (e.g. they are ignored when comparing units). Best Practice is not to depend on annotations in the UCUM code, so this usage should be checked
+WARNING: Bundle/MaxTOKS: Bundle.entry[6].resource/*Observation/MaxGlasgowComaScale*/.referenceRange[1].high: UCUM Codes that contain human readable annotations like {score} can be misleading (e.g. they are ignored when comparing units). Best Practice is not to depend on annotations in the UCUM code, so this usage should be checked
+WARNING: Bundle/MaxTOKS: Bundle.entry[6].resource/*Observation/MaxGlasgowComaScale*/.referenceRange[2].low: UCUM Codes that contain human readable annotations like {score} can be misleading (e.g. they are ignored when comparing units). Best Practice is not to depend on annotations in the UCUM code, so this usage should be checked
+INFORMATION: Bundle/MaxTOKS: Bundle.entry[6].resource/*Observation/MaxGlasgowComaScale*/.component[0].code.coding[0].display: There are no valid display names found for the code http://loinc.org#9268-4 for language(s) 'da'. The display is 'Glasgow coma score motor' which is a valid display for the default language
+INFORMATION: Bundle/MaxTOKS: Bundle.entry[6].resource/*Observation/MaxGlasgowComaScale*/.component[0].value.ofType(CodeableConcept).coding[0].display: There are no valid display names found for the code http://loinc.org#LA6566-9 for language(s) 'da'. The display is 'Localizing pain' which is a valid display for the default language
+INFORMATION: Bundle/MaxTOKS: Bundle.entry[6].resource/*Observation/MaxGlasgowComaScale*/.component[1].code.coding[0].display: There are no valid display names found for the code http://loinc.org#9270-0 for language(s) 'da'. The display is 'Glasgow coma score verbal' which is a valid display for the default language
+INFORMATION: Bundle/MaxTOKS: Bundle.entry[6].resource/*Observation/MaxGlasgowComaScale*/.component[1].value.ofType(CodeableConcept).coding[0].display: There are no valid display names found for the code http://loinc.org#LA6560-2 for language(s) 'da'. The display is 'Confused' which is a valid display for the default language
+INFORMATION: Bundle/MaxTOKS: Bundle.entry[6].resource/*Observation/MaxGlasgowComaScale*/.component[2].code.coding[0].display: There are no valid display names found for the code http://loinc.org#9267-6 for language(s) 'da'. The display is 'Glasgow coma score eye opening' which is a valid display for the default language
+INFORMATION: Bundle/MaxTOKS: Bundle.entry[6].resource/*Observation/MaxGlasgowComaScale*/.component[2].value.ofType(CodeableConcept).coding[0].display: There are no valid display names found for the code http://loinc.org#LA6556-0 for language(s) 'da'. The display is 'Eyes open spontaneously' which is a valid display for the default language
+
+
+== fsh-generated/resources/CarePlan-ChildhoodVaccinationProgramme.json ==
+
+
+== fsh-generated/resources/CarePlan-SeasonalVaccinationProgramme65Plus.json ==
+
+
+== fsh-generated/resources/CodeSystem-DkCoreProfessionGroupCodes.json ==
+WARNING: CodeSystem/DkCoreProfessionGroupCodes: CodeSystem.concept[0]: HL7 Defined CodeSystems should ensure that every concept has a definition
+WARNING: Resource: The resource CodeSystem/DkCoreProfessionGroupCodes should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-address-type-dk-supplement.json ==
+WARNING: CodeSystem/address-type-dk-supplement: CodeSystem.supplements: There are multiple different potential matches for the url 'http://hl7.org/fhir/address-type'. It might be a good idea to fix to the correct version to reduce the likelihood of a wrong version being selected by an implementation/implementer, or use the [IG Parameter `pin-canonicals`](https://hl7.org/fhir/tools/CodeSystem-ig-parameters.html). Using version '4.0.1', found versions: 4.0.1 (from hl7.fhir.r4.core#4.0.1), 5.0.0 (from hl7.fhir.uv.xver-r5.r4#0.1.0). Suggested fix: change the canonical reference from 'http://hl7.org/fhir/address-type' to 'http://hl7.org/fhir/address-type|4.0.1'
+WARNING: CodeSystem/address-type-dk-supplement: CodeSystem.concept[0]: HL7 Defined CodeSystems should ensure that every concept has a display
+WARNING: CodeSystem/address-type-dk-supplement: CodeSystem.concept[0]: HL7 Defined CodeSystems should ensure that every concept has a definition
+WARNING: Resource: The resource CodeSystem/address-type-dk-supplement should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-address-use-dk-supplement.json ==
+WARNING: CodeSystem/address-use-dk-supplement: CodeSystem.supplements: There are multiple different potential matches for the url 'http://hl7.org/fhir/address-use'. It might be a good idea to fix to the correct version to reduce the likelihood of a wrong version being selected by an implementation/implementer, or use the [IG Parameter `pin-canonicals`](https://hl7.org/fhir/tools/CodeSystem-ig-parameters.html). Using version '4.0.1', found versions: 4.0.1 (from hl7.fhir.r4.core#4.0.1), 5.0.0 (from hl7.fhir.uv.xver-r5.r4#0.1.0). Suggested fix: change the canonical reference from 'http://hl7.org/fhir/address-use' to 'http://hl7.org/fhir/address-use|4.0.1'
+WARNING: CodeSystem/address-use-dk-supplement: CodeSystem.concept[0]: HL7 Defined CodeSystems should ensure that every concept has a display
+WARNING: CodeSystem/address-use-dk-supplement: CodeSystem.concept[0]: HL7 Defined CodeSystems should ensure that every concept has a definition
+WARNING: Resource: The resource CodeSystem/address-use-dk-supplement should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-administrative-gender-supplement.json ==
+WARNING: CodeSystem/administrative-gender-supplement: CodeSystem.supplements: There are multiple different potential matches for the url 'http://hl7.org/fhir/administrative-gender'. It might be a good idea to fix to the correct version to reduce the likelihood of a wrong version being selected by an implementation/implementer, or use the [IG Parameter `pin-canonicals`](https://hl7.org/fhir/tools/CodeSystem-ig-parameters.html). Using version '4.0.1', found versions: 4.0.1 (from hl7.fhir.r4.core#4.0.1), 5.0.0 (from hl7.fhir.uv.xver-r5.r4#0.1.0). Suggested fix: change the canonical reference from 'http://hl7.org/fhir/administrative-gender' to 'http://hl7.org/fhir/administrative-gender|4.0.1'
+WARNING: CodeSystem/administrative-gender-supplement: CodeSystem.concept[0]: HL7 Defined CodeSystems should ensure that every concept has a display
+WARNING: CodeSystem/administrative-gender-supplement: CodeSystem.concept[0]: HL7 Defined CodeSystems should ensure that every concept has a definition
+WARNING: Resource: The resource CodeSystem/administrative-gender-supplement should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-care-team-status-dk-supplement.json ==
+WARNING: CodeSystem/care-team-status-dk-supplement: CodeSystem.supplements: There are multiple different potential matches for the url 'http://hl7.org/fhir/care-team-status'. It might be a good idea to fix to the correct version to reduce the likelihood of a wrong version being selected by an implementation/implementer, or use the [IG Parameter `pin-canonicals`](https://hl7.org/fhir/tools/CodeSystem-ig-parameters.html). Using version '4.0.1', found versions: 4.0.1 (from hl7.fhir.r4.core#4.0.1), 5.0.0 (from hl7.fhir.uv.xver-r5.r4#0.1.0). Suggested fix: change the canonical reference from 'http://hl7.org/fhir/care-team-status' to 'http://hl7.org/fhir/care-team-status|4.0.1'
+WARNING: CodeSystem/care-team-status-dk-supplement: CodeSystem.concept[0]: HL7 Defined CodeSystems should ensure that every concept has a display
+WARNING: CodeSystem/care-team-status-dk-supplement: CodeSystem.concept[0]: HL7 Defined CodeSystems should ensure that every concept has a definition
+WARNING: Resource: The resource CodeSystem/care-team-status-dk-supplement should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-consent-state-codes-dk-supplement.json ==
+WARNING: CodeSystem/consent-state-codes-dk-supplement: CodeSystem.supplements: There are multiple different potential matches for the url 'http://hl7.org/fhir/consent-state-codes'. It might be a good idea to fix to the correct version to reduce the likelihood of a wrong version being selected by an implementation/implementer, or use the [IG Parameter `pin-canonicals`](https://hl7.org/fhir/tools/CodeSystem-ig-parameters.html). Using version '4.0.1', found versions: 4.0.1 (from hl7.fhir.r4.core#4.0.1), 5.0.0 (from hl7.fhir.uv.xver-r5.r4#0.1.0). Suggested fix: change the canonical reference from 'http://hl7.org/fhir/consent-state-codes' to 'http://hl7.org/fhir/consent-state-codes|4.0.1'
+WARNING: CodeSystem/consent-state-codes-dk-supplement: CodeSystem.concept[0]: HL7 Defined CodeSystems should ensure that every concept has a display
+WARNING: CodeSystem/consent-state-codes-dk-supplement: CodeSystem.concept[0]: HL7 Defined CodeSystems should ensure that every concept has a definition
+WARNING: Resource: The resource CodeSystem/consent-state-codes-dk-supplement should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-days-of-week-dk-supplement.json ==
+WARNING: CodeSystem/days-of-week-dk-supplement: CodeSystem.supplements: There are multiple different potential matches for the url 'http://hl7.org/fhir/days-of-week'. It might be a good idea to fix to the correct version to reduce the likelihood of a wrong version being selected by an implementation/implementer, or use the [IG Parameter `pin-canonicals`](https://hl7.org/fhir/tools/CodeSystem-ig-parameters.html). Using version '4.0.1', found versions: 4.0.1 (from hl7.fhir.r4.core#4.0.1), 5.0.0 (from hl7.fhir.uv.xver-r5.r4#0.1.0). Suggested fix: change the canonical reference from 'http://hl7.org/fhir/days-of-week' to 'http://hl7.org/fhir/days-of-week|4.0.1'
+WARNING: CodeSystem/days-of-week-dk-supplement: CodeSystem.concept[0]: HL7 Defined CodeSystems should ensure that every concept has a display
+WARNING: CodeSystem/days-of-week-dk-supplement: CodeSystem.concept[0]: HL7 Defined CodeSystems should ensure that every concept has a definition
+WARNING: Resource: The resource CodeSystem/days-of-week-dk-supplement should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-dk-core-d-ecpr-codes.json ==
+WARNING: CodeSystem/dk-core-d-ecpr-codes: CodeSystem.concept[0]: HL7 Defined CodeSystems should ensure that every concept has a definition
+WARNING: Resource: The resource CodeSystem/dk-core-d-ecpr-codes should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-dk-core-municipality-codes.json ==
+WARNING: CodeSystem/dk-core-municipality-codes: CodeSystem.concept[0]: HL7 Defined CodeSystems should ensure that every concept has a definition
+WARNING: Resource: The resource CodeSystem/dk-core-municipality-codes should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-dk-core-municipality-codes-greenland.json ==
+WARNING: CodeSystem/dk-core-municipality-codes-greenland: CodeSystem.concept[0]: HL7 Defined CodeSystems should ensure that every concept has a definition
+WARNING: Resource: The resource CodeSystem/dk-core-municipality-codes-greenland should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-dk-marital-status.json ==
+WARNING: CodeSystem/dk-marital-status: CodeSystem.concept[0]: HL7 Defined CodeSystems should ensure that every concept has a definition
+WARNING: Resource: The resource CodeSystem/dk-marital-status should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-dk-relatedperson-relationshipcodes.json ==
+WARNING: Resource: The resource CodeSystem/dk-relatedperson-relationshipcodes should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-episode-of-care-status-dk-supplement.json ==
+WARNING: CodeSystem/episode-of-care-status-dk-supplement: CodeSystem.supplements: There are multiple different potential matches for the url 'http://hl7.org/fhir/episode-of-care-status'. It might be a good idea to fix to the correct version to reduce the likelihood of a wrong version being selected by an implementation/implementer, or use the [IG Parameter `pin-canonicals`](https://hl7.org/fhir/tools/CodeSystem-ig-parameters.html). Using version '4.0.1', found versions: 4.0.1 (from hl7.fhir.r4.core#4.0.1), 5.0.0 (from hl7.fhir.uv.xver-r5.r4#0.1.0). Suggested fix: change the canonical reference from 'http://hl7.org/fhir/episode-of-care-status' to 'http://hl7.org/fhir/episode-of-care-status|4.0.1'
+WARNING: CodeSystem/episode-of-care-status-dk-supplement: CodeSystem.concept[0]: HL7 Defined CodeSystems should ensure that every concept has a display
+WARNING: CodeSystem/episode-of-care-status-dk-supplement: CodeSystem.concept[0]: HL7 Defined CodeSystems should ensure that every concept has a definition
+WARNING: Resource: The resource CodeSystem/episode-of-care-status-dk-supplement should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-publication-status-dk-supplement.json ==
+WARNING: CodeSystem/publication-status-dk-supplement: CodeSystem.supplements: There are multiple different potential matches for the url 'http://hl7.org/fhir/publication-status'. It might be a good idea to fix to the correct version to reduce the likelihood of a wrong version being selected by an implementation/implementer, or use the [IG Parameter `pin-canonicals`](https://hl7.org/fhir/tools/CodeSystem-ig-parameters.html). Using version '4.0.1', found versions: 4.0.1 (from hl7.fhir.r4.core#4.0.1), 5.0.0 (from hl7.fhir.uv.xver-r5.r4#0.1.0). Suggested fix: change the canonical reference from 'http://hl7.org/fhir/publication-status' to 'http://hl7.org/fhir/publication-status|4.0.1'
+WARNING: CodeSystem/publication-status-dk-supplement: CodeSystem.concept[0]: HL7 Defined CodeSystems should ensure that every concept has a display
+WARNING: CodeSystem/publication-status-dk-supplement: CodeSystem.concept[0]: HL7 Defined CodeSystems should ensure that every concept has a definition
+WARNING: Resource: The resource CodeSystem/publication-status-dk-supplement should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-request-status-dk-supplement.json ==
+WARNING: CodeSystem/request-status-dk-supplement: CodeSystem.supplements: There are multiple different potential matches for the url 'http://hl7.org/fhir/request-status'. It might be a good idea to fix to the correct version to reduce the likelihood of a wrong version being selected by an implementation/implementer, or use the [IG Parameter `pin-canonicals`](https://hl7.org/fhir/tools/CodeSystem-ig-parameters.html). Using version '4.0.1', found versions: 4.0.1 (from hl7.fhir.r4.core#4.0.1), 5.0.0 (from hl7.fhir.uv.xver-r5.r4#0.1.0). Suggested fix: change the canonical reference from 'http://hl7.org/fhir/request-status' to 'http://hl7.org/fhir/request-status|4.0.1'
+WARNING: CodeSystem/request-status-dk-supplement: CodeSystem.concept[0]: HL7 Defined CodeSystems should ensure that every concept has a display
+WARNING: CodeSystem/request-status-dk-supplement: CodeSystem.concept[0]: HL7 Defined CodeSystems should ensure that every concept has a definition
+WARNING: Resource: The resource CodeSystem/request-status-dk-supplement should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-role-code-dk-supplement.json ==
+WARNING: CodeSystem/role-code-dk-supplement: CodeSystem.supplements: There are multiple different potential matches for the url 'http://terminology.hl7.org/CodeSystem/v3-RoleCode'. It might be a good idea to fix to the correct version to reduce the likelihood of a wrong version being selected by an implementation/implementer, or use the [IG Parameter `pin-canonicals`](https://hl7.org/fhir/tools/CodeSystem-ig-parameters.html). Using version '4.0.0', found versions: 2.2.0 (from hl7.fhir.uv.xver-r5.r4#0.1.0), 3.0.0 (from hl7.terminology.r4#6.5.0), 4.0.0 (from hl7.terminology.r4#7.3.0). Suggested fix: change the canonical reference from 'http://terminology.hl7.org/CodeSystem/v3-RoleCode' to 'http://terminology.hl7.org/CodeSystem/v3-RoleCode|4.0.0'
+WARNING: CodeSystem/role-code-dk-supplement: CodeSystem.concept[0]: HL7 Defined CodeSystems should ensure that every concept has a display
+WARNING: CodeSystem/role-code-dk-supplement: CodeSystem.concept[0]: HL7 Defined CodeSystems should ensure that every concept has a definition
+WARNING: Resource: The resource CodeSystem/role-code-dk-supplement should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-v2-0131-supplement.json ==
+WARNING: CodeSystem/v2-0131-supplement: CodeSystem.supplements: There are multiple different potential matches for the url 'http://terminology.hl7.org/CodeSystem/v2-0131'. It might be a good idea to fix to the correct version to reduce the likelihood of a wrong version being selected by an implementation/implementer, or use the [IG Parameter `pin-canonicals`](https://hl7.org/fhir/tools/CodeSystem-ig-parameters.html). Using version '3.0.0', found versions: 2.0.0 (from hl7.terminology.r4#6.5.0), 2.1.0 (from hl7.fhir.uv.xver-r5.r4#0.1.0), 3.0.0 (from hl7.terminology.r4#7.3.0). Suggested fix: change the canonical reference from 'http://terminology.hl7.org/CodeSystem/v2-0131' to 'http://terminology.hl7.org/CodeSystem/v2-0131|3.0.0'
+WARNING: CodeSystem/v2-0131-supplement: CodeSystem.concept[0]: HL7 Defined CodeSystems should ensure that every concept has a display
+WARNING: CodeSystem/v2-0131-supplement: CodeSystem.concept[0]: HL7 Defined CodeSystems should ensure that every concept has a definition
+WARNING: Resource: The resource CodeSystem/v2-0131-supplement should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/Condition-ConditionPressureUlcer.json ==
+WARNING: Condition/ConditionPressureUlcer: Condition.code.coding[0].system: A definition for the code system 'urn:oid:1.2.208.176.2.21' could not be found, so this coding was not checked. The CodeableConcept is still valid: another coding is in the value set
+INFORMATION: Condition/ConditionPressureUlcer: Condition.code.coding[1]: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/condition-code|4.0.1
+
+
+== fsh-generated/resources/Condition-ElseGraviditet.json ==
+
+
+== fsh-generated/resources/Condition-ElseHypertension.json ==
+
+
+== fsh-generated/resources/Condition-ElseSalmonellaArthritis.json ==
+WARNING: Condition/ElseSalmonellaArthritis: Condition.code.coding[1]: The concept 'A02.2A' has a status of retired and inactive and its use should be reviewed
+WARNING: Condition/ElseSalmonellaArthritis: Condition.code.coding[1]: Required supplement not found: http://hl7.dk/fhir/core/CodeSystem/icd10-da
+ERROR: Condition/ElseSalmonellaArthritis: Condition.code.coding[1]: The code provided (http://hl7.dk/fhir/core/CodeSystem/icd10-danish-extensions#A02.2A) is not in the value set 'DK Core Diagnosis Codes' (http://hl7.dk/fhir/core/ValueSet/dk-core-diagnosis-codes|3.8.0), and a code from this value set is required: Required supplement not found: http://hl7.dk/fhir/core/CodeSystem/icd10-da
+
+
+== fsh-generated/resources/Condition-JohnDiabetes.json ==
+ERROR: Condition/JohnDiabetes: Condition.code.coding[1].display: Wrong Display Name 'Diabetes type 2' for http://hl7.org/fhir/sid/icpc-2#T90. Valid display is 'Diabetes non-insulin dependent' (for the language(s) 'da')
+
+
+== fsh-generated/resources/Condition-JohnFracture.json ==
+INFORMATION: Condition/JohnFracture: Condition.code: Reference to experimental CodeSystem urn:oid:1.2.208.176.2.4|2026-03-16
+INFORMATION: Condition/JohnFracture: Condition.code.coding[2]: This element does not match any known slice defined in the profile http://hl7.dk/fhir/core/StructureDefinition/dk-core-condition|3.8.0 (this may not be a problem, but you should check that it's not intended to match a slice)
+
+
+== fsh-generated/resources/Condition-JohnMelanoma.json ==
+
+
+== fsh-generated/resources/Condition-JohnPacemaker.json ==
+INFORMATION: Condition/JohnPacemaker: Condition.code.coding[0]: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/condition-code|4.0.1
+
+
+== fsh-generated/resources/Device-BPMonitor.C4F312FFFE53F2C9.json ==
+WARNING: Device/BPMonitor.C4F312FFFE53F2C9: Device.manufacturer: value should not start or finish with whitespace 'A&D Medical '
+WARNING: Device/BPMonitor.C4F312FFFE53F2C9: Device.modelNumber: value should not start or finish with whitespace 'UA-651BLE '
+WARNING: Device/BPMonitor.C4F312FFFE53F2C9: Device.version[3].value: value should not start or finish with whitespace 'BLP009_02_005 '
+
+
+== fsh-generated/resources/Device-Telma.FEEDDADADEADBEEF.json ==
+
+
+== fsh-generated/resources/Device-WeightScale.606405FFFECFC604.json ==
+WARNING: Device/WeightScale.606405FFFECFC604: Device.manufacturer: value should not start or finish with whitespace 'A&D Medical '
+WARNING: Device/WeightScale.606405FFFECFC604: Device.modelNumber: value should not start or finish with whitespace 'UC-352BLE '
+
+
+== fsh-generated/resources/DiagnosticReport-ElseHomeNursingMeasurements.json ==
+INFORMATION: DiagnosticReport/ElseHomeNursingMeasurements: DiagnosticReport.category[0]: This element does not match any known slice defined in the profile http://hl7.dk/fhir/core/StructureDefinition/dk-core-diagnostic-report|3.8.0 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: DiagnosticReport/ElseHomeNursingMeasurements: DiagnosticReport.code.coding[0].display: There are no valid display names found for the code http://loinc.org#11506-3 for language(s) 'da'. The display is 'Progress note' which is a valid display for the default language
+
+
+== fsh-generated/resources/DiagnosticReport-ElseLaboratoryReport.json ==
+INFORMATION: DiagnosticReport/ElseLaboratoryReport: DiagnosticReport.category[0]: This element does not match any known slice defined in the profile http://hl7.dk/fhir/core/StructureDefinition/dk-core-diagnostic-report|3.8.0 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: DiagnosticReport/ElseLaboratoryReport: DiagnosticReport.category[1].coding[0].display: There are no valid display names found for the code http://loinc.org#18719-5 for language(s) 'da'. The display is 'Chemistry studies (set)' which is a valid display for the default language
+INFORMATION: DiagnosticReport/ElseLaboratoryReport: DiagnosticReport.code.coding[0].display: There are no valid display names found for the code http://loinc.org#11502-2 for language(s) 'da'. The display is 'Laboratory report' which is a valid display for the default language
+
+
+== fsh-generated/resources/DocumentReference-94e65db8-2f0c-4a2c-a7c9-06a160d59a12.json ==
+WARNING: DocumentReference/94e65db8-2f0c-4a2c-a7c9-06a160d59a12: DocumentReference.contained[1]/*Organization/8fa7df76-bec2-4fe2-9a44-750030a0eda0*/.identifier[0].system: No definition could be found for URL value 'urn:oid:1.2.208.176.1.1'
+INFORMATION: DocumentReference/94e65db8-2f0c-4a2c-a7c9-06a160d59a12: DocumentReference.status: Reference to draft CodeSystem http://hl7.org/fhir/document-reference-status|4.0.1 from active ValueSet https://profiles.ihe.net/ITI/MHD/ValueSet/DocumentReferenceStats|4.2.5
+WARNING: DocumentReference/94e65db8-2f0c-4a2c-a7c9-06a160d59a12: DocumentReference.category[0].coding[0].system: A definition for CodeSystem 'urn:oid:1.2.208.184.100.9' could not be found, so the code cannot be validated
+INFORMATION: DocumentReference/94e65db8-2f0c-4a2c-a7c9-06a160d59a12: DocumentReference.securityLabel[0].coding[0].display: There are no valid display names found for the code http://terminology.hl7.org/CodeSystem/v3-Confidentiality#N for language(s) 'da'. The display is 'normal' which is a valid display for the default language
+INFORMATION: DocumentReference/94e65db8-2f0c-4a2c-a7c9-06a160d59a12: DocumentReference.content[0].attachment: Attachment content was not checked: DOC001.XML is not a directly accessible link
+WARNING: DocumentReference/94e65db8-2f0c-4a2c-a7c9-06a160d59a12: DocumentReference.content[0].attachment.url: No definition could be found for URL value 'DOC001.XML'
+WARNING: DocumentReference/94e65db8-2f0c-4a2c-a7c9-06a160d59a12: DocumentReference.content[0].format.system: A definition for CodeSystem 'urn:oid:1.2.208.184.100.10' could not be found, so the code cannot be validated
+INFORMATION: DocumentReference/94e65db8-2f0c-4a2c-a7c9-06a160d59a12: DocumentReference.content[0].format: The code provided (urn:oid:1.2.208.184.100.10#urn:ad:dk:medcom:apd-v2.0.1:full) is not in the value set 'IHE ValueSet of Format Codes for use with Document Sharing' (http://ihe.net/fhir/ihe.formatcode.fhir/ValueSet/formatcode|1.6.0), and a code is recommended to come from this value set
+INFORMATION: DocumentReference/94e65db8-2f0c-4a2c-a7c9-06a160d59a12: DocumentReference.context.event[0]: Reference to experimental CodeSystem urn:oid:1.2.208.176.2.4|2026-03-16
+INFORMATION: DocumentReference/94e65db8-2f0c-4a2c-a7c9-06a160d59a12: DocumentReference.context.event[0].coding[0]: Reference to experimental CodeSystem urn:oid:1.2.208.176.2.4|2026-03-16
+
+
+== fsh-generated/resources/DocumentReference-94e65db8-2f0c-4a2c-a7c9-06a160d59a13.json ==
+INFORMATION: DocumentReference/94e65db8-2f0c-4a2c-a7c9-06a160d59a13: DocumentReference.identifier[0]: This element does not match any known slice defined in the profile http://hl7.dk/fhir/core/StructureDefinition/dk-core-minimaldocumentreference|3.8.0 (this may not be a problem, but you should check that it's not intended to match a slice)
+WARNING: DocumentReference/94e65db8-2f0c-4a2c-a7c9-06a160d59a13: DocumentReference.contained[1]/*Organization/8fa7df76-bec2-4fe2-9a44-750030a0eda0*/.identifier[0].system: No definition could be found for URL value 'urn:oid:1.2.208.176.1.1'
+INFORMATION: DocumentReference/94e65db8-2f0c-4a2c-a7c9-06a160d59a13: DocumentReference.status: Reference to draft CodeSystem http://hl7.org/fhir/document-reference-status|4.0.1 from active ValueSet https://profiles.ihe.net/ITI/MHD/ValueSet/DocumentReferenceStats|4.2.5
+INFORMATION: DocumentReference/94e65db8-2f0c-4a2c-a7c9-06a160d59a13: DocumentReference.type: None of the codings provided are in the value set 'Document Type Value Set' (http://hl7.org/fhir/ValueSet/c80-doc-typecodes|4.0.1), and a coding is recommended to come from this value set (codes = http://loinc.org#11450-4)
+WARNING: DocumentReference/94e65db8-2f0c-4a2c-a7c9-06a160d59a13: DocumentReference.category[0].coding[0].system: A definition for CodeSystem 'urn:oid:1.2.208.184.100.9' could not be found, so the code cannot be validated
+INFORMATION: DocumentReference/94e65db8-2f0c-4a2c-a7c9-06a160d59a13: DocumentReference.securityLabel[0].coding[0].display: There are no valid display names found for the code http://terminology.hl7.org/CodeSystem/v3-Confidentiality#N for language(s) 'da'. The display is 'normal' which is a valid display for the default language
+WARNING: DocumentReference/94e65db8-2f0c-4a2c-a7c9-06a160d59a13: DocumentReference.content[0].attachment.url: No definition could be found for URL value 'DOC001.XML'
+WARNING: DocumentReference/94e65db8-2f0c-4a2c-a7c9-06a160d59a13: DocumentReference.content[0].format.system: A definition for CodeSystem 'urn:oid:1.2.208.184.100.10' could not be found, so the code cannot be validated
+INFORMATION: DocumentReference/94e65db8-2f0c-4a2c-a7c9-06a160d59a13: DocumentReference.content[0].format: The code provided (urn:oid:1.2.208.184.100.10#urn:ad:dk:medcom:plr-v1.0:full) is not in the value set 'IHE ValueSet of Format Codes for use with Document Sharing' (http://ihe.net/fhir/ihe.formatcode.fhir/ValueSet/formatcode|1.6.0), and a code is recommended to come from this value set
+
+
+== fsh-generated/resources/Encounter-0c5e4905-5c2e-4254-8837-770c3724cd13.json ==
+
+
+== fsh-generated/resources/Encounter-915a3cfb-2f3e-477b-8a9d-5d86c30e4929.json ==
+
+
+== fsh-generated/resources/Endpoint-OrthopedicDepartmentEndpoint.json ==
+
+
+== fsh-generated/resources/Group-BerggrenFamily.json ==
+
+
+== fsh-generated/resources/Group-JensenFamily.json ==
+
+
+== fsh-generated/resources/Group-LauridsenFamily.json ==
+
+
+== fsh-generated/resources/Group-LevendefodtTwins2016.json ==
+
+
+== fsh-generated/resources/Group-LevendefodtTwins2024.json ==
+
+
+== fsh-generated/resources/Group-MosebryggerssenFamily.json ==
+
+
+== fsh-generated/resources/Immunization-ChildImmunizationDiTeKiPolHib1.json ==
+INFORMATION: Immunization/ChildImmunizationDiTeKiPolHib1: Immunization.meta.source: No definition could be found for URL value 'http://vaccinationsregister.dk/schemas/2013/12/01'
+WARNING: Immunization/ChildImmunizationDiTeKiPolHib1: Immunization.identifier[0].system: No definition could be found for URL value 'http://vaccinationsregister.dk/schemas/2013/12/01/VaccinationIdentifier'
+
+
+== fsh-generated/resources/Immunization-ChildImmunizationDiTeKiPolHib2.json ==
+INFORMATION: Immunization/ChildImmunizationDiTeKiPolHib2: Immunization.meta.source: No definition could be found for URL value 'http://vaccinationsregister.dk/schemas/2013/12/01'
+WARNING: Immunization/ChildImmunizationDiTeKiPolHib2: Immunization.identifier[0].system: No definition could be found for URL value 'http://vaccinationsregister.dk/schemas/2013/12/01/VaccinationIdentifier'
+
+
+== fsh-generated/resources/Immunization-ChildImmunizationPneumococcal1.json ==
+INFORMATION: Immunization/ChildImmunizationPneumococcal1: Immunization.meta.source: No definition could be found for URL value 'http://vaccinationsregister.dk/schemas/2013/12/01'
+WARNING: Immunization/ChildImmunizationPneumococcal1: Immunization.identifier[0].system: No definition could be found for URL value 'http://vaccinationsregister.dk/schemas/2013/12/01/VaccinationIdentifier'
+
+
+== fsh-generated/resources/Immunization-ChildImmunizationPneumococcal2.json ==
+INFORMATION: Immunization/ChildImmunizationPneumococcal2: Immunization.meta.source: No definition could be found for URL value 'http://vaccinationsregister.dk/schemas/2013/12/01'
+WARNING: Immunization/ChildImmunizationPneumococcal2: Immunization.identifier[0].system: No definition could be found for URL value 'http://vaccinationsregister.dk/schemas/2013/12/01/VaccinationIdentifier'
+
+
+== fsh-generated/resources/Immunization-JohnImmunizationCitizenReported.json ==
+INFORMATION: Immunization/JohnImmunizationCitizenReported: Immunization.meta.source: No definition could be found for URL value 'http://vaccinationsregister.dk/schemas/2013/12/01'
+WARNING: Immunization/JohnImmunizationCitizenReported: Immunization.identifier[0].system: No definition could be found for URL value 'http://vaccinationsregister.dk/schemas/2013/12/01/VaccinationIdentifier'
+
+
+== fsh-generated/resources/Immunization-JohnImmunizationInfluvac.json ==
+INFORMATION: Immunization/JohnImmunizationInfluvac: Immunization.meta.source: No definition could be found for URL value 'http://vaccinationsregister.dk/schemas/2013/12/01'
+WARNING: Immunization/JohnImmunizationInfluvac: Immunization.identifier[0].system: No definition could be found for URL value 'http://vaccinationsregister.dk/schemas/2013/12/01/VaccinationIdentifier'
+
+
+== fsh-generated/resources/Immunization-JohnImmunizationNegativeConsent.json ==
+INFORMATION: Immunization/JohnImmunizationNegativeConsent: Immunization.meta.source: No definition could be found for URL value 'http://vaccinationsregister.dk/schemas/2013/12/01'
+WARNING: Immunization/JohnImmunizationNegativeConsent: Immunization.identifier[0].system: No definition could be found for URL value 'http://vaccinationsregister.dk/schemas/2013/12/01/VaccinationIdentifier'
+
+
+== fsh-generated/resources/ImplementationGuide-hl7.fhir.dk.core.json ==
+INFORMATION: Resource: The resource ImplementationGuide/hl7.fhir.dk.core could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/Location-ambulance.json ==
+
+
+== fsh-generated/resources/Location-neuroradiologyUnit.json ==
+
+
+== fsh-generated/resources/NamingSystem-cpr.json ==
+INFORMATION: Resource: The resource NamingSystem/cpr could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/NamingSystem-cvr.json ==
+INFORMATION: Resource: The resource NamingSystem/cvr could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/NamingSystem-sor.json ==
+INFORMATION: Resource: The resource NamingSystem/sor could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/Observation-CoincidentTimeStamp.0222.json ==
+
+
+== fsh-generated/resources/Observation-ElseBloodPressure.json ==
+INFORMATION: Observation/ElseBloodPressure: Observation.code.coding[1]: Reference to draft ValueSet http://hl7.dk/fhir/core/ValueSet/dk-core-SCTBasicObservation|3.8.0
+INFORMATION: Observation/ElseBloodPressure: Observation.component[0].code.coding[1]: This element does not match any known slice defined in the profile http://hl7.org/fhir/StructureDefinition/bp|4.0.1 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: Observation/ElseBloodPressure: Observation.component[1].code.coding[1]: This element does not match any known slice defined in the profile http://hl7.org/fhir/StructureDefinition/bp|4.0.1 (this may not be a problem, but you should check that it's not intended to match a slice)
+
+
+== fsh-generated/resources/Observation-ElseBodyTemperature.json ==
+INFORMATION: Observation/ElseBodyTemperature: Observation.code.coding[1]: Reference to draft ValueSet http://hl7.dk/fhir/core/ValueSet/dk-core-SCTBasicObservation|3.8.0
+
+
+== fsh-generated/resources/Observation-ElseConsciousness.json ==
+
+
+== fsh-generated/resources/Observation-ElseHeartRate.json ==
+INFORMATION: Observation/ElseHeartRate: Observation.code.coding[1]: Reference to draft ValueSet http://hl7.dk/fhir/core/ValueSet/dk-core-SCTBasicObservation|3.8.0
+
+
+== fsh-generated/resources/Observation-ElseINR.json ==
+
+
+== fsh-generated/resources/Observation-ElseKalium.json ==
+
+
+== fsh-generated/resources/Observation-ElseNatrium.json ==
+
+
+== fsh-generated/resources/Observation-ElsePainVRS.json ==
+WARNING: Observation/ElsePainVRS: Observation.value.ofType(CodeableConcept).coding[0].system: A definition for the code system 'http://localSystem.dk' could not be found, so this coding was not checked. The CodeableConcept is still valid: another coding is in the value set
+
+
+== fsh-generated/resources/Observation-ElseRespirationRate.json ==
+INFORMATION: Observation/ElseRespirationRate: Observation.code.coding[1]: Reference to draft ValueSet http://hl7.dk/fhir/core/ValueSet/dk-core-SCTBasicObservation|3.8.0
+
+
+== fsh-generated/resources/Observation-ElseUrinStix.json ==
+INFORMATION: Observation/ElseUrinStix: Observation.code.coding[0].display: There are no valid display names found for the code http://npu-terminology.org#NPU03987 for language(s) 'da'. The display is 'U—Leukocytes; arb.c.(proc.) = ?' which is a valid display for the default language
+
+
+== fsh-generated/resources/Observation-ElsesTOBSscore.json ==
+WARNING: Observation/ElsesTOBSscore: Observation.code.coding[0].system: A definition for CodeSystem 'http://medcomfhir.dk/ig/terminology/CodeSystem/medcom-observation-codes' could not be found, so the code cannot be validated
+
+
+== fsh-generated/resources/Observation-HeartRate.Poul.1974654.json ==
+INFORMATION: Observation/HeartRate.Poul.1974654: Observation.category[1]: None of the codings provided are in the value set 'Observation Category Codes' (http://hl7.org/fhir/ValueSet/observation-category|4.0.1), and a coding is recommended to come from this value set (codes = http://hl7.org/fhir/uv/phd/CodeSystem/PhdObservationCategories#phd)
+INFORMATION: Observation/HeartRate.Poul.1974654: Observation.code: This CodeableConcept has the codes urn:iso:std:iso:11073:10101#149546 and http://loinc.org#8867-4, but the ConceptMap http://loinc.org/cm/mdc maps urn:iso:std:iso:11073:10101#149546 to 76477-9. Check that these codes belong together
+INFORMATION: Observation/HeartRate.Poul.1974654: Observation.category[1]: This element does not match any known slice defined in the profile http://hl7.org/fhir/StructureDefinition/heartrate|4.0.1 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: Observation/HeartRate.Poul.1974654: Observation.identifier[0]: This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/phd/StructureDefinition/PhdNumericObservation|2.0.1 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: Observation/HeartRate.Poul.1974654: Observation.category[0]: This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/phd/StructureDefinition/PhdNumericObservation|2.0.1 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: Observation/HeartRate.Poul.1974654: Observation.category[1]: This element does not match any known slice defined in the profile http://hl7.org/fhir/StructureDefinition/vitalsigns|4.0.1 (this may not be a problem, but you should check that it's not intended to match a slice)
+
+
+== fsh-generated/resources/Observation-MaxBloodPressure.json ==
+INFORMATION: Observation/MaxBloodPressure: Observation.code.coding[1]: Reference to experimental CodeSystem urn:oid:1.2.208.176.2.4|2026-03-16
+INFORMATION: Observation/MaxBloodPressure: Observation.component[0].code.coding[1]: This element does not match any known slice defined in the profile http://hl7.org/fhir/StructureDefinition/bp|4.0.1 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: Observation/MaxBloodPressure: Observation.component[1].code.coding[1]: This element does not match any known slice defined in the profile http://hl7.org/fhir/StructureDefinition/bp|4.0.1 (this may not be a problem, but you should check that it's not intended to match a slice)
+
+
+== fsh-generated/resources/Observation-MaxBodyTemperature.json ==
+INFORMATION: Observation/MaxBodyTemperature: Observation.code.coding[1]: Reference to experimental CodeSystem urn:oid:1.2.208.176.2.4|2026-03-16
+
+
+== fsh-generated/resources/Observation-MaxConsciousness.json ==
+WARNING: Observation/MaxConsciousness: Observation.code.coding[1].system: A definition for the code system 'http://loinc.org' could not be found, so this coding was not checked. The CodeableConcept is still valid: another coding is in the value set
+
+
+== fsh-generated/resources/Observation-MaxGlasgowComaScale.json ==
+WARNING: Observation/MaxGlasgowComaScale: Observation.value.ofType(Quantity): UCUM Codes that contain human readable annotations like {score} can be misleading (e.g. they are ignored when comparing units). Best Practice is not to depend on annotations in the UCUM code, so this usage should be checked
+WARNING: Observation/MaxGlasgowComaScale: Observation.referenceRange[0].high: UCUM Codes that contain human readable annotations like {score} can be misleading (e.g. they are ignored when comparing units). Best Practice is not to depend on annotations in the UCUM code, so this usage should be checked
+WARNING: Observation/MaxGlasgowComaScale: Observation.referenceRange[1].low: UCUM Codes that contain human readable annotations like {score} can be misleading (e.g. they are ignored when comparing units). Best Practice is not to depend on annotations in the UCUM code, so this usage should be checked
+WARNING: Observation/MaxGlasgowComaScale: Observation.referenceRange[1].high: UCUM Codes that contain human readable annotations like {score} can be misleading (e.g. they are ignored when comparing units). Best Practice is not to depend on annotations in the UCUM code, so this usage should be checked
+WARNING: Observation/MaxGlasgowComaScale: Observation.referenceRange[2].low: UCUM Codes that contain human readable annotations like {score} can be misleading (e.g. they are ignored when comparing units). Best Practice is not to depend on annotations in the UCUM code, so this usage should be checked
+
+
+== fsh-generated/resources/Observation-MaxHeartRate.json ==
+INFORMATION: Observation/MaxHeartRate: Observation.code.coding[1]: Reference to experimental CodeSystem urn:oid:1.2.208.176.2.4|2026-03-16
+
+
+== fsh-generated/resources/Observation-MaxRespirationRate.json ==
+INFORMATION: Observation/MaxRespirationRate: Observation.code.coding[1]: Reference to draft ValueSet http://hl7.dk/fhir/core/ValueSet/dk-core-SCTBasicObservation|3.8.0
+
+
+== fsh-generated/resources/Observation-MaxSaturation.json ==
+INFORMATION: Observation/MaxSaturation: Observation.code.coding[0].display: There are no valid display names found for the code http://loinc.org#2708-6 for language(s) 'da'. The display is 'Oxygen saturation in Arterial blood' which is a valid display for the default language
+WARNING: Observation/MaxSaturation: Observation.code.coding[0]: There are no valid display names found for the code http://loinc.org#2708-6 for language(s) 'da'. The display is 'Oxygen saturation in Arterial blood' which is a valid display for the default language
+
+
+== fsh-generated/resources/Observation-MaxVitalSignsPanel.json ==
+
+
+== fsh-generated/resources/Observation-ObservationOxySatBasicObservationOrg.json ==
+INFORMATION: Observation/ObservationOxySatBasicObservationOrg: Observation.code: This CodeableConcept has the codes http://loinc.org#2708-6 and urn:iso:std:iso:11073:10101#150456, but the ConceptMap http://loinc.org/cm/mdc maps http://loinc.org#2708-6 to 150324. Check that these codes belong together
+INFORMATION: Observation/ObservationOxySatBasicObservationOrg: Observation.code: This CodeableConcept has the codes urn:iso:std:iso:11073:10101#150456 and http://loinc.org#2708-6, but the ConceptMap http://loinc.org/cm/mdc maps urn:iso:std:iso:11073:10101#150456 to 59408-5. Check that these codes belong together
+
+
+== fsh-generated/resources/Observation-ObservationOxySatObservation.json ==
+INFORMATION: Observation/ObservationOxySatObservation: Observation.contained[0]/*Observation/ObservationOxySatBasicObservationOrg*/.code: This CodeableConcept has the codes http://loinc.org#2708-6 and urn:iso:std:iso:11073:10101#150456, but the ConceptMap http://loinc.org/cm/mdc maps http://loinc.org#2708-6 to 150324. Check that these codes belong together
+INFORMATION: Observation/ObservationOxySatObservation: Observation.contained[0]/*Observation/ObservationOxySatBasicObservationOrg*/.code: This CodeableConcept has the codes urn:iso:std:iso:11073:10101#150456 and http://loinc.org#2708-6, but the ConceptMap http://loinc.org/cm/mdc maps urn:iso:std:iso:11073:10101#150456 to 59408-5. Check that these codes belong together
+
+
+== fsh-generated/resources/Observation-ObservationRespiratoryBasicObservation.json ==
+
+
+== fsh-generated/resources/Observation-Weight.Poul.230221.json ==
+INFORMATION: Observation/Weight.Poul.230221: Observation.category[1]: None of the codings provided are in the value set 'Observation Category Codes' (http://hl7.org/fhir/ValueSet/observation-category|4.0.1), and a coding is recommended to come from this value set (codes = http://hl7.org/fhir/uv/phd/CodeSystem/PhdObservationCategories#phd)
+INFORMATION: Observation/Weight.Poul.230221: Observation.code: This CodeableConcept has the codes http://loinc.org#29463-7 and urn:iso:std:iso:11073:10101#188736, but the ConceptMap http://loinc.org/cm/mdc maps http://loinc.org#29463-7 to 68063. Check that these codes belong together
+INFORMATION: Observation/Weight.Poul.230221: Observation.code: This CodeableConcept has the codes urn:iso:std:iso:11073:10101#188736 and http://loinc.org#29463-7, but the ConceptMap http://loinc.org/cm/mdc maps urn:iso:std:iso:11073:10101#188736 to 3141-9. Check that these codes belong together
+INFORMATION: Observation/Weight.Poul.230221: Observation.category[1]: This element does not match any known slice defined in the profile http://hl7.org/fhir/StructureDefinition/bodyweight|4.0.1 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: Observation/Weight.Poul.230221: Observation.identifier[0]: This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/phd/StructureDefinition/PhdNumericObservation|2.0.1 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: Observation/Weight.Poul.230221: Observation.category[0]: This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/phd/StructureDefinition/PhdNumericObservation|2.0.1 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: Observation/Weight.Poul.230221: Observation.category[1]: This element does not match any known slice defined in the profile http://hl7.org/fhir/StructureDefinition/vitalsigns|4.0.1 (this may not be a problem, but you should check that it's not intended to match a slice)
+
+
+== fsh-generated/resources/Organization-154b8c96-a061-45bf-9ce4-1947c7c3c283.json ==
+WARNING: Organization/154b8c96-a061-45bf-9ce4-1947c7c3c283: Organization.identifier[0].system: No definition could be found for URL value 'urn:oid:1.2.208.176.1.1'
+WARNING: Organization/154b8c96-a061-45bf-9ce4-1947c7c3c283: Organization.identifier[1].system: No definition could be found for URL value 'http://medcomfhir.dk/ig/terminology/CodeSystem/MedComProducentID'
+
+
+== fsh-generated/resources/Organization-19f9ee18-7677-4caf-88fe-8f6df2f2906e.json ==
+WARNING: Organization/19f9ee18-7677-4caf-88fe-8f6df2f2906e: Organization.identifier[0].system: No definition could be found for URL value 'urn:oid:1.2.208.176.1.1'
+
+
+== fsh-generated/resources/Organization-8510eec9-180b-4e9c-95b6-02fad9f853d3.json ==
+WARNING: Organization/8510eec9-180b-4e9c-95b6-02fad9f853d3: Organization.identifier[0].system: No definition could be found for URL value 'urn:oid:1.2.208.176.1.1'
+
+
+== fsh-generated/resources/Organization-8fa7df76-bec2-4fe2-9a44-750030a0eda0.json ==
+WARNING: Organization/8fa7df76-bec2-4fe2-9a44-750030a0eda0: Organization.identifier[0].system: No definition could be found for URL value 'urn:oid:1.2.208.176.1.1'
+
+
+== fsh-generated/resources/Organization-CenterForDiabetes.json ==
+WARNING: Organization/CenterForDiabetes: Organization.identifier[0].system: No definition could be found for URL value 'urn:oid:1.2.208.176.1.1'
+
+
+== fsh-generated/resources/Organization-CenterForDiabetesTeamDiabetes.json ==
+WARNING: Organization/CenterForDiabetesTeamDiabetes: Organization.identifier[0].system: No definition could be found for URL value 'urn:oid:1.2.208.176.1.1'
+
+
+== fsh-generated/resources/Organization-CenterForDiabetesTeamHjerte.json ==
+WARNING: Organization/CenterForDiabetesTeamHjerte: Organization.identifier[0].system: No definition could be found for URL value 'urn:oid:1.2.208.176.1.1'
+
+
+== fsh-generated/resources/Organization-CenterForDiabetesTeamKvalitet.json ==
+WARNING: Organization/CenterForDiabetesTeamKvalitet: Organization.identifier[0].system: No definition could be found for URL value 'urn:oid:1.2.208.176.1.1'
+
+
+== fsh-generated/resources/Organization-KliniskBiokemiHBY.json ==
+WARNING: Organization/KliniskBiokemiHBY: Organization.identifier[0].system: No definition could be found for URL value 'urn:oid:1.2.208.176.1.1'
+
+
+== fsh-generated/resources/Organization-LaegerneHasserisBymidte.json ==
+WARNING: Organization/LaegerneHasserisBymidte: Organization.identifier[0].system: No definition could be found for URL value 'urn:oid:1.2.208.176.1.1'
+WARNING: Organization/LaegerneHasserisBymidte: Organization.identifier[1].system: No definition could be found for URL value 'urn:oid:1.2.208.176.1.4'
+
+
+== fsh-generated/resources/Organization-b08997bb-4476-4dd0-84dd-2e297f809364.json ==
+WARNING: Organization/b08997bb-4476-4dd0-84dd-2e297f809364: Organization.identifier[0].system: No definition could be found for URL value 'urn:oid:1.2.208.176.1.1'
+WARNING: Organization/b08997bb-4476-4dd0-84dd-2e297f809364: Organization.identifier[2].system: No definition could be found for URL value 'https://kombit.dk/sts/organisation'
+
+
+== fsh-generated/resources/Organization-dk-core-organization-1.json ==
+
+
+== fsh-generated/resources/Parameters-expParam.json ==
+
+
+== fsh-generated/resources/Patient-283.json ==
+WARNING: Patient/283: Patient.generalPractitioner[0].identifier.system: No definition could be found for URL value 'urn:oid:1.2.208.176.1.1'
+
+
+== fsh-generated/resources/Patient-37628912-7816-47a3-acd8-396b610be142.json ==
+
+
+== fsh-generated/resources/Patient-Aage.json ==
+
+
+== fsh-generated/resources/Patient-AliJensen.json ==
+
+
+== fsh-generated/resources/Patient-AndersJensen.json ==
+
+
+== fsh-generated/resources/Patient-AyaBerggren.json ==
+
+
+== fsh-generated/resources/Patient-BoVestergaard.json ==
+
+
+== fsh-generated/resources/Patient-BritaBerggren.json ==
+
+
+== fsh-generated/resources/Patient-Bruno.json ==
+
+
+== fsh-generated/resources/Patient-CaesarOestergaard.json ==
+
+
+== fsh-generated/resources/Patient-ChildImmunizationPatient.json ==
+
+
+== fsh-generated/resources/Patient-Confidential.json ==
+
+
+== fsh-generated/resources/Patient-DrengLevendefodt2016.json ==
+
+
+== fsh-generated/resources/Patient-DrengLevendefodt2024.json ==
+
+
+== fsh-generated/resources/Patient-EK.json ==
+
+
+== fsh-generated/resources/Patient-Einer.json ==
+
+
+== fsh-generated/resources/Patient-EllenLouise.json ==
+
+
+== fsh-generated/resources/Patient-ElseLauridsen.json ==
+
+
+== fsh-generated/resources/Patient-GitteNancy.json ==
+
+
+== fsh-generated/resources/Patient-JulianeJoergensen.json ==
+
+
+== fsh-generated/resources/Patient-KajaHansen.json ==
+
+
+== fsh-generated/resources/Patient-KirstenBerggren.json ==
+
+
+== fsh-generated/resources/Patient-KnutOdvar.json ==
+
+
+== fsh-generated/resources/Patient-LarsBerggren.json ==
+
+
+== fsh-generated/resources/Patient-Lonni.json ==
+
+
+== fsh-generated/resources/Patient-Magnus.json ==
+
+
+== fsh-generated/resources/Patient-Max.json ==
+
+
+== fsh-generated/resources/Patient-MaxBerggren.json ==
+
+
+== fsh-generated/resources/Patient-MayJune.json ==
+
+
+== fsh-generated/resources/Patient-MuhammedAbdul.json ==
+
+
+== fsh-generated/resources/Patient-NancyAnn.json ==
+
+
+== fsh-generated/resources/Patient-NielsVendelboe.json ==
+
+
+== fsh-generated/resources/Patient-OddHaugen.json ==
+
+
+== fsh-generated/resources/Patient-PiaBerggren.json ==
+
+
+== fsh-generated/resources/Patient-PigeLevendefodt2016.json ==
+
+
+== fsh-generated/resources/Patient-PigeLevendefodt2024.json ==
+
+
+== fsh-generated/resources/Patient-Poul.json ==
+INFORMATION: Patient/Poul: Patient.name[0]: This element does not match any known slice defined in the profile http://hl7.dk/fhir/core/StructureDefinition/dk-core-patient|3.8.0 (this may not be a problem, but you should check that it's not intended to match a slice)
+
+
+== fsh-generated/resources/Patient-Rasmus.json ==
+
+
+== fsh-generated/resources/Patient-RikkeBerggren.json ==
+
+
+== fsh-generated/resources/Patient-RuddiBerggren.json ==
+
+
+== fsh-generated/resources/Patient-Schwendlund.json ==
+
+
+== fsh-generated/resources/Patient-SilleJune.json ==
+
+
+== fsh-generated/resources/Patient-Sverre.json ==
+
+
+== fsh-generated/resources/Patient-Torre.json ==
+
+
+== fsh-generated/resources/Patient-else.json ==
+
+
+== fsh-generated/resources/Patient-john.json ==
+INFORMATION: Patient/john: Patient.name[1]: This element does not match any known slice defined in the profile http://hl7.dk/fhir/core/StructureDefinition/dk-core-patient|3.8.0 (this may not be a problem, but you should check that it's not intended to match a slice)
+WARNING: Patient/john: Patient.generalPractitioner[0].identifier.system: No definition could be found for URL value 'urn:oid:1.2.208.176.1.1'
+
+
+== fsh-generated/resources/Patient-ukendt.json ==
+INFORMATION: Patient/ukendt: Patient.identifier[0]: This element does not match any known slice defined in the profile http://hl7.dk/fhir/core/StructureDefinition/dk-core-patient|3.8.0 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: Patient/ukendt: Patient.name[0]: This element does not match any known slice defined in the profile http://hl7.dk/fhir/core/StructureDefinition/dk-core-patient|3.8.0 (this may not be a problem, but you should check that it's not intended to match a slice)
+WARNING: Patient/ukendt: Patient.identifier[0].system: No definition could be found for URL value 'http://rn.dk'
+
+
+== fsh-generated/resources/Patient-ukendt-D-eCPR.json ==
+INFORMATION: Patient/ukendt-D-eCPR: Patient.name[0]: This element does not match any known slice defined in the profile http://hl7.dk/fhir/core/StructureDefinition/dk-core-patient|3.8.0 (this may not be a problem, but you should check that it's not intended to match a slice)
+WARNING: Patient/ukendt-D-eCPR: Patient.identifier[0].system: No definition could be found for URL value 'urn:oid:1.2.208.176.1.6.1.3.177'
+
+
+== fsh-generated/resources/Patient-ukendt-X-eCPR.json ==
+INFORMATION: Patient/ukendt-X-eCPR: Patient.name[0]: This element does not match any known slice defined in the profile http://hl7.dk/fhir/core/StructureDefinition/dk-core-patient|3.8.0 (this may not be a problem, but you should check that it's not intended to match a slice)
+WARNING: Patient/ukendt-X-eCPR: Patient.identifier[0].system: No definition could be found for URL value 'urn:oid:1.2.208.176.1.6.1.1'
+
+
+== fsh-generated/resources/Practitioner-42cb9200-f421-4d08-8391-7d51a2503cb4.json ==
+
+
+== fsh-generated/resources/Practitioner-AbrahamLaege.json ==
+WARNING: Practitioner/AbrahamLaege: Practitioner.qualification[0].identifier[0].system: No definition could be found for URL value 'https://autregweb.sst.dk'
+WARNING: Practitioner/AbrahamLaege: Practitioner.qualification[1].identifier[0].system: No definition could be found for URL value 'https://autregweb.sst.dk'
+
+
+== fsh-generated/resources/Practitioner-HanneSocialraadgiver.json ==
+INFORMATION: Practitioner/HanneSocialraadgiver: Practitioner.qualification[0]: This element does not match any known slice defined in the profile http://hl7.dk/fhir/core/StructureDefinition/dk-core-practitioner|3.8.0 (this may not be a problem, but you should check that it's not intended to match a slice)
+
+
+== fsh-generated/resources/Practitioner-SidselSygeplejerske.json ==
+WARNING: Practitioner/SidselSygeplejerske: Practitioner.qualification[0].identifier[0].system: No definition could be found for URL value 'https://autregweb.sst.dk'
+
+
+== fsh-generated/resources/PractitionerRole-AbrahamPractitionerRole.json ==
+INFORMATION: PractitionerRole/AbrahamPractitionerRole: PractitionerRole.specialty[0]: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/c80-practice-codes|4.0.1
+
+
+== fsh-generated/resources/PractitionerRole-PlaceholderPractitionerRole.json ==
+INFORMATION: PractitionerRole/PlaceholderPractitionerRole: PractitionerRole.specialty[0]: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/c80-practice-codes|4.0.1
+
+
+== fsh-generated/resources/RelatedPerson-AageRelatedToNancy.json ==
+
+
+== fsh-generated/resources/RelatedPerson-AndersRelatedToAli.json ==
+
+
+== fsh-generated/resources/RelatedPerson-BrunoRelatedToNancy.json ==
+
+
+== fsh-generated/resources/RelatedPerson-Child.json ==
+
+
+== fsh-generated/resources/RelatedPerson-EinerRelatedToEK.json ==
+
+
+== fsh-generated/resources/RelatedPerson-EinerRelatedToEllen.json ==
+
+
+== fsh-generated/resources/RelatedPerson-EinerRelatedToElse.json ==
+
+
+== fsh-generated/resources/RelatedPerson-EinerRelatedToMagnus.json ==
+
+
+== fsh-generated/resources/RelatedPerson-EinerRelatedToRasmus.json ==
+
+
+== fsh-generated/resources/RelatedPerson-KirstenRelatedToAya.json ==
+
+
+== fsh-generated/resources/RelatedPerson-KirstenRelatedToGitte.json ==
+
+
+== fsh-generated/resources/RelatedPerson-KirstenRelatedToLars.json ==
+
+
+== fsh-generated/resources/RelatedPerson-KirstenRelatedToPia.json ==
+
+
+== fsh-generated/resources/RelatedPerson-KirstenRelatedToRikke.json ==
+
+
+== fsh-generated/resources/RelatedPerson-LonniRelatedToEK.json ==
+
+
+== fsh-generated/resources/RelatedPerson-LonniRelatedToEiner.json ==
+
+
+== fsh-generated/resources/RelatedPerson-LonniRelatedToEllen.json ==
+
+
+== fsh-generated/resources/RelatedPerson-LonniRelatedToElse.json ==
+
+
+== fsh-generated/resources/RelatedPerson-LonniRelatedToMagnus.json ==
+
+
+== fsh-generated/resources/RelatedPerson-LonniRelatedToRasmus.json ==
+
+
+== fsh-generated/resources/RelatedPerson-MayJuneGuardianOfSverre.json ==
+
+
+== fsh-generated/resources/RelatedPerson-MayJuneGuardianOfTorre.json ==
+
+
+== fsh-generated/resources/RelatedPerson-MayJuneRelatedToKnut.json ==
+
+
+== fsh-generated/resources/RelatedPerson-MayJuneRelatedToOdd.json ==
+
+
+== fsh-generated/resources/RelatedPerson-MayJuneRelatedToSchwendlund.json ==
+
+
+== fsh-generated/resources/RelatedPerson-MayJuneRelatedToSille.json ==
+
+
+== fsh-generated/resources/RelatedPerson-MayJuneRelatedToSverre.json ==
+
+
+== fsh-generated/resources/RelatedPerson-MayJuneRelatedToTorre.json ==
+
+
+== fsh-generated/resources/RelatedPerson-NancyGuardianOfAage.json ==
+
+
+== fsh-generated/resources/RelatedPerson-NancyGuardianOfBrita.json ==
+
+
+== fsh-generated/resources/RelatedPerson-NancyRelatedToBrita.json ==
+
+
+== fsh-generated/resources/RelatedPerson-NancyRelatedToGitte.json ==
+
+
+== fsh-generated/resources/RelatedPerson-NancyRelatedToKirsten.json ==
+
+
+== fsh-generated/resources/RelatedPerson-NancyRelatedToMax.json ==
+
+
+== fsh-generated/resources/RelatedPerson-NancyRelatedToRuddi.json ==
+
+
+== fsh-generated/resources/RelatedPerson-RuddiGuardianOfRikke.json ==
+
+
+== fsh-generated/resources/RelatedPerson-SchwendlundRelatedToKnut.json ==
+
+
+== fsh-generated/resources/RelatedPerson-SchwendlundRelatedToOdd.json ==
+
+
+== fsh-generated/resources/RelatedPerson-SchwendlundRelatedToSille.json ==
+
+
+== fsh-generated/resources/RelatedPerson-SchwendlundRelatedToSverre.json ==
+
+
+== fsh-generated/resources/RelatedPerson-SchwendlundRelatedToTorre.json ==
+
+
+== fsh-generated/resources/RelatedPerson-TwoRelations.json ==
+
+
+== fsh-generated/resources/ServiceRequest-HenvisningFraLageTilSygehus.json ==
+
+
+== fsh-generated/resources/ServiceRequest-JohnsServiceRequest.json ==
+INFORMATION: ServiceRequest/JohnsServiceRequest: ServiceRequest.priority: Reference to draft CodeSystem http://hl7.org/fhir/request-priority|4.0.1 from active ValueSet http://hl7.dk/fhir/core/ValueSet/dk-core-priority-codes|3.8.0
+ERROR: ServiceRequest/JohnsServiceRequest: ServiceRequest.reasonCode[0].coding[0].display: Wrong Display Name 'Kronisk sår i hud' for http://hl7.org/fhir/sid/icpc-2#S97. Valid display is 'Chronic ulcer skin' (for the language(s) 'da')
+
+
+== fsh-generated/resources/ServiceRequest-MaxServiceRequest.json ==
+INFORMATION: ServiceRequest/MaxServiceRequest: ServiceRequest.priority: Reference to draft CodeSystem http://hl7.org/fhir/request-priority|4.0.1 from active ValueSet http://hl7.dk/fhir/core/ValueSet/dk-core-priority-codes|3.8.0
+
+
+== fsh-generated/resources/StructureDefinition-ConditionLastAssertedDate.json ==
+INFORMATION: Resource: The resource StructureDefinition/ConditionLastAssertedDate could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/StructureDefinition-NotFollowedAnymore.json ==
+INFORMATION: Resource: The resource StructureDefinition/NotFollowedAnymore could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+WARNING: StructureDefinition.where(url = 'http://hl7.dk/fhir/core/StructureDefinition/NotFollowedAnymore'): The Implementation Guide contains no examples for this extension
+
+
+== fsh-generated/resources/StructureDefinition-dk-core-RegionalSubDivisionCodes.json ==
+INFORMATION: Resource: The resource StructureDefinition/dk-core-RegionalSubDivisionCodes could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/StructureDefinition-dk-core-authorization-identifier.json ==
+INFORMATION: Resource: The resource StructureDefinition/dk-core-authorization-identifier could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/StructureDefinition-dk-core-basic-observation.json ==
+INFORMATION: StructureDefinition/dk-core-basic-observation: StructureDefinition.snapshot.element[4].binding.extension[0]: The extension http://hl7.org/fhir/StructureDefinition/elementdefinition-maxValueSet|5.4.0 is deprecated with the note: 'Use additionalBinding extension or element instead'
+INFORMATION: Resource: The resource StructureDefinition/dk-core-basic-observation could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/StructureDefinition-dk-core-care-provider.json ==
+INFORMATION: Resource: The resource StructureDefinition/dk-core-care-provider could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/StructureDefinition-dk-core-condition.json ==
+WARNING: StructureDefinition/dk-core-condition: StructureDefinition.snapshot.element[8].type[0].profile[0]: There are multiple different potential matches for the url 'http://hl7.org/fhir/StructureDefinition/condition-dueTo'. It might be a good idea to fix to the correct version to reduce the likelihood of a wrong version being selected by an implementation/implementer, or use the [IG Parameter `pin-canonicals`](https://hl7.org/fhir/tools/CodeSystem-ig-parameters.html). Using version '5.4.0', found versions: 4.0.1 (from hl7.fhir.r4.core#4.0.1), 5.2.0 (from hl7.fhir.uv.extensions.r4#5.2.0), 5.3.0 (from hl7.fhir.uv.extensions.r4#5.3.0), 5.4.0 (from hl7.fhir.uv.extensions.r4#5.4.0). Suggested fix: change the canonical reference from 'http://hl7.org/fhir/StructureDefinition/condition-dueTo' to 'http://hl7.org/fhir/StructureDefinition/condition-dueTo|5.4.0'
+WARNING: StructureDefinition/dk-core-condition: StructureDefinition.differential.element[2].type[0].profile[0]: There are multiple different potential matches for the url 'http://hl7.org/fhir/StructureDefinition/condition-dueTo'. It might be a good idea to fix to the correct version to reduce the likelihood of a wrong version being selected by an implementation/implementer, or use the [IG Parameter `pin-canonicals`](https://hl7.org/fhir/tools/CodeSystem-ig-parameters.html). Using version '5.4.0', found versions: 4.0.1 (from hl7.fhir.r4.core#4.0.1), 5.2.0 (from hl7.fhir.uv.extensions.r4#5.2.0), 5.3.0 (from hl7.fhir.uv.extensions.r4#5.3.0), 5.4.0 (from hl7.fhir.uv.extensions.r4#5.4.0). Suggested fix: change the canonical reference from 'http://hl7.org/fhir/StructureDefinition/condition-dueTo' to 'http://hl7.org/fhir/StructureDefinition/condition-dueTo|5.4.0'
+INFORMATION: Resource: The resource StructureDefinition/dk-core-condition could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/StructureDefinition-dk-core-cpr-identifier.json ==
+INFORMATION: Resource: The resource StructureDefinition/dk-core-cpr-identifier could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/StructureDefinition-dk-core-cvr-identifier.json ==
+INFORMATION: Resource: The resource StructureDefinition/dk-core-cvr-identifier could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/StructureDefinition-dk-core-d-ecpr-identifier.json ==
+INFORMATION: Resource: The resource StructureDefinition/dk-core-d-ecpr-identifier could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/StructureDefinition-dk-core-diagnostic-report.json ==
+INFORMATION: Resource: The resource StructureDefinition/dk-core-diagnostic-report could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/StructureDefinition-dk-core-encounter.json ==
+WARNING: StructureDefinition/dk-core-encounter: StructureDefinition.snapshot.element[60].binding.valueSet: There are multiple different potential matches for the url 'http://terminology.hl7.org/ValueSet/v2-0092'. It might be a good idea to fix to the correct version to reduce the likelihood of a wrong version being selected by an implementation/implementer, or use the [IG Parameter `pin-canonicals`](https://hl7.org/fhir/tools/CodeSystem-ig-parameters.html). Using version '3.0.0', found versions: 2.0.0 (from hl7.terminology.r4#6.5.0), 3.0.0 (from hl7.terminology.r4#7.3.0). Suggested fix: change the canonical reference from 'http://terminology.hl7.org/ValueSet/v2-0092' to 'http://terminology.hl7.org/ValueSet/v2-0092|3.0.0'
+INFORMATION: Resource: The resource StructureDefinition/dk-core-encounter could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/StructureDefinition-dk-core-endpoint.json ==
+INFORMATION: Resource: The resource StructureDefinition/dk-core-endpoint could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/StructureDefinition-dk-core-gln-identifier.json ==
+INFORMATION: Resource: The resource StructureDefinition/dk-core-gln-identifier could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/StructureDefinition-dk-core-immunization.json ==
+INFORMATION: Resource: The resource StructureDefinition/dk-core-immunization could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/StructureDefinition-dk-core-kombit-org-identifier.json ==
+INFORMATION: Resource: The resource StructureDefinition/dk-core-kombit-org-identifier could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/StructureDefinition-dk-core-location.json ==
+WARNING: StructureDefinition/dk-core-location: StructureDefinition.snapshot.element[11].binding.valueSet: There are multiple different potential matches for the url 'http://terminology.hl7.org/ValueSet/v2-0116'. It might be a good idea to fix to the correct version to reduce the likelihood of a wrong version being selected by an implementation/implementer, or use the [IG Parameter `pin-canonicals`](https://hl7.org/fhir/tools/CodeSystem-ig-parameters.html). Using version '3.0.0', found versions: 2.0.0 (from hl7.terminology.r4#6.5.0), 3.0.0 (from hl7.terminology.r4#7.3.0). Suggested fix: change the canonical reference from 'http://terminology.hl7.org/ValueSet/v2-0116' to 'http://terminology.hl7.org/ValueSet/v2-0116|3.0.0'
+INFORMATION: Resource: The resource StructureDefinition/dk-core-location could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/StructureDefinition-dk-core-minimaldocumentreference.json ==
+INFORMATION: Resource: The resource StructureDefinition/dk-core-minimaldocumentreference could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/StructureDefinition-dk-core-municipalityCodes.json ==
+INFORMATION: Resource: The resource StructureDefinition/dk-core-municipalityCodes could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/StructureDefinition-dk-core-observation.json ==
+INFORMATION: Resource: The resource StructureDefinition/dk-core-observation could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/StructureDefinition-dk-core-organization.json ==
+INFORMATION: Resource: The resource StructureDefinition/dk-core-organization could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/StructureDefinition-dk-core-patient.json ==
+WARNING: StructureDefinition/dk-core-patient: StructureDefinition.snapshot.element[34].type[0].profile[0]: There are multiple different potential matches for the url 'http://hl7.org/fhir/StructureDefinition/address-official'. It might be a good idea to fix to the correct version to reduce the likelihood of a wrong version being selected by an implementation/implementer, or use the [IG Parameter `pin-canonicals`](https://hl7.org/fhir/tools/CodeSystem-ig-parameters.html). Using version '5.4.0', found versions: 5.2.0 (from hl7.fhir.uv.extensions.r4#5.2.0), 5.3.0 (from hl7.fhir.uv.extensions.r4#5.3.0), 5.4.0 (from hl7.fhir.uv.extensions.r4#5.4.0). Suggested fix: change the canonical reference from 'http://hl7.org/fhir/StructureDefinition/address-official' to 'http://hl7.org/fhir/StructureDefinition/address-official|5.4.0'
+WARNING: StructureDefinition/dk-core-patient: StructureDefinition.differential.element[12].type[0].profile[0]: There are multiple different potential matches for the url 'http://hl7.org/fhir/StructureDefinition/address-official'. It might be a good idea to fix to the correct version to reduce the likelihood of a wrong version being selected by an implementation/implementer, or use the [IG Parameter `pin-canonicals`](https://hl7.org/fhir/tools/CodeSystem-ig-parameters.html). Using version '5.4.0', found versions: 5.2.0 (from hl7.fhir.uv.extensions.r4#5.2.0), 5.3.0 (from hl7.fhir.uv.extensions.r4#5.3.0), 5.4.0 (from hl7.fhir.uv.extensions.r4#5.4.0). Suggested fix: change the canonical reference from 'http://hl7.org/fhir/StructureDefinition/address-official' to 'http://hl7.org/fhir/StructureDefinition/address-official|5.4.0'
+INFORMATION: Resource: The resource StructureDefinition/dk-core-patient could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/StructureDefinition-dk-core-person-servicerequest.json ==
+INFORMATION: Resource: The resource StructureDefinition/dk-core-person-servicerequest could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/StructureDefinition-dk-core-planned-end-date.json ==
+INFORMATION: Resource: The resource StructureDefinition/dk-core-planned-end-date could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/StructureDefinition-dk-core-planned-start-date.json ==
+INFORMATION: Resource: The resource StructureDefinition/dk-core-planned-start-date could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/StructureDefinition-dk-core-practitioner.json ==
+INFORMATION: Resource: The resource StructureDefinition/dk-core-practitioner could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/StructureDefinition-dk-core-practitioner-role.json ==
+INFORMATION: Resource: The resource StructureDefinition/dk-core-practitioner-role could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/StructureDefinition-dk-core-producent-id.json ==
+INFORMATION: Resource: The resource StructureDefinition/dk-core-producent-id could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/StructureDefinition-dk-core-related-person.json ==
+INFORMATION: Resource: The resource StructureDefinition/dk-core-related-person could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/StructureDefinition-dk-core-sor-identifier.json ==
+INFORMATION: Resource: The resource StructureDefinition/dk-core-sor-identifier could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/StructureDefinition-dk-core-x-ecpr-identifier.json ==
+INFORMATION: Resource: The resource StructureDefinition/dk-core-x-ecpr-identifier could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/StructureDefinition-ipa-dk-core-condition.json ==
+WARNING: StructureDefinition/ipa-dk-core-condition: StructureDefinition.snapshot.element[8].type[0].profile[0]: There are multiple different potential matches for the url 'http://hl7.org/fhir/StructureDefinition/condition-dueTo'. It might be a good idea to fix to the correct version to reduce the likelihood of a wrong version being selected by an implementation/implementer, or use the [IG Parameter `pin-canonicals`](https://hl7.org/fhir/tools/CodeSystem-ig-parameters.html). Using version '5.4.0', found versions: 4.0.1 (from hl7.fhir.r4.core#4.0.1), 5.2.0 (from hl7.fhir.uv.extensions.r4#5.2.0), 5.3.0 (from hl7.fhir.uv.extensions.r4#5.3.0), 5.4.0 (from hl7.fhir.uv.extensions.r4#5.4.0). Suggested fix: change the canonical reference from 'http://hl7.org/fhir/StructureDefinition/condition-dueTo' to 'http://hl7.org/fhir/StructureDefinition/condition-dueTo|5.4.0'
+INFORMATION: Resource: The resource StructureDefinition/ipa-dk-core-condition could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+WARNING: StructureDefinition.where(url = 'http://hl7.dk/fhir/core/StructureDefinition/ipa-dk-core-condition'): The Implementation Guide contains no examples for this profile
+
+
+== fsh-generated/resources/StructureDefinition-ipa-dk-core-observation.json ==
+INFORMATION: Resource: The resource StructureDefinition/ipa-dk-core-observation could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/StructureDefinition-ipa-dk-core-patient.json ==
+WARNING: StructureDefinition/ipa-dk-core-patient: StructureDefinition.snapshot.element[34].type[0].profile[0]: There are multiple different potential matches for the url 'http://hl7.org/fhir/StructureDefinition/address-official'. It might be a good idea to fix to the correct version to reduce the likelihood of a wrong version being selected by an implementation/implementer, or use the [IG Parameter `pin-canonicals`](https://hl7.org/fhir/tools/CodeSystem-ig-parameters.html). Using version '5.4.0', found versions: 5.2.0 (from hl7.fhir.uv.extensions.r4#5.2.0), 5.3.0 (from hl7.fhir.uv.extensions.r4#5.3.0), 5.4.0 (from hl7.fhir.uv.extensions.r4#5.4.0). Suggested fix: change the canonical reference from 'http://hl7.org/fhir/StructureDefinition/address-official' to 'http://hl7.org/fhir/StructureDefinition/address-official|5.4.0'
+INFORMATION: Resource: The resource StructureDefinition/ipa-dk-core-patient could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+INFORMATION: StructureDefinition.where(url = 'http://hl7.dk/fhir/core/StructureDefinition/ipa-dk-core-patient'): The Implementation Guide contains no explicitly linked examples for this profile
+
+
+== fsh-generated/resources/StructureDefinition-ipa-dk-core-practitioner.json ==
+INFORMATION: Resource: The resource StructureDefinition/ipa-dk-core-practitioner could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+WARNING: StructureDefinition.where(url = 'http://hl7.dk/fhir/core/StructureDefinition/ipa-dk-core-practitioner'): The Implementation Guide contains no examples for this profile
+
+
+== fsh-generated/resources/StructureDefinition-ipa-dk-core-practitionerrole.json ==
+INFORMATION: Resource: The resource StructureDefinition/ipa-dk-core-practitionerrole could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+WARNING: StructureDefinition.where(url = 'http://hl7.dk/fhir/core/StructureDefinition/ipa-dk-core-practitionerrole'): The Implementation Guide contains no examples for this profile
+
+
+== fsh-generated/resources/ValueSet-DkCoreDeCPRValueSet.json ==
+WARNING: Resource: The resource ValueSet/DkCoreDeCPRValueSet should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/ValueSet-DkCoreProfessionGroupValueSet.json ==
+WARNING: Resource: The resource ValueSet/DkCoreProfessionGroupValueSet should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/ValueSet-dk-core-IEEEBasicObservation.json ==
+WARNING: Resource: The resource ValueSet/dk-core-IEEEBasicObservation should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/ValueSet-dk-core-LoincBasicObservation.json ==
+WARNING: Resource: The resource ValueSet/dk-core-LoincBasicObservation should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/ValueSet-dk-core-LoincDiagnosticDocumentTypes.json ==
+WARNING: Resource: The resource ValueSet/dk-core-LoincDiagnosticDocumentTypes should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/ValueSet-dk-core-LoincLabStudyTypes.json ==
+WARNING: Resource: The resource ValueSet/dk-core-LoincLabStudyTypes should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/ValueSet-dk-core-MunicipalityCodes.json ==
+WARNING: Resource: The resource ValueSet/dk-core-MunicipalityCodes should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/ValueSet-dk-core-NPUBasicObservation.json ==
+WARNING: Resource: The resource ValueSet/dk-core-NPUBasicObservation should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/ValueSet-dk-core-RegionalSubDivisionCodes.json ==
+ERROR: ValueSet/dk-core-RegionalSubDivisionCodes: ValueSet.compose.include[0].concept[5]: The code 'DK-86' is not valid in the system urn:iso:std:iso:3166:-2 (Unknown code 'DK-86' in the CodeSystem 'urn:iso:std:iso:3166:-2' version '2021')
+WARNING: Resource: The resource ValueSet/dk-core-RegionalSubDivisionCodes should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/ValueSet-dk-core-RelatedPersonRelationshipTypes.json ==
+INFORMATION: ValueSet.compose.include[0]: Pinned the version of http://terminology.hl7.org/CodeSystem/v3-RoleCode to 4.0.0 from choices of 2.2.0 (hl7.fhir.uv.xver-r5.r4#0.1.0), 3.0.0 (hl7.terminology.r4#6.2.0), 4.0.0 (hl7.terminology.r4#7.5.0)
+WARNING: Resource: The resource ValueSet/dk-core-RelatedPersonRelationshipTypes should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/ValueSet-dk-core-SCTBasicObservation.json ==
+WARNING: Resource: The resource ValueSet/dk-core-SCTBasicObservation should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/ValueSet-dk-core-SCTLaboratorySpecialities.json ==
+WARNING: Resource: The resource ValueSet/dk-core-SCTLaboratorySpecialities should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/ValueSet-dk-core-TechniquesSCTCodes.json ==
+WARNING: Resource: The resource ValueSet/dk-core-TechniquesSCTCodes should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/ValueSet-dk-core-UCUM-BasicUnits.json ==
+WARNING: Resource: The resource ValueSet/dk-core-UCUM-BasicUnits should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/ValueSet-dk-core-address-type.json ==
+INFORMATION: ValueSet.compose.include[0]: Pinned the version of http://hl7.org/fhir/address-type to 4.0.1 from choices of 4.0.1 (hl7.fhir.r4.core#4.0.1), 5.0.0 (hl7.fhir.uv.xver-r5.r4#0.1.0)
+WARNING: Resource: The resource ValueSet/dk-core-address-type should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/ValueSet-dk-core-address-use.json ==
+INFORMATION: ValueSet.compose.include[0]: Pinned the version of http://hl7.org/fhir/address-use to 4.0.1 from choices of 4.0.1 (hl7.fhir.r4.core#4.0.1), 5.0.0 (hl7.fhir.uv.xver-r5.r4#0.1.0)
+WARNING: Resource: The resource ValueSet/dk-core-address-use should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/ValueSet-dk-core-administrative-gender.json ==
+INFORMATION: ValueSet.compose.include[0]: Pinned the version of http://hl7.org/fhir/administrative-gender to 4.0.1 from choices of 4.0.1 (hl7.fhir.r4.core#4.0.1), 5.0.0 (hl7.fhir.uv.xver-r5.r4#0.1.0)
+WARNING: Resource: The resource ValueSet/dk-core-administrative-gender should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/ValueSet-dk-core-care-team-status.json ==
+INFORMATION: ValueSet.compose.include[0]: Pinned the version of http://hl7.org/fhir/care-team-status to 4.0.1 from choices of 4.0.1 (hl7.fhir.r4.core#4.0.1), 5.0.0 (hl7.fhir.uv.xver-r5.r4#0.1.0)
+WARNING: Resource: The resource ValueSet/dk-core-care-team-status should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/ValueSet-dk-core-consent-state-codes.json ==
+INFORMATION: ValueSet.compose.include[0]: Pinned the version of http://hl7.org/fhir/consent-state-codes to 4.0.1 from choices of 4.0.1 (hl7.fhir.r4.core#4.0.1), 5.0.0 (hl7.fhir.uv.xver-r5.r4#0.1.0)
+WARNING: Resource: The resource ValueSet/dk-core-consent-state-codes should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/ValueSet-dk-core-days-of-week.json ==
+INFORMATION: ValueSet.compose.include[0]: Pinned the version of http://hl7.org/fhir/days-of-week to 4.0.1 from choices of 4.0.1 (hl7.fhir.r4.core#4.0.1), 5.0.0 (hl7.fhir.uv.xver-r5.r4#0.1.0)
+WARNING: Resource: The resource ValueSet/dk-core-days-of-week should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/ValueSet-dk-core-diagnosis-codes.json ==
+WARNING: ValueSet/dk-core-diagnosis-codes: ValueSet.compose.exclude[0].filter[0]: The property 'kind' is not known for the system 'http://hl7.org/fhir/sid/icd-10', so may not be understood by the terminology ecosystem. Known properties for this system: concept,code,status,inactive,effectiveDate,deprecationDate,retirementDate,notSelectable,synonym,comment,itemWeight
+WARNING: ValueSet/dk-core-diagnosis-codes: ValueSet.compose.exclude[1].filter[0]: The property 'kind' is not known for the system 'http://hl7.org/fhir/sid/icd-10', so may not be understood by the terminology ecosystem. Known properties for this system: concept,code,status,inactive,effectiveDate,deprecationDate,retirementDate,notSelectable,synonym,comment,itemWeight
+WARNING: Resource: The resource ValueSet/dk-core-diagnosis-codes should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/ValueSet-dk-core-document-event-codes.json ==
+INFORMATION: ValueSet/dk-core-document-event-codes: ValueSet.compose.include[0]: The value set references CodeSystem 'urn:oid:1.2.208.176.2.4' which has status 'fragment'
+WARNING: Resource: The resource ValueSet/dk-core-document-event-codes should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/ValueSet-dk-core-encounter-priority.json ==
+INFORMATION: ValueSet.compose.include[0]: Pinned the version of http://terminology.hl7.org/CodeSystem/v3-ActPriority to 5.0.0 from choices of 2.1.0 (hl7.fhir.uv.xver-r5.r4#0.1.0), 3.0.0 (hl7.terminology.r4#6.2.0), 4.0.0 (hl7.terminology.r4#7.1.0), 5.0.0 (hl7.terminology.r4#7.5.0)
+WARNING: Resource: The resource ValueSet/dk-core-encounter-priority should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/ValueSet-dk-core-episode-of-care-status.json ==
+INFORMATION: ValueSet.compose.include[0]: Pinned the version of http://hl7.org/fhir/episode-of-care-status to 4.0.1 from choices of 4.0.1 (hl7.fhir.r4.core#4.0.1), 5.0.0 (hl7.fhir.uv.xver-r5.r4#0.1.0)
+WARNING: Resource: The resource ValueSet/dk-core-episode-of-care-status should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/ValueSet-dk-core-icpc2-codes.json ==
+WARNING: Resource: The resource ValueSet/dk-core-icpc2-codes should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/ValueSet-dk-core-practice-setting-code.json ==
+WARNING: ValueSet/dk-core-practice-setting-code: ValueSet.compose.include[0].concept[32]: The concept '394812008' has a status of inactive and its use should be reviewed
+WARNING: Resource: The resource ValueSet/dk-core-practice-setting-code should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/ValueSet-dk-core-practice-setting-exclude-lab-code.json ==
+WARNING: Resource: The resource ValueSet/dk-core-practice-setting-exclude-lab-code should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/ValueSet-dk-core-priority-codes.json ==
+WARNING: ValueSet/dk-core-priority-codes: ValueSet.compose.exclude[0].system: There are multiple different potential matches for the url 'http://hl7.org/fhir/request-priority'. It might be a good idea to fix to the correct version to reduce the likelihood of a wrong version being selected by an implementation/implementer, or use the [IG Parameter `pin-canonicals`](https://hl7.org/fhir/tools/CodeSystem-ig-parameters.html). Using version '4.0.1', found versions: 4.0.1 (from hl7.fhir.r4.core#4.0.1), 5.0.0 (from hl7.fhir.uv.xver-r5.r4#0.1.0). Suggested fix: change the canonical reference from 'http://hl7.org/fhir/request-priority' to 'http://hl7.org/fhir/request-priority|4.0.1'
+INFORMATION: ValueSet/dk-core-priority-codes: ValueSet.compose.exclude[0].concept[0]: Reference to draft CodeSystem http://hl7.org/fhir/request-priority|4.0.1 from active ValueSet http://hl7.dk/fhir/core/ValueSet/dk-core-priority-codes|3.8.0
+INFORMATION: ValueSet/dk-core-priority-codes: ValueSet.compose.exclude[0].concept[1]: Reference to draft CodeSystem http://hl7.org/fhir/request-priority|4.0.1 from active ValueSet http://hl7.dk/fhir/core/ValueSet/dk-core-priority-codes|3.8.0
+WARNING: Resource: The resource ValueSet/dk-core-priority-codes should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/ValueSet-dk-core-publication-status.json ==
+INFORMATION: ValueSet.compose.include[0]: Pinned the version of http://hl7.org/fhir/publication-status to 4.0.1 from choices of 4.0.1 (hl7.fhir.r4.core#4.0.1), 5.0.0 (hl7.fhir.uv.xver-r5.r4#0.1.0)
+WARNING: Resource: The resource ValueSet/dk-core-publication-status should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/ValueSet-dk-core-request-status.json ==
+INFORMATION: ValueSet.compose.include[0]: Pinned the version of http://hl7.org/fhir/request-status to 4.0.1 from choices of 4.0.1 (hl7.fhir.r4.core#4.0.1), 5.0.0 (hl7.fhir.uv.xver-r5.r4#0.1.0)
+WARNING: Resource: The resource ValueSet/dk-core-request-status should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/ValueSet-dk-core-servicerequest-codes.json ==
+WARNING: ValueSet/dk-core-servicerequest-codes: ValueSet.compose.include[0].concept[32]: The concept '394812008' has a status of inactive and its use should be reviewed
+WARNING: Resource: The resource ValueSet/dk-core-servicerequest-codes should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/ValueSet-dk-core-sks-observation-codes.json ==
+INFORMATION: ValueSet/dk-core-sks-observation-codes: ValueSet.compose.include[0]: The value set references CodeSystem 'urn:oid:1.2.208.176.2.4' which has status 'fragment'
+INFORMATION: ValueSet/dk-core-sks-observation-codes: ValueSet.compose.include[1]: The value set references CodeSystem 'urn:oid:1.2.208.176.2.4' which has status 'fragment'
+INFORMATION: ValueSet/dk-core-sks-observation-codes: ValueSet.compose.include[2]: The value set references CodeSystem 'urn:oid:1.2.208.176.2.4' which has status 'fragment'
+WARNING: Resource: The resource ValueSet/dk-core-sks-observation-codes should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+INFORMATION: ValueSet.where(id = 'dk-core-sks-observation-codes'): The value set expansion is too large, and only a subset has been displayed
+
+
+== fsh-generated/resources/ValueSet-dk-core-vaccine-atc-codes.json ==
+WARNING: Resource: The resource ValueSet/dk-core-vaccine-atc-codes should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/ValueSet-dk-marital-status.json ==
+WARNING: Resource: The resource ValueSet/dk-marital-status should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/ValueSet-extended-patient-contactrelationship.json ==
+INFORMATION: ValueSet.compose.include[0]: Pinned the version of http://terminology.hl7.org/CodeSystem/v2-0131 to 3.0.0 from choices of 2.0.0 (hl7.terminology.r4#6.2.0), 2.1.0 (hl7.fhir.uv.xver-r5.r4#0.1.0), 3.0.0 (hl7.terminology.r4#7.5.0)
+WARNING: Resource: The resource ValueSet/extended-patient-contactrelationship should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/ValueSet-sor-organization-type.json ==
+WARNING: ValueSet/sor-organization-type: ValueSet.compose.include[0].concept[0]: The concept '554221000005108' has a status of inactive and its use should be reviewed
+WARNING: ValueSet/sor-organization-type: ValueSet.compose.include[0].concept[1]: The concept '546821000005103' has a status of inactive and its use should be reviewed
+WARNING: ValueSet/sor-organization-type: ValueSet.compose.include[0].concept[2]: The concept '547011000005103' has a status of inactive and its use should be reviewed
+WARNING: ValueSet/sor-organization-type: ValueSet.compose.include[0].concept[3]: The concept '546811000005109' has a status of inactive and its use should be reviewed
+WARNING: ValueSet/sor-organization-type: ValueSet.compose.include[0].concept[6]: The concept '550641000005106' has a status of inactive and its use should be reviewed
+WARNING: ValueSet/sor-organization-type: ValueSet.compose.include[0].concept[15]: The concept '550681000005102' has a status of inactive and its use should be reviewed
+WARNING: ValueSet/sor-organization-type: ValueSet.compose.include[0].concept[18]: The concept '554231000005106' has a status of inactive and its use should be reviewed
+WARNING: ValueSet/sor-organization-type: ValueSet.compose.include[0].concept[50]: The concept '557671000005101' has a status of inactive and its use should be reviewed
+WARNING: Resource: The resource ValueSet/sor-organization-type should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+

@@ -1,0 +1,18 @@
+{
+  "resourceType" : "ValueSet",
+  "id" : "e1c90317-2342-4c37-ad10-da55cd80f726-53",
+  "url" : "http://hl7.org/fhir/comparison/ValueSet/e1c90317-2342-4c37-ad10-da55cd80f726-53",
+  "name" : "UnionManifestationAndSymptomCodesAndManifestationAndSymptomCodes",
+  "title" : "Union of Manifestation and Symptom Codes And Manifestation and Symptom Codes",
+  "status" : "draft",
+  "date" : "2026-12-09T19:40:29+01:00",
+  "compose" : {
+    "include" : [{
+      "filter" : [{
+        "property" : "concept",
+        "op" : "is-a",
+        "value" : "404684003"
+      }]
+    }]
+  }
+}

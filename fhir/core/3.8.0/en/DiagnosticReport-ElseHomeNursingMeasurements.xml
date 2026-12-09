@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<DiagnosticReport xmlns="http://hl7.org/fhir">
+  <id value="ElseHomeNursingMeasurements"/>
+  <meta>
+    <profile value="http://hl7.dk/fhir/core/StructureDefinition/dk-core-diagnostic-report"/>
+  </meta>
+  <language value="en"/>
+  <text>
+    <status value="generated"/>
+  </text>
+  <status value="final"/>
+  <category>
+    <coding>
+      <system value="http://snomed.info/sct"/>
+      <version value="http://snomed.info/sct/554471000005108"/>
+      <code value="658161000005107"/>
+      <display value="hjemmesygepleje"/>
+    </coding>
+  </category>
+  <code>
+    <coding>
+      <system value="http://loinc.org"/>
+      <code value="11506-3"/>
+      <display value="Progress note"/>
+    </coding>
+  </code>
+  <subject>
+    <reference value="Patient/else"/>
+  </subject>
+  <effectiveDateTime value="2023-09-12T17:45:00.000Z"/>
+  <performer>
+    <reference value="Practitioner/SidselSygeplejerske"/>
+  </performer>
+  <result>
+    <reference value="Observation/ElseConsciousness"/>
+  </result>
+  <result>
+    <reference value="Observation/ElseBloodPressure"/>
+  </result>
+  <result>
+    <reference value="Observation/ElseBodyTemperature"/>
+  </result>
+  <result>
+    <reference value="Observation/ElseHeartRate"/>
+  </result>
+  <result>
+    <reference value="Observation/ElseRespirationRate"/>
+  </result>
+  <result>
+    <reference value="Observation/ElsesTOBSscore"/>
+  </result>
+  <result>
+    <reference value="Observation/ElseUrinStix"/>
+  </result>
+  <conclusion value="Elses lidt høje TOBS og leukocytter i urin gør det nødvendigt med lægetilsyn snarest."/>
+</DiagnosticReport>

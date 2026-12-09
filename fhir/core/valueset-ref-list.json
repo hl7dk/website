@@ -1,7 +1,7 @@
 {
   "codeSystems" : [{
     "url" : "http://hl7.dk/fhir/core/ValueSet/DkCoreDeCPRValueSet",
-    "version" : "3.7.0",
+    "version" : "3.8.0",
     "status" : "active",
     "name" : "DkCoreDeCPRValueSet",
     "title" : "DK D-eCPR OID values",
@@ -13,7 +13,7 @@
   },
   {
     "url" : "http://hl7.dk/fhir/core/ValueSet/DkCoreProfessionGroupValueSet",
-    "version" : "3.7.0",
+    "version" : "3.8.0",
     "status" : "active",
     "name" : "DkCoreProfessionGroupValueSet",
     "title" : "DK Profession Group",
@@ -25,7 +25,7 @@
   },
   {
     "url" : "http://hl7.dk/fhir/core/ValueSet/dk-core-IEEEBasicObservation",
-    "version" : "3.7.0",
+    "version" : "3.8.0",
     "status" : "active",
     "name" : "IEEEBasicObservation",
     "title" : "Dk Core IEEE Basic Observation",
@@ -37,7 +37,7 @@
   },
   {
     "url" : "http://hl7.dk/fhir/core/ValueSet/dk-core-LoincBasicObservation",
-    "version" : "3.7.0",
+    "version" : "3.8.0",
     "status" : "active",
     "name" : "LoincBasicObservation",
     "title" : "DK Core LOINC Basic Observations",
@@ -49,7 +49,7 @@
   },
   {
     "url" : "http://hl7.dk/fhir/core/ValueSet/dk-core-LoincDiagnosticDocumentTypes",
-    "version" : "3.7.0",
+    "version" : "3.8.0",
     "status" : "active",
     "name" : "LoincDiagnosticDocumentTypes",
     "title" : "DK Core LOINC Diagnostic Document Types",
@@ -61,7 +61,7 @@
   },
   {
     "url" : "http://hl7.dk/fhir/core/ValueSet/dk-core-LoincLabStudyTypes",
-    "version" : "3.7.0",
+    "version" : "3.8.0",
     "status" : "active",
     "name" : "LoincLabStudyTypes",
     "title" : "DK Core Laboratory study types",
@@ -73,7 +73,7 @@
   },
   {
     "url" : "http://hl7.dk/fhir/core/ValueSet/dk-core-MunicipalityCodes",
-    "version" : "3.7.0",
+    "version" : "3.8.0",
     "status" : "active",
     "name" : "MunicipalityCodes",
     "title" : "DK Municipality Codes",
@@ -82,12 +82,12 @@
     "http://hl7.dk/fhir/core/CodeSystem/dk-core-municipality-codes-greenland"],
     "uses" : {
     },
-    "StructureDefinition-dk-core-municipalityCodes.html" : "Danish Core Municipality codes",
-    "StructureDefinition-dk-core-organization.html" : "Danish Core Organization Profile"
+    "StructureDefinition-dk-core-organization.html" : "Danish Core Organization Profile",
+    "StructureDefinition-dk-core-municipalityCodes.html" : "Danish Core Municipality codes"
   },
   {
     "url" : "http://hl7.dk/fhir/core/ValueSet/dk-core-NPUBasicObservation",
-    "version" : "3.7.0",
+    "version" : "3.8.0",
     "status" : "active",
     "name" : "NPUBasicObservation",
     "title" : "DK Core NPU Basic Observation",
@@ -99,7 +99,7 @@
   },
   {
     "url" : "http://hl7.dk/fhir/core/ValueSet/dk-core-RegionalSubDivisionCodes",
-    "version" : "3.7.0",
+    "version" : "3.8.0",
     "status" : "active",
     "name" : "RegionalSubdivisionCodes",
     "title" : "DK Regional Subdivision Codes",
@@ -111,7 +111,7 @@
   },
   {
     "url" : "http://hl7.dk/fhir/core/ValueSet/dk-core-RelatedPersonRelationshipTypes",
-    "version" : "3.7.0",
+    "version" : "3.8.0",
     "status" : "active",
     "name" : "RelatedPersonRelationshipTypes",
     "title" : "DK Related Person Relationship Types",
@@ -125,7 +125,7 @@
   },
   {
     "url" : "http://hl7.dk/fhir/core/ValueSet/dk-core-SCTBasicObservation",
-    "version" : "3.7.0",
+    "version" : "3.8.0",
     "status" : "active",
     "name" : "SCTBasicObservation",
     "title" : "DK Core SNOMED CT Basic Observation",
@@ -137,7 +137,7 @@
   },
   {
     "url" : "http://hl7.dk/fhir/core/ValueSet/dk-core-SCTLaboratorySpecialities",
-    "version" : "3.7.0",
+    "version" : "3.8.0",
     "status" : "active",
     "name" : "SCTLaboratorySpecialities",
     "title" : "SNOMED CT Laboratory Specialities",
@@ -149,7 +149,7 @@
   },
   {
     "url" : "http://hl7.dk/fhir/core/ValueSet/dk-core-TechniquesSCTCodes",
-    "version" : "3.7.0",
+    "version" : "3.8.0",
     "status" : "active",
     "name" : "TechniquesSCTCodes",
     "title" : "DK TechniquesSCTCodes",
@@ -161,7 +161,7 @@
   },
   {
     "url" : "http://hl7.dk/fhir/core/ValueSet/dk-core-UCUM-BasicUnits",
-    "version" : "3.7.0",
+    "version" : "3.8.0",
     "status" : "active",
     "name" : "UCUMBasicUnits",
     "title" : "DK Core UCUM Basic Units",
@@ -172,8 +172,90 @@
     "StructureDefinition-dk-core-basic-observation.html" : "Danish Core Basic Observation Profile"
   },
   {
+    "url" : "http://hl7.dk/fhir/core/ValueSet/dk-core-address-type",
+    "version" : "3.8.0",
+    "status" : "active",
+    "name" : "DkCoreAddressType",
+    "title" : "DK Core Address Type",
+    "description" : "FHIR address-type value set with the Danish designation supplement applied.",
+    "systems" : ["http://hl7.org/fhir/address-type"]
+  },
+  {
+    "url" : "http://hl7.dk/fhir/core/ValueSet/dk-core-address-use",
+    "version" : "3.8.0",
+    "status" : "active",
+    "name" : "DkCoreAddressUse",
+    "title" : "DK Core Address Use",
+    "description" : "FHIR address-use value set with the Danish designation supplement applied.",
+    "systems" : ["http://hl7.org/fhir/address-use"]
+  },
+  {
+    "url" : "http://hl7.dk/fhir/core/ValueSet/dk-core-administrative-gender",
+    "version" : "3.8.0",
+    "status" : "active",
+    "name" : "DkCoreAdministrativeGender",
+    "title" : "DK Core Administrative Gender",
+    "description" : "FHIR administrative-gender value set with the Danish designation supplement applied.",
+    "systems" : ["http://hl7.org/fhir/administrative-gender"]
+  },
+  {
+    "url" : "http://hl7.dk/fhir/core/ValueSet/dk-core-care-team-status",
+    "version" : "3.8.0",
+    "status" : "active",
+    "name" : "DkCoreCareTeamStatus",
+    "title" : "DK Core Care Team Status",
+    "description" : "FHIR care-team-status value set with the Danish designation supplement applied.",
+    "systems" : ["http://hl7.org/fhir/care-team-status"]
+  },
+  {
+    "url" : "http://hl7.dk/fhir/core/ValueSet/dk-core-consent-state-codes",
+    "version" : "3.8.0",
+    "status" : "active",
+    "name" : "DkCoreConsentStateCodes",
+    "title" : "DK Core Consent State Codes",
+    "description" : "FHIR consent-state-codes value set with the Danish designation supplement applied.",
+    "systems" : ["http://hl7.org/fhir/consent-state-codes"]
+  },
+  {
+    "url" : "http://hl7.dk/fhir/core/ValueSet/dk-core-days-of-week",
+    "version" : "3.8.0",
+    "status" : "active",
+    "name" : "DkCoreDaysOfWeek",
+    "title" : "DK Core Days Of Week",
+    "description" : "FHIR days-of-week value set with the Danish designation supplement applied.",
+    "systems" : ["http://hl7.org/fhir/days-of-week"]
+  },
+  {
+    "url" : "http://hl7.dk/fhir/core/ValueSet/dk-core-diagnosis-codes",
+    "version" : "3.8.0",
+    "status" : "active",
+    "name" : "DkCoreDiagnosisCodes",
+    "title" : "DK Core Diagnosis Codes",
+    "description" : "Diagnosis codes usable in Denmark: international ICD-10 together with the Danish SKS-specific deviations and extensions to ICD-10 (codes that are not part of plain ICD-10). Excludes the non-codable ICD-10 grouping concepts (chapters and blocks).",
+    "systems" : ["http://hl7.org/fhir/sid/icd-10",
+    "http://hl7.dk/fhir/core/CodeSystem/icd10-danish-extensions"],
+    "uses" : {
+    },
+    "StructureDefinition-dk-core-minimaldocumentreference.html" : "Danish Core Minimal DocumentReference Profile",
+    "StructureDefinition-dk-core-condition.html" : "Danish Core Condition Profile",
+    "StructureDefinition-dk-core-observation.html" : "Danish Core Observation Profile",
+    "StructureDefinition-dk-core-person-servicerequest.html" : "Danish Core Person ServiceRequest Profile"
+  },
+  {
+    "url" : "http://hl7.dk/fhir/core/ValueSet/dk-core-document-event-codes",
+    "version" : "3.8.0",
+    "status" : "active",
+    "name" : "DkCoreDocumentEventCodes",
+    "title" : "DK Core Document Event Codes",
+    "description" : "SKS 'Forløbselement label' codes (the ALAL hierarchy) identifying the clinical area / care pathway a document relates to, for use in DocumentReference.context.event.",
+    "systems" : ["urn:oid:1.2.208.176.2.4"],
+    "uses" : {
+    },
+    "StructureDefinition-dk-core-minimaldocumentreference.html" : "Danish Core Minimal DocumentReference Profile"
+  },
+  {
     "url" : "http://hl7.dk/fhir/core/ValueSet/dk-core-encounter-priority",
-    "version" : "3.7.0",
+    "version" : "3.8.0",
     "status" : "active",
     "name" : "DkCoreEncounterPriority",
     "title" : "DK priority codes for encounters",
@@ -184,8 +266,30 @@
     "StructureDefinition-dk-core-encounter.html" : "Danish Core Encounter Profile"
   },
   {
+    "url" : "http://hl7.dk/fhir/core/ValueSet/dk-core-episode-of-care-status",
+    "version" : "3.8.0",
+    "status" : "active",
+    "name" : "DkCoreEpisodeOfCareStatus",
+    "title" : "DK Core Episode Of Care Status",
+    "description" : "FHIR episode-of-care-status value set with the Danish designation supplement applied.",
+    "systems" : ["http://hl7.org/fhir/episode-of-care-status"]
+  },
+  {
+    "url" : "http://hl7.dk/fhir/core/ValueSet/dk-core-icpc2-codes",
+    "version" : "3.8.0",
+    "status" : "active",
+    "name" : "DkCoreIcpc2Codes",
+    "title" : "DK Core ICPC-2 Codes",
+    "description" : "All codes from ICPC-2 (International Classification of Primary Care, second edition), used to code conditions and reasons for contact in primary care. ICPC-2 is copyright WONCA; this value set only references the code system and does not redistribute its content.",
+    "systems" : ["http://hl7.org/fhir/sid/icpc-2"],
+    "uses" : {
+    },
+    "StructureDefinition-dk-core-condition.html" : "Danish Core Condition Profile",
+    "StructureDefinition-dk-core-person-servicerequest.html" : "Danish Core Person ServiceRequest Profile"
+  },
+  {
     "url" : "http://hl7.dk/fhir/core/ValueSet/dk-core-practice-setting-code",
-    "version" : "3.7.0",
+    "version" : "3.8.0",
     "status" : "active",
     "name" : "SorPracticeSettingCode",
     "title" : "DK SOR Practice Setting Code",
@@ -193,12 +297,12 @@
     "systems" : ["http://snomed.info/sct"],
     "uses" : {
     },
-    "ValueSet-dk-core-practice-setting-exclude-lab-code.html" : "DK SOR Practice Setting Code excluding laboratory codes",
-    "StructureDefinition-dk-core-minimaldocumentreference.html" : "Danish Core Minimal DocumentReference Profile"
+    "StructureDefinition-dk-core-minimaldocumentreference.html" : "Danish Core Minimal DocumentReference Profile",
+    "ValueSet-dk-core-practice-setting-exclude-lab-code.html" : "DK SOR Practice Setting Code excluding laboratory codes"
   },
   {
     "url" : "http://hl7.dk/fhir/core/ValueSet/dk-core-practice-setting-exclude-lab-code",
-    "version" : "3.7.0",
+    "version" : "3.8.0",
     "status" : "active",
     "name" : "SorPracticeSettingCodeExcludingLab",
     "title" : "DK SOR Practice Setting Code excluding laboratory codes",
@@ -210,7 +314,7 @@
   },
   {
     "url" : "http://hl7.dk/fhir/core/ValueSet/dk-core-priority-codes",
-    "version" : "3.7.0",
+    "version" : "3.8.0",
     "status" : "active",
     "name" : "DkCorePriorityCodes",
     "title" : "DK priority codes",
@@ -221,8 +325,26 @@
     "StructureDefinition-dk-core-person-servicerequest.html" : "Danish Core Person ServiceRequest Profile"
   },
   {
+    "url" : "http://hl7.dk/fhir/core/ValueSet/dk-core-publication-status",
+    "version" : "3.8.0",
+    "status" : "active",
+    "name" : "DkCorePublicationStatus",
+    "title" : "DK Core Publication Status",
+    "description" : "FHIR publication-status value set with the Danish designation supplement applied.",
+    "systems" : ["http://hl7.org/fhir/publication-status"]
+  },
+  {
+    "url" : "http://hl7.dk/fhir/core/ValueSet/dk-core-request-status",
+    "version" : "3.8.0",
+    "status" : "active",
+    "name" : "DkCoreRequestStatus",
+    "title" : "DK Core Request Status",
+    "description" : "FHIR request-status value set with the Danish designation supplement applied.",
+    "systems" : ["http://hl7.org/fhir/request-status"]
+  },
+  {
     "url" : "http://hl7.dk/fhir/core/ValueSet/dk-core-servicerequest-codes",
-    "version" : "3.7.0",
+    "version" : "3.8.0",
     "status" : "active",
     "name" : "DkCoreServiceRequestCodes",
     "title" : "DK codes for ServiceRequest",
@@ -233,10 +355,34 @@
     "StructureDefinition-dk-core-person-servicerequest.html" : "Danish Core Person ServiceRequest Profile"
   },
   {
-    "url" : "http://hl7.dk/fhir/core/ValueSet/dk-marital-status",
-    "version" : "3.7.0",
+    "url" : "http://hl7.dk/fhir/core/ValueSet/dk-core-sks-observation-codes",
+    "version" : "3.8.0",
     "status" : "active",
-    "name" : null,
+    "name" : "DkCoreSksObservationCodes",
+    "title" : "DK Core SKS Observation Codes",
+    "description" : "SKS codes usable as observation/investigation codes: the procedure (pro), investigation (und) and result (res) registers of the Danish SKS classification. Diagnosis (dia) and ATC registers are deliberately excluded.",
+    "systems" : ["urn:oid:1.2.208.176.2.4"],
+    "uses" : {
+    },
+    "StructureDefinition-dk-core-observation.html" : "Danish Core Observation Profile"
+  },
+  {
+    "url" : "http://hl7.dk/fhir/core/ValueSet/dk-core-vaccine-atc-codes",
+    "version" : "3.8.0",
+    "status" : "active",
+    "name" : "VaccineATCCodes",
+    "title" : "DK Vaccine ATC Codes",
+    "description" : "WHO ATC codes for vaccines, being the codes that descend from J07, which is the root supertype concept for vaccines in the ATC classification.",
+    "systems" : ["http://www.whocc.no/atc"],
+    "uses" : {
+    },
+    "StructureDefinition-dk-core-immunization.html" : "Danish Core Immunization Profile"
+  },
+  {
+    "url" : "http://hl7.dk/fhir/core/ValueSet/dk-marital-status",
+    "version" : "3.8.0",
+    "status" : "active",
+    "name" : "DkMaritalStatus",
     "title" : "DK MaritalStatus",
     "description" : "This value set defines the set of codes that can be used to indicate the marital status of a person in Denmark.",
     "systems" : ["http://terminology.hl7.org/CodeSystem/v3-MaritalStatus",
@@ -248,7 +394,7 @@
   },
   {
     "url" : "http://hl7.dk/fhir/core/ValueSet/extended-patient-contactrelationship",
-    "version" : "3.7.0",
+    "version" : "3.8.0",
     "status" : "active",
     "name" : "ExtendedPatientContactRelationship",
     "title" : "DK Extended Patient Contact Relationship",
@@ -262,7 +408,7 @@
   },
   {
     "url" : "http://hl7.dk/fhir/core/ValueSet/sor-organization-type",
-    "version" : "3.7.0",
+    "version" : "3.8.0",
     "status" : "active",
     "name" : "SorOrganizationType",
     "title" : "DK SOR Organization Type",
@@ -270,8 +416,8 @@
     "systems" : ["http://snomed.info/sct"],
     "uses" : {
     },
-    "StructureDefinition-dk-core-organization.html" : "Danish Core Organization Profile",
-    "StructureDefinition-dk-core-minimaldocumentreference.html" : "Danish Core Minimal DocumentReference Profile"
+    "StructureDefinition-dk-core-minimaldocumentreference.html" : "Danish Core Minimal DocumentReference Profile",
+    "StructureDefinition-dk-core-organization.html" : "Danish Core Organization Profile"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/condition-code",
@@ -303,20 +449,6 @@
     "ValueSet-dk-marital-status.html" : "DK MaritalStatus"
   },
   {
-    "url" : "http://hl7.org/fhir/ValueSet/patient-contactrelationship",
-    "version" : "4.0.1",
-    "status" : "active",
-    "name" : "PatientContactRelationship",
-    "title" : "Patient Contact Relationship ",
-    "description" : "The nature of the relationship between the patient and the contact person.",
-    "systems" : ["http://terminology.hl7.org/CodeSystem/v2-0131"],
-    "oids" : ["2.16.840.1.113883.4.642.3.1130"],
-    "sources" : ["2.16.840.1.113883.4.642.3.1130"],
-    "uses" : {
-    },
-    "ValueSet-extended-patient-contactrelationship.html" : "DK Extended Patient Contact Relationship"
-  },
-  {
     "url" : "http://hl7.org/fhir/ValueSet/request-priority",
     "version" : "4.0.1",
     "status" : "draft",
@@ -329,17 +461,5 @@
     "uses" : {
     },
     "ValueSet-dk-core-priority-codes.html" : "DK priority codes"
-  },
-  {
-    "url" : "http://terminology.hl7.org/ValueSet/v3-ActCode",
-    "version" : "3.0.0",
-    "status" : "active",
-    "name" : "ActCode",
-    "title" : "v3 Code System ActCode",
-    "description" : "A code specifying the particular kind of Act that the Act-instance represents within its class.  Constraints:\r\nThe kind of Act (e.g. physical examination, serum potassium, inpatient encounter, charge financial transaction, etc.) is specified with a code from one of several, typically external, coding systems.  The coding system will depend on the class of Act, such as LOINC for observations, etc. Conceptually, the Act.code must be a specialization of the Act.classCode. This is why the structure of ActClass domain should be reflected in the superstructure of the ActCode domain and then individual codes or externally referenced vocabularies subordinated under these domains that reflect the ActClass structure. Act.classCode and Act.code are not modifiers of each other but the Act.code concept should really imply the Act.classCode concept. For a negative example, it is not appropriate to use an Act.code \"potassium\" together with and Act.classCode for \"laboratory observation\" to somehow mean \"potassium laboratory observation\" and then use the same Act.code for \"potassium\" together with Act.classCode for \"medication\" to mean \"substitution of potassium\". This mutually modifying use of Act.code and Act.classCode is not permitted.",
-    "systems" : ["http://terminology.hl7.org/CodeSystem/v3-ActCode"],
-    "uses" : {
-    },
-    "StructureDefinition-dk-core-minimaldocumentreference.html" : "Danish Core Minimal DocumentReference Profile"
   }]
 }

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Observation xmlns="http://hl7.org/fhir">
+  <id value="ElseUrinStix"/>
+  <meta>
+    <profile value="http://hl7.dk/fhir/core/StructureDefinition/dk-core-observation"/>
+  </meta>
+  <language value="en"/>
+  <text>
+    <status value="generated"/>
+  </text>
+  <status value="final"/>
+  <code>
+    <coding>
+      <system value="http://npu-terminology.org"/>
+      <code value="NPU03987"/>
+      <display value="U—Leukocytes; arb.c.(proc.) = ?"/>
+    </coding>
+    <coding>
+      <system value="http://snomed.info/sct"/>
+      <version value="http://snomed.info/sct/554471000005108"/>
+      <code value="252385000"/>
+      <display value="måling af leukocytesterase vha. urinstix"/>
+    </coding>
+  </code>
+  <subject>
+    <reference value="Patient/else"/>
+  </subject>
+  <effectiveDateTime value="2023-09-12T17:45:00.000Z"/>
+  <performer>
+    <reference value="Practitioner/SidselSygeplejerske"/>
+  </performer>
+  <valueString value="Påviselige leukocytter"/>
+  <method>
+    <coding>
+      <system value="http://snomed.info/sct"/>
+      <version value="http://snomed.info/sct/554471000005108"/>
+      <code value="272391002"/>
+      <display value="måling"/>
+    </coding>
+  </method>
+</Observation>

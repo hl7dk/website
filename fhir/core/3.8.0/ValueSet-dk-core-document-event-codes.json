@@ -1,0 +1,45 @@
+{
+  "resourceType" : "ValueSet",
+  "id" : "dk-core-document-event-codes",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: ValueSet dk-core-document-event-codes</b></p><a name=\"dk-core-document-event-codes\"> </a><a name=\"hcdk-core-document-event-codes\"> </a><ul><li>Include codes from<a href=\"https://tx-nordics.fhir.org/fhir/r4\"><code>urn:oid:1.2.208.176.2.4</code></a><span title=\"Version is not explicitly stated. When building this specification, the most recent version 2026-03-16 has been used\" class=\"xhtPieceDeEmphasized\"> version ⏿2026-03-16</span> where concept  is-a <a href=\"https://tx-nordics.fhir.org/fhir/r4/CodeSystem/sks#sks-ALAL\">ALAL</a></li></ul></div>"
+  },
+  "url" : "http://hl7.dk/fhir/core/ValueSet/dk-core-document-event-codes",
+  "version" : "3.8.0",
+  "name" : "DkCoreDocumentEventCodes",
+  "title" : "DK Core Document Event Codes",
+  "status" : "active",
+  "experimental" : false,
+  "date" : "2026-12-09T19:38:05+01:00",
+  "publisher" : "HL7 Denmark",
+  "contact" : [{
+    "name" : "HL7 Denmark",
+    "telecom" : [{
+      "system" : "url",
+      "value" : "http://www.hl7.dk"
+    },
+    {
+      "system" : "email",
+      "value" : "dk-affiliate@hl7.dk"
+    }]
+  }],
+  "description" : "SKS 'Forløbselement label' codes (the ALAL hierarchy) identifying the clinical area / care pathway a document relates to, for use in DocumentReference.context.event.",
+  "jurisdiction" : [{
+    "coding" : [{
+      "system" : "urn:iso:std:iso:3166",
+      "code" : "DK",
+      "display" : "Denmark"
+    }]
+  }],
+  "compose" : {
+    "include" : [{
+      "system" : "urn:oid:1.2.208.176.2.4",
+      "filter" : [{
+        "property" : "concept",
+        "op" : "is-a",
+        "value" : "ALAL"
+      }]
+    }]
+  }
+}

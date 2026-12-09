@@ -1,6 +1,5 @@
 @prefix fhir: <http://hl7.org/fhir/> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
-@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix sct: <http://snomed.info/id/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
@@ -9,105 +8,105 @@
 
 <http://hl7.dk/fhir/core/CodeSystem/address-use-dk-supplement> a fhir:CodeSystem ;
   fhir:nodeRole fhir:treeRoot ;
-  fhir:id [ fhir:v "address-use-dk-supplement"] ; # 
-  fhir:text [
-     fhir:status [ fhir:v "generated" ] ;
-     fhir:div [ fhir:v "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem address-use-dk-supplement</b></p><a name=\"address-use-dk-supplement\"> </a><a name=\"hcaddress-use-dk-supplement\"> </a><p>This code system supplement <code>http://hl7.dk/fhir/core/CodeSystem/address-use-dk-supplement</code> defines displays on the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Dansk (Danish, da)</b></td></tr><tr><td><a style=\"white-space:nowrap\" href=\"http://hl7.org/fhir/R4/codesystem-address-use.html#address-use-home\">home</a><a name=\"address-use-dk-supplement-home\"> </a></td><td>Hjem</td></tr><tr><td><a style=\"white-space:nowrap\" href=\"http://hl7.org/fhir/R4/codesystem-address-use.html#address-use-work\">work</a><a name=\"address-use-dk-supplement-work\"> </a></td><td>Arbejde</td></tr><tr><td><a style=\"white-space:nowrap\" href=\"http://hl7.org/fhir/R4/codesystem-address-use.html#address-use-temp\">temp</a><a name=\"address-use-dk-supplement-temp\"> </a></td><td>Midlertidig</td></tr><tr><td><a style=\"white-space:nowrap\" href=\"http://hl7.org/fhir/R4/codesystem-address-use.html#address-use-old\">old</a><a name=\"address-use-dk-supplement-old\"> </a></td><td>Gammel / forkert</td></tr></table></div>"^^rdf:XMLLiteral ]
-  ] ; # 
-  fhir:url [
-     fhir:v "http://hl7.dk/fhir/core/CodeSystem/address-use-dk-supplement"^^xsd:anyURI ;
-     fhir:l <http://hl7.dk/fhir/core/CodeSystem/address-use-dk-supplement>
-  ] ; # 
-  fhir:version [ fhir:v "3.7.0"] ; # 
-  fhir:name [ fhir:v "AddressUse"] ; # 
-  fhir:title [ fhir:v "DK Address Use Supplement"] ; # 
-  fhir:status [ fhir:v "active"] ; # 
-  fhir:experimental [ fhir:v false] ; # 
-  fhir:date [ fhir:v "2026-05-30T15:25:27+02:00"^^xsd:dateTime] ; # 
-  fhir:publisher [ fhir:v "HL7 Denmark"] ; # 
-  fhir:contact ( [
-     fhir:name [ fhir:v "HL7 Denmark" ] ;
-     fhir:telecom ( [
-       fhir:system [ fhir:v "url" ] ;
-       fhir:value [ fhir:v "http://www.hl7.dk" ]
-     ] [
-       fhir:system [ fhir:v "email" ] ;
-       fhir:value [ fhir:v "dk-affiliate@hl7.dk" ]
-     ] )
-  ] ) ; # 
-  fhir:description [ fhir:v "The use of an address"] ; # 
-  fhir:jurisdiction ( [
-     fhir:coding ( [
-       fhir:system [
-         fhir:v "urn:iso:std:iso:3166"^^xsd:anyURI ;
-         fhir:l <urn:iso:std:iso:3166>
-       ] ;
-       fhir:code [ fhir:v "DK" ] ;
-       fhir:display [ fhir:v "Denmark" ]
-     ] )
-  ] ) ; # 
-  fhir:content [ fhir:v "supplement"] ; # 
-  fhir:supplements [
-     fhir:v "http://hl7.org/fhir/address-use"^^xsd:anyURI ;
-     fhir:l <http://hl7.org/fhir/address-use>
-  ] ; # 
-  fhir:concept ( [
-     fhir:code [ fhir:v "home" ] ;
-     fhir:designation ( [
-       fhir:language [ fhir:v "da" ] ;
-       fhir:use [
+  fhir:Resource.id [ fhir:value "address-use-dk-supplement"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem address-use-dk-supplement</b></p><a name=\"address-use-dk-supplement\"> </a><a name=\"hcaddress-use-dk-supplement\"> </a><p>This code system supplement <code>http://hl7.dk/fhir/core/CodeSystem/address-use-dk-supplement</code> defines displays on the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Dansk (Danish, da)</b></td></tr><tr><td><a style=\"white-space:nowrap\" href=\"http://hl7.org/fhir/R4/codesystem-address-use.html#address-use-home\">home</a><a name=\"address-use-dk-supplement-home\"> </a></td><td>Hjem</td></tr><tr><td><a style=\"white-space:nowrap\" href=\"http://hl7.org/fhir/R4/codesystem-address-use.html#address-use-work\">work</a><a name=\"address-use-dk-supplement-work\"> </a></td><td>Arbejde</td></tr><tr><td><a style=\"white-space:nowrap\" href=\"http://hl7.org/fhir/R4/codesystem-address-use.html#address-use-temp\">temp</a><a name=\"address-use-dk-supplement-temp\"> </a></td><td>Midlertidig</td></tr><tr><td><a style=\"white-space:nowrap\" href=\"http://hl7.org/fhir/R4/codesystem-address-use.html#address-use-old\">old</a><a name=\"address-use-dk-supplement-old\"> </a></td><td>Gammel / forkert</td></tr></table></div>"
+  ] ;
+  fhir:CodeSystem.url [ fhir:value "http://hl7.dk/fhir/core/CodeSystem/address-use-dk-supplement"] ;
+  fhir:CodeSystem.version [ fhir:value "3.8.0"] ;
+  fhir:CodeSystem.name [ fhir:value "AddressUse"] ;
+  fhir:CodeSystem.title [ fhir:value "DK Address Use Supplement"] ;
+  fhir:CodeSystem.status [ fhir:value "active"] ;
+  fhir:CodeSystem.experimental [ fhir:value "false"^^xsd:boolean] ;
+  fhir:CodeSystem.date [ fhir:value "2026-12-09T19:50:48+01:00"^^xsd:dateTime] ;
+  fhir:CodeSystem.publisher [ fhir:value "HL7 Denmark"] ;
+  fhir:CodeSystem.contact [
+     fhir:index 0 ;
+     fhir:ContactDetail.name [ fhir:value "HL7 Denmark" ] ;
+     fhir:ContactDetail.telecom [
+       fhir:index 0 ;
+       fhir:ContactPoint.system [ fhir:value "url" ] ;
+       fhir:ContactPoint.value [ fhir:value "http://www.hl7.dk" ]
+     ], [
+       fhir:index 1 ;
+       fhir:ContactPoint.system [ fhir:value "email" ] ;
+       fhir:ContactPoint.value [ fhir:value "dk-affiliate@hl7.dk" ]
+     ]
+  ] ;
+  fhir:CodeSystem.description [ fhir:value "The use of an address"] ;
+  fhir:CodeSystem.jurisdiction [
+     fhir:index 0 ;
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "urn:iso:std:iso:3166" ] ;
+       fhir:Coding.code [ fhir:value "DK" ] ;
+       fhir:Coding.display [ fhir:value "Denmark" ]
+     ]
+  ] ;
+  fhir:CodeSystem.content [ fhir:value "supplement"] ;
+  fhir:CodeSystem.supplements [
+     fhir:value "http://hl7.org/fhir/address-use" ;
+     fhir:link <http://hl7.org/fhir/address-use>
+  ] ;
+  fhir:CodeSystem.concept [
+     fhir:index 0 ;
+     fhir:CodeSystem.concept.code [ fhir:value "home" ] ;
+     fhir:CodeSystem.concept.designation [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.designation.language [ fhir:value "da" ] ;
+       fhir:CodeSystem.concept.designation.use [
          a sct:900000000000013009 ;
-         fhir:system [
-           fhir:v "http://snomed.info/sct"^^xsd:anyURI ;
-           fhir:l <http://snomed.info/sct>
-         ] ;
-         fhir:code [ fhir:v "900000000000013009" ]
+         fhir:Coding.system [ fhir:value "http://snomed.info/sct" ] ;
+         fhir:Coding.code [ fhir:value "900000000000013009" ]
        ] ;
-       fhir:value [ fhir:v "Hjem" ]
-     ] )
-  ] [
-     fhir:code [ fhir:v "work" ] ;
-     fhir:designation ( [
-       fhir:language [ fhir:v "da" ] ;
-       fhir:use [
+       fhir:CodeSystem.concept.designation.value [ fhir:value "Hjem" ]
+     ]
+  ], [
+     fhir:index 1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "work" ] ;
+     fhir:CodeSystem.concept.designation [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.designation.language [ fhir:value "da" ] ;
+       fhir:CodeSystem.concept.designation.use [
          a sct:900000000000013009 ;
-         fhir:system [
-           fhir:v "http://snomed.info/sct"^^xsd:anyURI ;
-           fhir:l <http://snomed.info/sct>
-         ] ;
-         fhir:code [ fhir:v "900000000000013009" ]
+         fhir:Coding.system [ fhir:value "http://snomed.info/sct" ] ;
+         fhir:Coding.code [ fhir:value "900000000000013009" ]
        ] ;
-       fhir:value [ fhir:v "Arbejde" ]
-     ] )
-  ] [
-     fhir:code [ fhir:v "temp" ] ;
-     fhir:designation ( [
-       fhir:language [ fhir:v "da" ] ;
-       fhir:use [
+       fhir:CodeSystem.concept.designation.value [ fhir:value "Arbejde" ]
+     ]
+  ], [
+     fhir:index 2 ;
+     fhir:CodeSystem.concept.code [ fhir:value "temp" ] ;
+     fhir:CodeSystem.concept.designation [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.designation.language [ fhir:value "da" ] ;
+       fhir:CodeSystem.concept.designation.use [
          a sct:900000000000013009 ;
-         fhir:system [
-           fhir:v "http://snomed.info/sct"^^xsd:anyURI ;
-           fhir:l <http://snomed.info/sct>
-         ] ;
-         fhir:code [ fhir:v "900000000000013009" ]
+         fhir:Coding.system [ fhir:value "http://snomed.info/sct" ] ;
+         fhir:Coding.code [ fhir:value "900000000000013009" ]
        ] ;
-       fhir:value [ fhir:v "Midlertidig" ]
-     ] )
-  ] [
-     fhir:code [ fhir:v "old" ] ;
-     fhir:designation ( [
-       fhir:language [ fhir:v "da" ] ;
-       fhir:use [
+       fhir:CodeSystem.concept.designation.value [ fhir:value "Midlertidig" ]
+     ]
+  ], [
+     fhir:index 3 ;
+     fhir:CodeSystem.concept.code [ fhir:value "old" ] ;
+     fhir:CodeSystem.concept.designation [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.designation.language [ fhir:value "da" ] ;
+       fhir:CodeSystem.concept.designation.use [
          a sct:900000000000013009 ;
-         fhir:system [
-           fhir:v "http://snomed.info/sct"^^xsd:anyURI ;
-           fhir:l <http://snomed.info/sct>
-         ] ;
-         fhir:code [ fhir:v "900000000000013009" ]
+         fhir:Coding.system [ fhir:value "http://snomed.info/sct" ] ;
+         fhir:Coding.code [ fhir:value "900000000000013009" ]
        ] ;
-       fhir:value [ fhir:v "Gammel / forkert" ]
-     ] )
-  ] ) . # 
+       fhir:CodeSystem.concept.designation.value [ fhir:value "Gammel / forkert" ]
+     ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<http://hl7.dk/fhir/core/CodeSystem/address-use-dk-supplement.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
 
 # -------------------------------------------------------------------------------------
 

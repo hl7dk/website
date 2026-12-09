@@ -1,0 +1,39 @@
+{
+  "resourceType" : "Immunization",
+  "id" : "ChildImmunizationPneumococcal2",
+  "meta" : {
+    "source" : "http://vaccinationsregister.dk/schemas/2013/12/01",
+    "profile" : ["http://hl7.dk/fhir/core/StructureDefinition/dk-core-immunization"]
+  },
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: Immunization ChildImmunizationPneumococcal2</b></p><a name=\"ChildImmunizationPneumococcal2\"> </a><a name=\"hcChildImmunizationPneumococcal2\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Information Source: <a href=\"http://vaccinationsregister.dk/schemas/2013/12/01\">http://vaccinationsregister.dk/schemas/2013/12/01</a></p><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-dk-core-immunization.html\">Danish Core Immunization Profile</a></p></div><p><b>identifier</b>: <code>http://vaccinationsregister.dk/schemas/2013/12/01/VaccinationIdentifier</code>/32300000004</p><p><b>status</b>: Completed</p><p><b>vaccineCode</b>: <span title=\"Codes:{http://www.whocc.no/atc J07AL02}\">Pneumokok konjugeret vaccine</span></p><p><b>patient</b>: <a href=\"Patient-ChildImmunizationPatient.html\">Sofie Berggren (official) Female, DoB: 2026-04-15 ( urn:oid:1.2.208.176.1.2#DkCentralPersonRegistryCpr#1504260005)</a></p><p><b>occurrence</b>: 2026-09-16 09:40:00+0200</p><p><b>recorded</b>: 2026-09-16 09:45:00+0200</p><p><b>primarySource</b>: true</p><h3>Performers</h3><table class=\"grid\"><tr><td style=\"display: none\">-</td><td><b>Actor</b></td></tr><tr><td style=\"display: none\">*</td><td><a href=\"Organization-LaegerneHasserisBymidte.html\">Lægerne Hasseris Bymidte (GP (general practitioner) site) (urn:oid:1.2.208.176.1.1#61741000016007)</a></td></tr></table><h3>ProtocolApplieds</h3><table class=\"grid\"><tr><td style=\"display: none\">-</td><td><b>DoseNumber[x]</b></td></tr><tr><td style=\"display: none\">*</td><td>2</td></tr></table></div>"
+  },
+  "identifier" : [{
+    "system" : "http://vaccinationsregister.dk/schemas/2013/12/01/VaccinationIdentifier",
+    "value" : "32300000004"
+  }],
+  "status" : "completed",
+  "vaccineCode" : {
+    "coding" : [{
+      "system" : "http://www.whocc.no/atc",
+      "code" : "J07AL02",
+      "display" : "pneumococcus, purified polysaccharides antigen conjugated"
+    }],
+    "text" : "Pneumokok konjugeret vaccine"
+  },
+  "patient" : {
+    "reference" : "Patient/ChildImmunizationPatient"
+  },
+  "occurrenceDateTime" : "2026-09-16T09:40:00+02:00",
+  "recorded" : "2026-09-16T09:45:00+02:00",
+  "primarySource" : true,
+  "performer" : [{
+    "actor" : {
+      "reference" : "Organization/LaegerneHasserisBymidte"
+    }
+  }],
+  "protocolApplied" : [{
+    "doseNumberPositiveInt" : 2
+  }]
+}

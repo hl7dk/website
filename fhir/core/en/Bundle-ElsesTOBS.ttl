@@ -1,0 +1,523 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix loinc: <http://loinc.org/rdf#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix sct: <http://snomed.info/id/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<http://hl7.dk/fhir/core/Bundle/ElsesTOBS> a fhir:Bundle ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "ElsesTOBS"] ;
+  fhir:Resource.language [ fhir:value "en"] ;
+  fhir:Bundle.type [ fhir:value "collection"] ;
+  fhir:Bundle.timestamp [ fhir:value "2023-09-12T17:45:00.000Z"^^xsd:dateTime] ;
+  fhir:Bundle.entry [
+     fhir:index -1 ;
+     fhir:Bundle.entry.fullUrl [ fhir:value "http://hl7.dk/fhir/core/Patient/else" ] ;
+     fhir:Bundle.entry.resource <http://hl7.dk/fhir/core/Patient/else>
+  ], [
+     fhir:index -1 ;
+     fhir:Bundle.entry.fullUrl [ fhir:value "http://hl7.dk/fhir/core/Observation/ElseConsciousness" ] ;
+     fhir:Bundle.entry.resource <http://hl7.dk/fhir/core/Observation/ElseConsciousness>
+  ], [
+     fhir:index -1 ;
+     fhir:Bundle.entry.fullUrl [ fhir:value "http://hl7.dk/fhir/core/Observation/ElseBloodPressure" ] ;
+     fhir:Bundle.entry.resource <http://hl7.dk/fhir/core/Observation/ElseBloodPressure>
+  ], [
+     fhir:index -1 ;
+     fhir:Bundle.entry.fullUrl [ fhir:value "http://hl7.dk/fhir/core/Observation/ElseBodyTemperature" ] ;
+     fhir:Bundle.entry.resource <http://hl7.dk/fhir/core/Observation/ElseBodyTemperature>
+  ], [
+     fhir:index -1 ;
+     fhir:Bundle.entry.fullUrl [ fhir:value "http://hl7.dk/fhir/core/Observation/ElseHeartRate" ] ;
+     fhir:Bundle.entry.resource <http://hl7.dk/fhir/core/Observation/ElseHeartRate>
+  ], [
+     fhir:index -1 ;
+     fhir:Bundle.entry.fullUrl [ fhir:value "http://hl7.dk/fhir/core/Observation/ElseRespirationRate" ] ;
+     fhir:Bundle.entry.resource <http://hl7.dk/fhir/core/Observation/ElseRespirationRate>
+  ], [
+     fhir:index -1 ;
+     fhir:Bundle.entry.fullUrl [ fhir:value "http://hl7.dk/fhir/core/Observation/ElsesTOBSscore" ] ;
+     fhir:Bundle.entry.resource <http://hl7.dk/fhir/core/Observation/ElsesTOBSscore>
+  ], [
+     fhir:index -1 ;
+     fhir:Bundle.entry.fullUrl [ fhir:value "http://hl7.dk/fhir/core/Practitioner/SidselSygeplejerske" ] ;
+     fhir:Bundle.entry.resource <http://hl7.dk/fhir/core/Practitioner/SidselSygeplejerske>
+  ] .
+
+<http://hl7.dk/fhir/core/Patient/else> a fhir:Patient ;
+  fhir:Resource.id [ fhir:value "else"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "http://hl7.dk/fhir/core/StructureDefinition/dk-core-patient" ;
+       fhir:index -1 ;
+       fhir:link <http://hl7.dk/fhir/core/StructureDefinition/dk-core-patient>
+     ]
+  ] ;
+  fhir:Resource.language [ fhir:value "en"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ]
+  ] ;
+  fhir:Patient.identifier [
+     fhir:index -1 ;
+     fhir:Identifier.system [ fhir:value "urn:oid:1.2.208.176.1.2" ] ;
+     fhir:Identifier.value [ fhir:value "0201919990" ]
+  ] ;
+  fhir:Patient.name [
+     fhir:index -1 ;
+     fhir:HumanName.use [ fhir:value "official" ] ;
+     fhir:HumanName.text [ fhir:value "Else Test Lauridsen" ] ;
+     fhir:HumanName.family [ fhir:value "Lauridsen" ] ;
+     fhir:HumanName.given [
+       fhir:value "Else" ;
+       fhir:index -1
+     ], [
+       fhir:value "Test" ;
+       fhir:index -1
+     ]
+  ] ;
+  fhir:Patient.gender [ fhir:value "female"] ;
+  fhir:Patient.birthDate [ fhir:value "1991-02-02"^^xsd:date] ;
+  fhir:Patient.maritalStatus [
+     fhir:CodeableConcept.coding [
+       fhir:index -1 ;
+       fhir:Coding.system [ fhir:value "http://terminology.hl7.org/CodeSystem/v3-MaritalStatus" ] ;
+       fhir:Coding.code [ fhir:value "M" ] ;
+       fhir:Coding.display [ fhir:value "Married" ]
+     ]
+  ] .
+
+<http://hl7.dk/fhir/core/Observation/ElseConsciousness> a fhir:Observation ;
+  fhir:Resource.id [ fhir:value "ElseConsciousness"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "http://hl7.dk/fhir/core/StructureDefinition/dk-core-observation" ;
+       fhir:index -1 ;
+       fhir:link <http://hl7.dk/fhir/core/StructureDefinition/dk-core-observation>
+     ]
+  ] ;
+  fhir:Resource.language [ fhir:value "en"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ]
+  ] ;
+  fhir:Observation.status [ fhir:value "final"] ;
+  fhir:Observation.code [
+     fhir:CodeableConcept.coding [
+       fhir:index -1 ;
+       a sct:6942003 ;
+       fhir:Coding.system [ fhir:value "http://snomed.info/sct" ] ;
+       fhir:Coding.version [ fhir:value "http://snomed.info/sct/554471000005108" ] ;
+       fhir:Coding.code [ fhir:value "6942003" ]
+     ]
+  ] ;
+  fhir:Observation.subject [
+     fhir:link <http://hl7.dk/fhir/core/Patient/else> ;
+     fhir:Reference.reference [ fhir:value "Patient/else" ]
+  ] ;
+  fhir:Observation.effectiveDateTime [ fhir:value "2023-09-12T17:45:00.000Z"^^xsd:dateTime] ;
+  fhir:Observation.performer [
+     fhir:index -1 ;
+     fhir:link <http://hl7.dk/fhir/core/Practitioner/SidselSygeplejerske> ;
+     fhir:Reference.reference [ fhir:value "Practitioner/SidselSygeplejerske" ]
+  ] ;
+  fhir:Observation.valueCodeableConcept [
+     fhir:CodeableConcept.coding [
+       fhir:index -1 ;
+       a sct:450847001 ;
+       fhir:Coding.system [ fhir:value "http://snomed.info/sct" ] ;
+       fhir:Coding.version [ fhir:value "http://snomed.info/sct/554471000005108" ] ;
+       fhir:Coding.code [ fhir:value "450847001" ]
+     ]
+  ] ;
+  fhir:Observation.method [
+     fhir:CodeableConcept.coding [
+       fhir:index -1 ;
+       a sct:733985002 ;
+       fhir:Coding.system [ fhir:value "http://snomed.info/sct" ] ;
+       fhir:Coding.version [ fhir:value "http://snomed.info/sct/554471000005108" ] ;
+       fhir:Coding.code [ fhir:value "733985002" ] ;
+       fhir:Coding.display [ fhir:value "Reported" ]
+     ]
+  ] .
+
+<http://hl7.dk/fhir/core/Observation/ElseBloodPressure> a fhir:Observation ;
+  fhir:Resource.id [ fhir:value "ElseBloodPressure"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "http://hl7.dk/fhir/core/StructureDefinition/dk-core-basic-observation" ;
+       fhir:index -1 ;
+       fhir:link <http://hl7.dk/fhir/core/StructureDefinition/dk-core-basic-observation>
+     ]
+  ] ;
+  fhir:Resource.language [ fhir:value "en"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ]
+  ] ;
+  fhir:Observation.status [ fhir:value "final"] ;
+  fhir:Observation.category [
+     fhir:index -1 ;
+     fhir:CodeableConcept.coding [
+       fhir:index -1 ;
+       fhir:Coding.system [ fhir:value "http://terminology.hl7.org/CodeSystem/observation-category" ] ;
+       fhir:Coding.code [ fhir:value "vital-signs" ]
+     ]
+  ] ;
+  fhir:Observation.code [
+     fhir:CodeableConcept.coding [
+       fhir:index -1 ;
+       a loinc:85354-9 ;
+       fhir:Coding.system [ fhir:value "http://loinc.org" ] ;
+       fhir:Coding.code [ fhir:value "85354-9" ]
+     ], [
+       fhir:index -1 ;
+       a sct:75367002 ;
+       fhir:Coding.system [ fhir:value "http://snomed.info/sct" ] ;
+       fhir:Coding.version [ fhir:value "http://snomed.info/sct/554471000005108" ] ;
+       fhir:Coding.code [ fhir:value "75367002" ]
+     ]
+  ] ;
+  fhir:Observation.subject [
+     fhir:link <http://hl7.dk/fhir/core/Patient/else> ;
+     fhir:Reference.reference [ fhir:value "Patient/else" ]
+  ] ;
+  fhir:Observation.effectiveDateTime [ fhir:value "2023-09-12T17:45:00.000Z"^^xsd:dateTime] ;
+  fhir:Observation.performer [
+     fhir:index -1 ;
+     fhir:link <http://hl7.dk/fhir/core/Practitioner/SidselSygeplejerske> ;
+     fhir:Reference.reference [ fhir:value "Practitioner/SidselSygeplejerske" ]
+  ] ;
+  fhir:Observation.method [
+     fhir:CodeableConcept.coding [
+       fhir:index -1 ;
+       a sct:272391002 ;
+       fhir:Coding.system [ fhir:value "http://snomed.info/sct" ] ;
+       fhir:Coding.version [ fhir:value "http://snomed.info/sct/554471000005108" ] ;
+       fhir:Coding.code [ fhir:value "272391002" ] ;
+       fhir:Coding.display [ fhir:value "måling" ]
+     ]
+  ] ;
+  fhir:Observation.component [
+     fhir:index -1 ;
+     fhir:Observation.component.code [
+       fhir:CodeableConcept.coding [
+         fhir:index -1 ;
+         a loinc:8480-6 ;
+         fhir:Coding.system [ fhir:value "http://loinc.org" ] ;
+         fhir:Coding.code [ fhir:value "8480-6" ]
+       ], [
+         fhir:index -1 ;
+         a sct:407554009 ;
+         fhir:Coding.system [ fhir:value "http://snomed.info/sct" ] ;
+         fhir:Coding.version [ fhir:value "http://snomed.info/sct/554471000005108" ] ;
+         fhir:Coding.code [ fhir:value "407554009" ]
+       ]
+     ] ;
+     fhir:Observation.component.valueQuantity [
+       fhir:Quantity.value [ fhir:value "147"^^xsd:decimal ] ;
+       fhir:Quantity.unit [ fhir:value "mmHg" ] ;
+       fhir:Quantity.system [ fhir:value "http://unitsofmeasure.org" ] ;
+       fhir:Quantity.code [ fhir:value "mm[Hg]" ]
+     ]
+  ], [
+     fhir:index -1 ;
+     fhir:Observation.component.code [
+       fhir:CodeableConcept.coding [
+         fhir:index -1 ;
+         a loinc:8462-4 ;
+         fhir:Coding.system [ fhir:value "http://loinc.org" ] ;
+         fhir:Coding.code [ fhir:value "8462-4" ]
+       ], [
+         fhir:index -1 ;
+         a sct:407555005 ;
+         fhir:Coding.system [ fhir:value "http://snomed.info/sct" ] ;
+         fhir:Coding.version [ fhir:value "http://snomed.info/sct/554471000005108" ] ;
+         fhir:Coding.code [ fhir:value "407555005" ]
+       ]
+     ] ;
+     fhir:Observation.component.valueQuantity [
+       fhir:Quantity.value [ fhir:value "95"^^xsd:decimal ] ;
+       fhir:Quantity.unit [ fhir:value "mmHg" ] ;
+       fhir:Quantity.system [ fhir:value "http://unitsofmeasure.org" ] ;
+       fhir:Quantity.code [ fhir:value "mm[Hg]" ]
+     ]
+  ] .
+
+<http://hl7.dk/fhir/core/Observation/ElseBodyTemperature> a fhir:Observation ;
+  fhir:Resource.id [ fhir:value "ElseBodyTemperature"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "http://hl7.dk/fhir/core/StructureDefinition/dk-core-basic-observation" ;
+       fhir:index -1 ;
+       fhir:link <http://hl7.dk/fhir/core/StructureDefinition/dk-core-basic-observation>
+     ]
+  ] ;
+  fhir:Resource.language [ fhir:value "en"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ]
+  ] ;
+  fhir:Observation.status [ fhir:value "final"] ;
+  fhir:Observation.category [
+     fhir:index -1 ;
+     fhir:CodeableConcept.coding [
+       fhir:index -1 ;
+       fhir:Coding.system [ fhir:value "http://terminology.hl7.org/CodeSystem/observation-category" ] ;
+       fhir:Coding.code [ fhir:value "vital-signs" ]
+     ]
+  ] ;
+  fhir:Observation.code [
+     fhir:CodeableConcept.coding [
+       fhir:index -1 ;
+       a loinc:8310-5 ;
+       fhir:Coding.system [ fhir:value "http://loinc.org" ] ;
+       fhir:Coding.code [ fhir:value "8310-5" ]
+     ], [
+       fhir:index -1 ;
+       a sct:276885007 ;
+       fhir:Coding.system [ fhir:value "http://snomed.info/sct" ] ;
+       fhir:Coding.version [ fhir:value "http://snomed.info/sct/554471000005108" ] ;
+       fhir:Coding.code [ fhir:value "276885007" ]
+     ]
+  ] ;
+  fhir:Observation.subject [
+     fhir:link <http://hl7.dk/fhir/core/Patient/else> ;
+     fhir:Reference.reference [ fhir:value "Patient/else" ]
+  ] ;
+  fhir:Observation.effectiveDateTime [ fhir:value "2023-09-12T17:45:00.000Z"^^xsd:dateTime] ;
+  fhir:Observation.performer [
+     fhir:index -1 ;
+     fhir:link <http://hl7.dk/fhir/core/Practitioner/SidselSygeplejerske> ;
+     fhir:Reference.reference [ fhir:value "Practitioner/SidselSygeplejerske" ]
+  ] ;
+  fhir:Observation.valueQuantity [
+     fhir:Quantity.value [ fhir:value "38.7"^^xsd:decimal ] ;
+     fhir:Quantity.unit [ fhir:value "grader celcius" ] ;
+     fhir:Quantity.system [ fhir:value "http://unitsofmeasure.org" ] ;
+     fhir:Quantity.code [ fhir:value "Cel" ]
+  ] ;
+  fhir:Observation.method [
+     fhir:CodeableConcept.coding [
+       fhir:index -1 ;
+       a sct:272391002 ;
+       fhir:Coding.system [ fhir:value "http://snomed.info/sct" ] ;
+       fhir:Coding.version [ fhir:value "http://snomed.info/sct/554471000005108" ] ;
+       fhir:Coding.code [ fhir:value "272391002" ] ;
+       fhir:Coding.display [ fhir:value "måling" ]
+     ]
+  ] .
+
+<http://hl7.dk/fhir/core/Observation/ElseHeartRate> a fhir:Observation ;
+  fhir:Resource.id [ fhir:value "ElseHeartRate"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "http://hl7.dk/fhir/core/StructureDefinition/dk-core-basic-observation" ;
+       fhir:index -1 ;
+       fhir:link <http://hl7.dk/fhir/core/StructureDefinition/dk-core-basic-observation>
+     ]
+  ] ;
+  fhir:Resource.language [ fhir:value "en"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ]
+  ] ;
+  fhir:Observation.status [ fhir:value "final"] ;
+  fhir:Observation.category [
+     fhir:index -1 ;
+     fhir:CodeableConcept.coding [
+       fhir:index -1 ;
+       fhir:Coding.system [ fhir:value "http://terminology.hl7.org/CodeSystem/observation-category" ] ;
+       fhir:Coding.code [ fhir:value "vital-signs" ]
+     ]
+  ] ;
+  fhir:Observation.code [
+     fhir:CodeableConcept.coding [
+       fhir:index -1 ;
+       a loinc:8867-4 ;
+       fhir:Coding.system [ fhir:value "http://loinc.org" ] ;
+       fhir:Coding.code [ fhir:value "8867-4" ]
+     ], [
+       fhir:index -1 ;
+       a sct:364075005 ;
+       fhir:Coding.system [ fhir:value "http://snomed.info/sct" ] ;
+       fhir:Coding.version [ fhir:value "http://snomed.info/sct/554471000005108" ] ;
+       fhir:Coding.code [ fhir:value "364075005" ]
+     ]
+  ] ;
+  fhir:Observation.subject [
+     fhir:link <http://hl7.dk/fhir/core/Patient/else> ;
+     fhir:Reference.reference [ fhir:value "Patient/else" ]
+  ] ;
+  fhir:Observation.effectiveDateTime [ fhir:value "2023-09-12T17:45:00.000Z"^^xsd:dateTime] ;
+  fhir:Observation.performer [
+     fhir:index -1 ;
+     fhir:link <http://hl7.dk/fhir/core/Practitioner/SidselSygeplejerske> ;
+     fhir:Reference.reference [ fhir:value "Practitioner/SidselSygeplejerske" ]
+  ] ;
+  fhir:Observation.valueQuantity [
+     fhir:Quantity.value [ fhir:value "92"^^xsd:decimal ] ;
+     fhir:Quantity.unit [ fhir:value "slag/minut" ] ;
+     fhir:Quantity.system [ fhir:value "http://unitsofmeasure.org" ] ;
+     fhir:Quantity.code [ fhir:value "/min" ]
+  ] ;
+  fhir:Observation.method [
+     fhir:CodeableConcept.coding [
+       fhir:index -1 ;
+       a sct:272391002 ;
+       fhir:Coding.system [ fhir:value "http://snomed.info/sct" ] ;
+       fhir:Coding.version [ fhir:value "http://snomed.info/sct/554471000005108" ] ;
+       fhir:Coding.code [ fhir:value "272391002" ] ;
+       fhir:Coding.display [ fhir:value "måling" ]
+     ]
+  ] .
+
+<http://hl7.dk/fhir/core/Observation/ElseRespirationRate> a fhir:Observation ;
+  fhir:Resource.id [ fhir:value "ElseRespirationRate"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "http://hl7.dk/fhir/core/StructureDefinition/dk-core-basic-observation" ;
+       fhir:index -1 ;
+       fhir:link <http://hl7.dk/fhir/core/StructureDefinition/dk-core-basic-observation>
+     ]
+  ] ;
+  fhir:Resource.language [ fhir:value "en"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ]
+  ] ;
+  fhir:Observation.status [ fhir:value "final"] ;
+  fhir:Observation.category [
+     fhir:index -1 ;
+     fhir:CodeableConcept.coding [
+       fhir:index -1 ;
+       fhir:Coding.system [ fhir:value "http://terminology.hl7.org/CodeSystem/observation-category" ] ;
+       fhir:Coding.code [ fhir:value "vital-signs" ]
+     ]
+  ] ;
+  fhir:Observation.code [
+     fhir:CodeableConcept.coding [
+       fhir:index -1 ;
+       a loinc:9279-1 ;
+       fhir:Coding.system [ fhir:value "http://loinc.org" ] ;
+       fhir:Coding.code [ fhir:value "9279-1" ]
+     ], [
+       fhir:index -1 ;
+       a sct:86290005 ;
+       fhir:Coding.system [ fhir:value "http://snomed.info/sct" ] ;
+       fhir:Coding.version [ fhir:value "http://snomed.info/sct/554471000005108" ] ;
+       fhir:Coding.code [ fhir:value "86290005" ]
+     ]
+  ] ;
+  fhir:Observation.subject [
+     fhir:link <http://hl7.dk/fhir/core/Patient/else> ;
+     fhir:Reference.reference [ fhir:value "Patient/else" ]
+  ] ;
+  fhir:Observation.effectiveDateTime [ fhir:value "2023-09-12T17:45:00.000Z"^^xsd:dateTime] ;
+  fhir:Observation.performer [
+     fhir:index -1 ;
+     fhir:link <http://hl7.dk/fhir/core/Practitioner/SidselSygeplejerske> ;
+     fhir:Reference.reference [ fhir:value "Practitioner/SidselSygeplejerske" ]
+  ] ;
+  fhir:Observation.valueQuantity [
+     fhir:Quantity.value [ fhir:value "19"^^xsd:decimal ] ;
+     fhir:Quantity.unit [ fhir:value "/min" ] ;
+     fhir:Quantity.system [ fhir:value "http://unitsofmeasure.org" ] ;
+     fhir:Quantity.code [ fhir:value "/min" ]
+  ] ;
+  fhir:Observation.method [
+     fhir:CodeableConcept.coding [
+       fhir:index -1 ;
+       a sct:272391002 ;
+       fhir:Coding.system [ fhir:value "http://snomed.info/sct" ] ;
+       fhir:Coding.version [ fhir:value "http://snomed.info/sct/554471000005108" ] ;
+       fhir:Coding.code [ fhir:value "272391002" ] ;
+       fhir:Coding.display [ fhir:value "måling" ]
+     ]
+  ] .
+
+<http://hl7.dk/fhir/core/Observation/ElsesTOBSscore> a fhir:Observation ;
+  fhir:Resource.id [ fhir:value "ElsesTOBSscore"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "http://hl7.dk/fhir/core/StructureDefinition/dk-core-observation" ;
+       fhir:index -1 ;
+       fhir:link <http://hl7.dk/fhir/core/StructureDefinition/dk-core-observation>
+     ]
+  ] ;
+  fhir:Resource.language [ fhir:value "en"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ]
+  ] ;
+  fhir:Observation.status [ fhir:value "final"] ;
+  fhir:Observation.code [
+     fhir:CodeableConcept.coding [
+       fhir:index -1 ;
+       fhir:Coding.system [ fhir:value "http://medcomfhir.dk/ig/terminology/CodeSystem/medcom-observation-codes" ] ;
+       fhir:Coding.code [ fhir:value "MCS88125" ] ;
+       fhir:Coding.display [ fhir:value "Pt—Tidlig Opsporing af Begyndende Sygdom (TOBS) score; antal (værdi 0-15) = ?" ]
+     ]
+  ] ;
+  fhir:Observation.subject [
+     fhir:link <http://hl7.dk/fhir/core/Patient/else> ;
+     fhir:Reference.reference [ fhir:value "Patient/else" ]
+  ] ;
+  fhir:Observation.effectiveDateTime [ fhir:value "2023-09-12T17:45:00.000Z"^^xsd:dateTime] ;
+  fhir:Observation.performer [
+     fhir:index -1 ;
+     fhir:link <http://hl7.dk/fhir/core/Practitioner/SidselSygeplejerske> ;
+     fhir:Reference.reference [ fhir:value "Practitioner/SidselSygeplejerske" ]
+  ] ;
+  fhir:Observation.valueQuantity [
+     fhir:Quantity.value [ fhir:value "3"^^xsd:decimal ] ;
+     fhir:Quantity.system [ fhir:value "http://unitsofmeasure.org" ] ;
+     fhir:Quantity.code [ fhir:value "1" ]
+  ] .
+
+<http://hl7.dk/fhir/core/Practitioner/SidselSygeplejerske> a fhir:Practitioner ;
+  fhir:Resource.id [ fhir:value "SidselSygeplejerske"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "http://hl7.dk/fhir/core/StructureDefinition/dk-core-practitioner" ;
+       fhir:index -1 ;
+       fhir:link <http://hl7.dk/fhir/core/StructureDefinition/dk-core-practitioner>
+     ]
+  ] ;
+  fhir:Resource.language [ fhir:value "en"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ]
+  ] ;
+  fhir:Practitioner.name [
+     fhir:index -1 ;
+     fhir:HumanName.text [ fhir:value "Sidsel Andersen" ] ;
+     fhir:HumanName.family [ fhir:value "Andersen" ] ;
+     fhir:HumanName.given [
+       fhir:value "Sidsel" ;
+       fhir:index -1
+     ]
+  ] ;
+  fhir:Practitioner.qualification [
+     fhir:index -1 ;
+     fhir:Practitioner.qualification.identifier [
+       fhir:index -1 ;
+       fhir:Identifier.system [ fhir:value "https://autregweb.sst.dk" ] ;
+       fhir:Identifier.value [ fhir:value "CBDJ6" ]
+     ] ;
+     fhir:Practitioner.qualification.code [
+       fhir:CodeableConcept.coding [
+         fhir:index -1 ;
+         fhir:Coding.system [ fhir:value "http://hl7.dk/fhir/core/CodeSystem/DkCoreProfessionGroupCodes" ] ;
+         fhir:Coding.code [ fhir:value "5166" ] ;
+         fhir:Coding.display [ fhir:value "Sygeplejerske" ]
+       ]
+     ] ;
+     fhir:Practitioner.qualification.period [
+       fhir:Period.start [ fhir:value "2010-06-01"^^xsd:date ] ;
+       fhir:Period.end [ fhir:value "2028-12-31"^^xsd:date ]
+     ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<http://hl7.dk/fhir/core/Bundle/ElsesTOBS.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

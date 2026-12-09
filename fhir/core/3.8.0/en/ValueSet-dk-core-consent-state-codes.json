@@ -1,0 +1,46 @@
+{
+  "resourceType" : "ValueSet",
+  "id" : "dk-core-consent-state-codes",
+  "language" : "en",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: ValueSet dk-core-consent-state-codes</b></p><a name=\"dk-core-consent-state-codes\"> </a><a name=\"hcdk-core-consent-state-codes\"> </a><p>This ValueSet requires the Code system Supplement <a href=\"CodeSystem-consent-state-codes-dk-supplement.html\">DK Consent State Supplement</a>.</p><ul><li>Include all codes defined in <a href=\"http://hl7.org/fhir/R4/codesystem-consent-state-codes.html\"><code>http://hl7.org/fhir/consent-state-codes</code></a><span title=\"Version is explicitly stated to be 4.0.1\"> version &#x1F4CD;4.0.1</span></li></ul></div>"
+  },
+  "extension" : [{
+    "url" : "http://hl7.org/fhir/StructureDefinition/valueset-supplement",
+    "valueCanonical" : "http://hl7.dk/fhir/core/CodeSystem/consent-state-codes-dk-supplement"
+  }],
+  "url" : "http://hl7.dk/fhir/core/ValueSet/dk-core-consent-state-codes",
+  "version" : "3.8.0",
+  "name" : "DkCoreConsentStateCodes",
+  "title" : "DK Core Consent State Codes",
+  "status" : "active",
+  "experimental" : false,
+  "date" : "2026-12-09T19:38:05+01:00",
+  "publisher" : "HL7 Denmark",
+  "contact" : [{
+    "name" : "HL7 Denmark",
+    "telecom" : [{
+      "system" : "url",
+      "value" : "http://www.hl7.dk"
+    },
+    {
+      "system" : "email",
+      "value" : "dk-affiliate@hl7.dk"
+    }]
+  }],
+  "description" : "FHIR consent-state-codes value set with the Danish designation supplement applied.",
+  "jurisdiction" : [{
+    "coding" : [{
+      "system" : "urn:iso:std:iso:3166",
+      "code" : "DK",
+      "display" : "Denmark"
+    }]
+  }],
+  "compose" : {
+    "include" : [{
+      "system" : "http://hl7.org/fhir/consent-state-codes",
+      "version" : "4.0.1"
+    }]
+  }
+}

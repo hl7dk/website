@@ -1,0 +1,78 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix sct: <http://snomed.info/id/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<http://hl7.dk/fhir/core/ServiceRequest/JohnsServiceRequest> a fhir:ServiceRequest ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "JohnsServiceRequest"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "http://hl7.dk/fhir/core/StructureDefinition/dk-core-person-servicerequest" ;
+       fhir:index -1 ;
+       fhir:link <http://hl7.dk/fhir/core/StructureDefinition/dk-core-person-servicerequest>
+     ]
+  ] ;
+  fhir:Resource.language [ fhir:value "en"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ]
+  ] ;
+  fhir:ServiceRequest.status [ fhir:value "active"] ;
+  fhir:ServiceRequest.intent [ fhir:value "plan"] ;
+  fhir:ServiceRequest.category [
+     fhir:index -1 ;
+     fhir:CodeableConcept.coding [
+       fhir:index -1 ;
+       a sct:658161000005107 ;
+       fhir:Coding.system [ fhir:value "http://snomed.info/sct" ] ;
+       fhir:Coding.version [ fhir:value "http://snomed.info/sct/554471000005108" ] ;
+       fhir:Coding.code [ fhir:value "658161000005107" ] ;
+       fhir:Coding.display [ fhir:value "hjemmesygepleje" ]
+     ]
+  ] ;
+  fhir:ServiceRequest.priority [ fhir:value "routine"] ;
+  fhir:ServiceRequest.code [
+     fhir:CodeableConcept.coding [
+       fhir:index -1 ;
+       a sct:225358003 ;
+       fhir:Coding.system [ fhir:value "http://snomed.info/sct" ] ;
+       fhir:Coding.version [ fhir:value "http://snomed.info/sct/554471000005108" ] ;
+       fhir:Coding.code [ fhir:value "225358003" ] ;
+       fhir:Coding.display [ fhir:value "sårbehandling og -pleje" ]
+     ]
+  ] ;
+  fhir:ServiceRequest.orderDetail [
+     fhir:index -1 ;
+     fhir:CodeableConcept.coding [
+       fhir:index -1 ;
+       a sct:410379003 ;
+       fhir:Coding.system [ fhir:value "http://snomed.info/sct" ] ;
+       fhir:Coding.version [ fhir:value "http://snomed.info/sct/554471000005108" ] ;
+       fhir:Coding.code [ fhir:value "410379003" ] ;
+       fhir:Coding.display [ fhir:value "overvågning af forbindingskift/sårpleje" ]
+     ]
+  ] ;
+  fhir:ServiceRequest.subject [
+     fhir:link <http://hl7.dk/fhir/core/Patient/john> ;
+     fhir:Reference.reference [ fhir:value "Patient/john" ]
+  ] ;
+  fhir:ServiceRequest.reasonCode [
+     fhir:index -1 ;
+     fhir:CodeableConcept.coding [
+       fhir:index -1 ;
+       fhir:Coding.system [ fhir:value "http://hl7.org/fhir/sid/icpc-2" ] ;
+       fhir:Coding.code [ fhir:value "S97" ] ;
+       fhir:Coding.display [ fhir:value "Kronisk sår i hud" ]
+     ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<http://hl7.dk/fhir/core/ServiceRequest/JohnsServiceRequest.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

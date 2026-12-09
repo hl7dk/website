@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Location xmlns="http://hl7.org/fhir">
+  <id value="neuroradiologyUnit"/>
+  <meta>
+    <profile value="http://hl7.dk/fhir/core/StructureDefinition/dk-core-location"/>
+  </meta>
+  <language value="en"/>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Generated Narrative: Location neuroradiologyUnit</b></p><a name="neuroradiologyUnit"> </a><a name="hcneuroradiologyUnit"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"/><p style="margin-bottom: 0px">Profile: <a href="StructureDefinition-dk-core-location.html">Danish Core Location Profile</a></p></div><p style="border: 1px #661aff solid; background-color: #e6e6ff; padding: 10px;">Neuro unit (Neuroradiology unit)</p><hr/><table class="grid"><tr><td style="background-color: #f3f5da" title="The status of the location">Status:</td><td>Active</td><td style="background-color: #f3f5da" title="Whether this describes a specific location, or a class of locations">Mode:</td><td>Instance</td></tr><tr><td style="background-color: #f3f5da" title="The physical form of the location (e.g. building, room, vehicle, road)">Form:</td><td colspan="3"><span title="Codes:{http://terminology.hl7.org/CodeSystem/location-physical-type ro}">Room</span></td></tr><tr><td style="background-color: #f3f5da" title="The type of function performed at the location">Type:</td><td colspan="3"><span title="Codes:{http://terminology.hl7.org/CodeSystem/v3-RoleCode RNEU}">Neuroradiology unit</span></td></tr><tr><td style="background-color: #f3f5da" title="Ways to make contact with the location">Contact Detail</td><td colspan="3"><a href="tel:+4523292329">+4523292329</a></td></tr><tr><td style="background-color: #f3f5da" title="The organization responsible for the provisioning and upkeep of the location">Managed By:</td><td colspan="3"><a href="Organization-CenterForDiabetesTeamKvalitet.html">Unnamed Organization (Health center) (urn:oid:1.2.208.176.1.1#1133201000016001)</a></td></tr><tr><td style="background-color: #f3f5da" title="Another location this one is physically a part of">Part Of:</td><td colspan="3"><a href="Location-ambulance.html">Unnamed Location (Ambulance)</a></td></tr></table></div>
+  </text>
+  <status value="active"/>
+  <name value="Neuro unit"/>
+  <mode value="instance"/>
+  <type>
+    <coding>
+      <system value="http://terminology.hl7.org/CodeSystem/v3-RoleCode"/>
+      <code value="RNEU"/>
+      <display value="Neuroradiology unit"/>
+    </coding>
+  </type>
+  <telecom>
+    <system value="phone"/>
+    <value value="+4523292329"/>
+  </telecom>
+  <physicalType>
+    <coding>
+      <system value="http://terminology.hl7.org/CodeSystem/location-physical-type"/>
+      <code value="ro"/>
+      <display value="Room"/>
+    </coding>
+  </physicalType>
+  <managingOrganization>
+    <reference value="Organization/CenterForDiabetesTeamKvalitet"/>
+  </managingOrganization>
+  <partOf>
+    <reference value="Location/ambulance"/>
+  </partOf>
+</Location>

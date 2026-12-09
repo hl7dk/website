@@ -1,0 +1,24 @@
+{
+  "resourceType" : "ValueSet",
+  "id" : "b816dd42-8cea-41f3-8227-84b38901f483-213",
+  "url" : "http://hl7.org/fhir/comparison/ValueSet/b816dd42-8cea-41f3-8227-84b38901f483-213",
+  "name" : "IntersectionSorPracticeSettingCodeExcludingLabAndSorPracticeSettingCodeExcludingLab",
+  "title" : "Intersection of DK SOR Practice Setting Code excluding laboratory codes And DK SOR Practice Setting Code excluding laboratory codes",
+  "status" : "active",
+  "date" : "2026-12-09T19:40:25+01:00",
+  "jurisdiction" : [{
+    "coding" : [{
+      "system" : "urn:iso:std:iso:3166",
+      "code" : "DK",
+      "display" : "Denmark"
+    }]
+  }],
+  "compose" : {
+    "include" : [{
+      "valueSet" : ["http://hl7.dk/fhir/core/ValueSet/dk-core-practice-setting-code"]
+    }],
+    "exclude" : [{
+      "valueSet" : ["http://hl7.dk/fhir/core/ValueSet/dk-core-SCTLaboratorySpecialities"]
+    }]
+  }
+}

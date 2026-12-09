@@ -1,0 +1,54 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<http://hl7.dk/fhir/core/Endpoint/OrthopedicDepartmentEndpoint> a fhir:Endpoint ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "OrthopedicDepartmentEndpoint"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "http://hl7.dk/fhir/core/StructureDefinition/dk-core-endpoint" ;
+       fhir:index -1 ;
+       fhir:link <http://hl7.dk/fhir/core/StructureDefinition/dk-core-endpoint>
+     ]
+  ] ;
+  fhir:Resource.language [ fhir:value "en"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: Endpoint OrthopedicDepartmentEndpoint</b></p><a name=\"OrthopedicDepartmentEndpoint\"> </a><a name=\"hcOrthopedicDepartmentEndpoint\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-dk-core-endpoint.html\">Danish Core Endpoint Profile</a></p></div><p style=\"border: 1px #661aff solid; background-color: #e6e6ff; padding: 10px;\">Ortopædkirurgisk sengeafdeling (HL7 FHIR (Endpoint Connection Type#hl7-fhir-rest)): https://example.org/fhir</p><hr/><table class=\"grid\"><tr><td style=\"background-color: #f3f5da\" title=\"The status of the endpoint\">Status:</td><td colspan=\"3\">Active</td></tr><tr><td style=\"background-color: #f3f5da\" title=\"The technical base address for connecting to this endpoint\">Address:</td><td colspan=\"3\"><a href=\"https://example.org/fhir\">https://example.org/fhir</a></td></tr><tr><td style=\"background-color: #f3f5da\" title=\"The protocol, profile or standard used to connect to the endpoint\">Connection Type:</td><td colspan=\"3\"><a href=\"http://terminology.hl7.org/7.5.0/CodeSystem-endpoint-connection-type.html#endpoint-connection-type-hl7-fhir-rest\">Endpoint Connection Type: hl7-fhir-rest</a> (HL7 FHIR)</td></tr><tr><td style=\"background-color: #f3f5da\" title=\"The type of content that may be used at this endpoint\">Payload Type:</td><td colspan=\"3\"><span title=\"Codes:{http://terminology.hl7.org/CodeSystem/endpoint-payload-type any}\">Any</span></td></tr><tr><td style=\"background-color: #f3f5da\" title=\"The organization that manages this endpoint\">Managed By:</td><td colspan=\"3\"><a href=\"Organization-8510eec9-180b-4e9c-95b6-02fad9f853d3.html\">Ortopædkirurgisk sengeafdeling (Surgical ward) (urn:oid:1.2.208.176.1.1#12345678901)</a></td></tr></table></div>"
+  ] ;
+  fhir:Endpoint.identifier [
+     fhir:index -1 ;
+     fhir:Identifier.system [ fhir:value "http://www.gs1.org/gln" ] ;
+     fhir:Identifier.value [ fhir:value "5798002472264" ]
+  ] ;
+  fhir:Endpoint.status [ fhir:value "active"] ;
+  fhir:Endpoint.connectionType [
+     fhir:Coding.system [ fhir:value "http://terminology.hl7.org/CodeSystem/endpoint-connection-type" ] ;
+     fhir:Coding.code [ fhir:value "hl7-fhir-rest" ]
+  ] ;
+  fhir:Endpoint.name [ fhir:value "Ortopædkirurgisk sengeafdeling"] ;
+  fhir:Endpoint.managingOrganization [
+     fhir:link <http://hl7.dk/fhir/core/Organization/8510eec9-180b-4e9c-95b6-02fad9f853d3> ;
+     fhir:Reference.reference [ fhir:value "Organization/8510eec9-180b-4e9c-95b6-02fad9f853d3" ]
+  ] ;
+  fhir:Endpoint.payloadType [
+     fhir:index -1 ;
+     fhir:CodeableConcept.coding [
+       fhir:index -1 ;
+       fhir:Coding.system [ fhir:value "http://terminology.hl7.org/CodeSystem/endpoint-payload-type" ] ;
+       fhir:Coding.code [ fhir:value "any" ]
+     ]
+  ] ;
+  fhir:Endpoint.address [ fhir:value "https://example.org/fhir"] .
+
+# - ontology header ------------------------------------------------------------
+
+<http://hl7.dk/fhir/core/Endpoint/OrthopedicDepartmentEndpoint.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

@@ -1,0 +1,196 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix loinc: <http://loinc.org/rdf#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix sct: <http://snomed.info/id/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<http://hl7.dk/fhir/core/DocumentReference/94e65db8-2f0c-4a2c-a7c9-06a160d59a13> a fhir:DocumentReference ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "94e65db8-2f0c-4a2c-a7c9-06a160d59a13"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "http://hl7.dk/fhir/core/StructureDefinition/dk-core-minimaldocumentreference" ;
+       fhir:index -1 ;
+       fhir:link <http://hl7.dk/fhir/core/StructureDefinition/dk-core-minimaldocumentreference>
+     ]
+  ] ;
+  fhir:Resource.language [ fhir:value "en"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "extensions" ]
+  ] ;
+  fhir:DomainResource.contained [
+     a fhir:Practitioner ;
+     fhir:index -1 ;
+     fhir:Resource.id [ fhir:value "42cb9200-f421-4d08-8391-7d51a2503cb4" ] ;
+     fhir:Resource.meta [
+       fhir:Meta.profile [
+         fhir:value "http://hl7.dk/fhir/core/StructureDefinition/dk-core-practitioner" ;
+         fhir:index -1 ;
+         fhir:link <http://hl7.dk/fhir/core/StructureDefinition/dk-core-practitioner>
+       ]
+     ] ;
+     fhir:Practitioner.name [
+       fhir:index -1 ;
+       fhir:HumanName.family [ fhir:value "Andersen" ] ;
+       fhir:HumanName.given [
+         fhir:value "Sidsel" ;
+         fhir:index -1
+       ]
+     ]
+  ], [
+     a fhir:Organization ;
+     fhir:index -1 ;
+     fhir:Resource.id [ fhir:value "8fa7df76-bec2-4fe2-9a44-750030a0eda0" ] ;
+     fhir:Resource.meta [
+       fhir:Meta.profile [
+         fhir:value "http://hl7.dk/fhir/core/StructureDefinition/dk-core-organization" ;
+         fhir:index -1 ;
+         fhir:link <http://hl7.dk/fhir/core/StructureDefinition/dk-core-organization>
+       ]
+     ] ;
+     fhir:Organization.identifier [
+       fhir:index -1 ;
+       fhir:Identifier.system [ fhir:value "urn:oid:1.2.208.176.1.1" ] ;
+       fhir:Identifier.value [ fhir:value "61741000016007" ]
+     ] ;
+     fhir:Organization.name [ fhir:value "Lægerne Hasseris Bymidte" ]
+  ], [
+     a fhir:Patient ;
+     fhir:index -1 ;
+     fhir:Resource.id [ fhir:value "37628912-7816-47a3-acd8-396b610be142" ] ;
+     fhir:Resource.meta [
+       fhir:Meta.profile [
+         fhir:value "http://hl7.dk/fhir/core/StructureDefinition/dk-core-patient" ;
+         fhir:index -1 ;
+         fhir:link <http://hl7.dk/fhir/core/StructureDefinition/dk-core-patient>
+       ]
+     ] ;
+     fhir:Patient.identifier [
+       fhir:index -1 ;
+       fhir:Identifier.system [ fhir:value "urn:oid:1.2.208.176.1.2" ] ;
+       fhir:Identifier.value [ fhir:value "0201919990" ]
+     ] ;
+     fhir:Patient.name [
+       fhir:index -1 ;
+       fhir:HumanName.use [ fhir:value "official" ] ;
+       fhir:HumanName.family [ fhir:value "Lauridsen" ] ;
+       fhir:HumanName.given [
+         fhir:value "Else" ;
+         fhir:index -1
+       ], [
+         fhir:value "Test" ;
+         fhir:index -1
+       ]
+     ] ;
+     fhir:Patient.gender [ fhir:value "female" ] ;
+     fhir:Patient.birthDate [ fhir:value "1991-01-02"^^xsd:date ]
+  ] ;
+  fhir:DomainResource.extension [
+     fhir:index -1 ;
+     fhir:Extension.url [ fhir:value "http://hl7.org/fhir/5.0/StructureDefinition/extension-DocumentReference.version" ] ;
+     fhir:Extension.valueString [ fhir:value "1.0.0" ]
+  ] ;
+  fhir:DocumentReference.masterIdentifier [
+     fhir:Identifier.type [
+       fhir:CodeableConcept.coding [
+         fhir:index -1 ;
+         fhir:Coding.system [ fhir:value "https://profiles.ihe.net/ITI/MHD/CodeSystem/IHE.MHD.MHDIdentifierType" ] ;
+         fhir:Coding.code [ fhir:value "uniqueId" ]
+       ]
+     ] ;
+     fhir:Identifier.system [ fhir:value "urn:ietf:rfc:3986" ] ;
+     fhir:Identifier.value [ fhir:value "urn:uuid:bf1bb63b-d405-4dfe-9810-37b16b333a01" ]
+  ] ;
+  fhir:DocumentReference.identifier [
+     fhir:index -1 ;
+     fhir:Identifier.value [ fhir:value "urn:uuid:7c596b9a-112e-4386-ae71-5ecdd3ed7c50" ]
+  ] ;
+  fhir:DocumentReference.status [ fhir:value "current"] ;
+  fhir:DocumentReference.type [
+     fhir:CodeableConcept.coding [
+       fhir:index -1 ;
+       a loinc:11450-4 ;
+       fhir:Coding.system [ fhir:value "http://loinc.org" ] ;
+       fhir:Coding.code [ fhir:value "11450-4" ] ;
+       fhir:Coding.display [ fhir:value "Problem list - Reported" ]
+     ]
+  ] ;
+  fhir:DocumentReference.category [
+     fhir:index -1 ;
+     fhir:CodeableConcept.coding [
+       fhir:index -1 ;
+       fhir:Coding.system [ fhir:value "urn:oid:1.2.208.184.100.9" ] ;
+       fhir:Coding.code [ fhir:value "001" ] ;
+       fhir:Coding.display [ fhir:value "Klinisk rapport" ]
+     ]
+  ] ;
+  fhir:DocumentReference.subject [
+     fhir:Reference.reference [ fhir:value "#37628912-7816-47a3-acd8-396b610be142" ]
+  ] ;
+  fhir:DocumentReference.author [
+     fhir:index -1 ;
+     fhir:Reference.reference [ fhir:value "#8fa7df76-bec2-4fe2-9a44-750030a0eda0" ]
+  ] ;
+  fhir:DocumentReference.authenticator [
+     fhir:Reference.reference [ fhir:value "#42cb9200-f421-4d08-8391-7d51a2503cb4" ]
+  ] ;
+  fhir:DocumentReference.securityLabel [
+     fhir:index -1 ;
+     fhir:CodeableConcept.coding [
+       fhir:index -1 ;
+       fhir:Coding.system [ fhir:value "http://terminology.hl7.org/CodeSystem/v3-Confidentiality" ] ;
+       fhir:Coding.code [ fhir:value "N" ] ;
+       fhir:Coding.display [ fhir:value "normal" ]
+     ]
+  ] ;
+  fhir:DocumentReference.content [
+     fhir:index -1 ;
+     fhir:DocumentReference.content.attachment [
+       fhir:Attachment.contentType [ fhir:value "application/fhir+json" ] ;
+       fhir:Attachment.language [ fhir:value "da" ] ;
+       fhir:Attachment.url [ fhir:value "DOC001.XML" ] ;
+       fhir:Attachment.title [ fhir:value "Diagnoseoversigt for 2509479989" ] ;
+       fhir:Attachment.creation [ fhir:value "2024-05-01T12:00:00+01:00"^^xsd:dateTime ]
+     ] ;
+     fhir:DocumentReference.content.format [
+       fhir:Coding.system [ fhir:value "urn:oid:1.2.208.184.100.10" ] ;
+       fhir:Coding.code [ fhir:value "urn:ad:dk:medcom:plr-v1.0:full" ] ;
+       fhir:Coding.display [ fhir:value "DK PLR schema" ]
+     ]
+  ] ;
+  fhir:DocumentReference.context [
+     fhir:DocumentReference.context.facilityType [
+       fhir:CodeableConcept.coding [
+         fhir:index -1 ;
+         a sct:394761003 ;
+         fhir:Coding.system [ fhir:value "http://snomed.info/sct" ] ;
+         fhir:Coding.version [ fhir:value "http://snomed.info/sct/554471000005108" ] ;
+         fhir:Coding.code [ fhir:value "394761003" ] ;
+         fhir:Coding.display [ fhir:value "almen lægepraksis" ]
+       ]
+     ] ;
+     fhir:DocumentReference.context.practiceSetting [
+       fhir:CodeableConcept.coding [
+         fhir:index -1 ;
+         a sct:408443003 ;
+         fhir:Coding.system [ fhir:value "http://snomed.info/sct" ] ;
+         fhir:Coding.version [ fhir:value "http://snomed.info/sct/554471000005108" ] ;
+         fhir:Coding.code [ fhir:value "408443003" ] ;
+         fhir:Coding.display [ fhir:value "almen lægepraksis" ]
+       ]
+     ] ;
+     fhir:DocumentReference.context.sourcePatientInfo [
+       fhir:Reference.reference [ fhir:value "#37628912-7816-47a3-acd8-396b610be142" ]
+     ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<http://hl7.dk/fhir/core/DocumentReference/94e65db8-2f0c-4a2c-a7c9-06a160d59a13.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

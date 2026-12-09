@@ -5,8 +5,9 @@
   <meta>
     <profile value="http://hl7.dk/fhir/core/StructureDefinition/dk-core-basic-observation"/>
   </meta>
+  <language value="da"/>
   <text>
-    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Generated Narrative: Observation MaxSaturation</b></p><a name="MaxSaturation"> </a><a name="hcMaxSaturation"> </a><div style="display: inline-block; background-color: #d9e0e7; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"/><p style="margin-bottom: 0px">Profile: <a href="StructureDefinition-dk-core-basic-observation.html">Danish Core Basic Observation Profile</a></p></div><p><b>status</b>: Final</p><p><b>category</b>: <span title="Codes:{http://terminology.hl7.org/CodeSystem/observation-category vital-signs}">Vital Signs</span></p><p><b>code</b>: <span title="Codes:{http://loinc.org 2708-6}">Oxygen saturation in Arterial blood</span></p><p><b>subject</b>: <a href="Patient-Max.html">Mr. Max Test Berggren(official) Male, DoB: 1972-07-01 ( urn:oid:1.2.208.176.1.2#DK Central Person Registry (CPR)#0107729995)</a></p><p><b>effective</b>: 2023-08-08 13:30:00+0000</p><p><b>value</b>: 99 %<span style="background: LightGoldenRodYellow"> (Details: UCUM  code% = '%')</span></p><p><b>method</b>: <span title="Codes:{http://snomed.info/sct 272391002}">måling</span></p></div>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml" xml:lang="da" lang="da"><p class="res-header-id"><b>Generated Narrative: Observation MaxSaturation</b></p><a name="MaxSaturation"> </a><a name="hcMaxSaturation"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px">Language: da</p><p style="margin-bottom: 0px">Profile: <a href="StructureDefinition-dk-core-basic-observation.html">Danish Core Basic Observation Profile</a></p></div><p><b>status</b>: Final</p><p><b>category</b>: <span title="Codes:{http://terminology.hl7.org/CodeSystem/observation-category vital-signs}">Vital Signs</span></p><p><b>code</b>: <span title="Codes:{http://loinc.org 2708-6}">Oxygen saturation in Arterial blood</span></p><p><b>subject</b>: <a href="Patient-Max.html">Mr. Max Test Berggren(official) Male, DoB: 1972-07-01 ( urn:oid:1.2.208.176.1.2#DkCentralPersonRegistryCpr#0107729995)</a></p><p><b>effective</b>: 2023-08-08 13:30:00+0000</p><p><b>performer</b>: <a href="Practitioner-SidselSygeplejerske.html">Sidsel Andersen</a></p><p><b>value</b>: 99 %<span style="background: LightGoldenRodYellow"> (Details: UCUM  code% = '%')</span></p><p><b>method</b>: <span title="Codes:{http://snomed.info/sct 272391002}">måling</span></p></div>
   </text>
   <status value="final"/>
   <category>
@@ -26,6 +27,9 @@
     <reference value="Patient/Max"/>
   </subject>
   <effectiveDateTime value="2023-08-08T13:30:00.000Z"/>
+  <performer>
+    <reference value="Practitioner/SidselSygeplejerske"/>
+  </performer>
   <valueQuantity>
     <value value="99"/>
     <unit value="%"/>

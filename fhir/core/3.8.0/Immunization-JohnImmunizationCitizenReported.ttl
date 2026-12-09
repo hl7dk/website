@@ -1,0 +1,61 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<http://hl7.dk/fhir/core/Immunization/JohnImmunizationCitizenReported> a fhir:Immunization ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "JohnImmunizationCitizenReported"] ;
+  fhir:Resource.meta [
+     fhir:Meta.source [ fhir:value "http://vaccinationsregister.dk/schemas/2013/12/01" ] ;
+     fhir:Meta.profile [
+       fhir:value "http://hl7.dk/fhir/core/StructureDefinition/dk-core-immunization" ;
+       fhir:index 0 ;
+       fhir:link <http://hl7.dk/fhir/core/StructureDefinition/dk-core-immunization>
+     ]
+  ] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: Immunization JohnImmunizationCitizenReported</b></p><a name=\"JohnImmunizationCitizenReported\"> </a><a name=\"hcJohnImmunizationCitizenReported\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Information Source: <a href=\"http://vaccinationsregister.dk/schemas/2013/12/01\">http://vaccinationsregister.dk/schemas/2013/12/01</a></p><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-dk-core-immunization.html\">Danish Core Immunization Profile</a></p></div><p><b>identifier</b>: <code>http://vaccinationsregister.dk/schemas/2013/12/01/VaccinationIdentifier</code>/32206059912</p><p><b>status</b>: Completed</p><p><b>vaccineCode</b>: <span title=\"Codes:{http://www.whocc.no/atc J07BC02}\">Havrix mod Hepatitis A</span></p><p><b>patient</b>: <a href=\"Patient-john.html\">Johnny Male, DoB: 1960-01-02 ( urn:oid:1.2.208.176.1.2#DkCentralPersonRegistryCpr#0201609995)</a></p><p><b>occurrence</b>: 2019-06-14</p><p><b>recorded</b>: 2025-09-30 10:02:41+0200</p><p><b>primarySource</b>: false</p><p><b>reportOrigin</b>: <span title=\"Codes:{http://terminology.hl7.org/CodeSystem/immunization-origin recall}\">Oprettet af borger</span></p></div>"
+  ] ;
+  fhir:Immunization.identifier [
+     fhir:index 0 ;
+     fhir:Identifier.system [ fhir:value "http://vaccinationsregister.dk/schemas/2013/12/01/VaccinationIdentifier" ] ;
+     fhir:Identifier.value [ fhir:value "32206059912" ]
+  ] ;
+  fhir:Immunization.status [ fhir:value "completed"] ;
+  fhir:Immunization.vaccineCode [
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "http://www.whocc.no/atc" ] ;
+       fhir:Coding.code [ fhir:value "J07BC02" ] ;
+       fhir:Coding.display [ fhir:value "hepatitis A, inactivated, whole virus" ]
+     ] ;
+     fhir:CodeableConcept.text [ fhir:value "Havrix mod Hepatitis A" ]
+  ] ;
+  fhir:Immunization.patient [
+     fhir:link <http://hl7.dk/fhir/core/Patient/john> ;
+     fhir:Reference.reference [ fhir:value "Patient/john" ]
+  ] ;
+  fhir:Immunization.occurrenceDateTime [ fhir:value "2019-06-14"^^xsd:date] ;
+  fhir:Immunization.recorded [ fhir:value "2025-09-30T10:02:41+02:00"^^xsd:dateTime] ;
+  fhir:Immunization.primarySource [ fhir:value "false"^^xsd:boolean] ;
+  fhir:Immunization.reportOrigin [
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "http://terminology.hl7.org/CodeSystem/immunization-origin" ] ;
+       fhir:Coding.code [ fhir:value "recall" ] ;
+       fhir:Coding.display [ fhir:value "Parent/Guardian/Patient Recall" ]
+     ] ;
+     fhir:CodeableConcept.text [ fhir:value "Oprettet af borger" ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<http://hl7.dk/fhir/core/Immunization/JohnImmunizationCitizenReported.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

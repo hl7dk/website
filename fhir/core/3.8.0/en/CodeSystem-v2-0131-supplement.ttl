@@ -1,0 +1,156 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<http://hl7.dk/fhir/core/CodeSystem/v2-0131-supplement> a fhir:CodeSystem ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "v2-0131-supplement"] ;
+  fhir:Resource.language [ fhir:value "en"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem v2-0131-supplement</b></p><a name=\"v2-0131-supplement\"> </a><a name=\"hcv2-0131-supplement\"> </a><p>This code system supplement <code>http://hl7.dk/fhir/core/CodeSystem/v2-0131-supplement</code> defines displays on the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Dansk (Danish, da)</b></td></tr><tr><td><a style=\"white-space:nowrap\" href=\"http://terminology.hl7.org/7.5.0/CodeSystem-v2-0131.html#v2-0131-BP\">BP</a><a name=\"v2-0131-supplement-BP\"> </a></td><td>Faktureringskontaktperson</td></tr><tr><td><a style=\"white-space:nowrap\" href=\"http://terminology.hl7.org/7.5.0/CodeSystem-v2-0131.html#v2-0131-C\">C</a><a name=\"v2-0131-supplement-C\"> </a></td><td>Nødkontakt</td></tr><tr><td><a style=\"white-space:nowrap\" href=\"http://terminology.hl7.org/7.5.0/CodeSystem-v2-0131.html#v2-0131-CP\">CP</a><a name=\"v2-0131-supplement-CP\"> </a></td><td>Kontaktperson</td></tr><tr><td><a style=\"white-space:nowrap\" href=\"http://terminology.hl7.org/7.5.0/CodeSystem-v2-0131.html#v2-0131-E\">E</a><a name=\"v2-0131-supplement-E\"> </a></td><td>Arbejdsgiver</td></tr><tr><td><a style=\"white-space:nowrap\" href=\"http://terminology.hl7.org/7.5.0/CodeSystem-v2-0131.html#v2-0131-EP\">EP</a><a name=\"v2-0131-supplement-EP\"> </a></td><td>Akut kontaktperson</td></tr><tr><td><a style=\"white-space:nowrap\" href=\"http://terminology.hl7.org/7.5.0/CodeSystem-v2-0131.html#v2-0131-F\">F</a><a name=\"v2-0131-supplement-F\"> </a></td><td>Føderalt agentur</td></tr><tr><td><a style=\"white-space:nowrap\" href=\"http://terminology.hl7.org/7.5.0/CodeSystem-v2-0131.html#v2-0131-I\">I</a><a name=\"v2-0131-supplement-I\"> </a></td><td>Forsikringsselskab</td></tr><tr><td><a style=\"white-space:nowrap\" href=\"http://terminology.hl7.org/7.5.0/CodeSystem-v2-0131.html#v2-0131-N\">N</a><a name=\"v2-0131-supplement-N\"> </a></td><td>Pårørende</td></tr><tr><td><a style=\"white-space:nowrap\" href=\"http://terminology.hl7.org/7.5.0/CodeSystem-v2-0131.html#v2-0131-O\">O</a><a name=\"v2-0131-supplement-O\"> </a></td><td>Andet</td></tr><tr><td><a style=\"white-space:nowrap\" href=\"http://terminology.hl7.org/7.5.0/CodeSystem-v2-0131.html#v2-0131-PR\">PR</a><a name=\"v2-0131-supplement-PR\"> </a></td><td>Person, der forbereder henvisning</td></tr><tr><td><a style=\"white-space:nowrap\" href=\"http://terminology.hl7.org/7.5.0/CodeSystem-v2-0131.html#v2-0131-S\">S</a><a name=\"v2-0131-supplement-S\"> </a></td><td>Statsagentur</td></tr><tr><td><a style=\"white-space:nowrap\" href=\"http://terminology.hl7.org/7.5.0/CodeSystem-v2-0131.html#v2-0131-U\">U</a><a name=\"v2-0131-supplement-U\"> </a></td><td>Ukendt</td></tr></table></div>"
+  ] ;
+  fhir:CodeSystem.url [ fhir:value "http://hl7.dk/fhir/core/CodeSystem/v2-0131-supplement"] ;
+  fhir:CodeSystem.version [ fhir:value "3.8.0"] ;
+  fhir:CodeSystem.name [ fhir:value "V2_0131DkSupplement"] ;
+  fhir:CodeSystem.title [ fhir:value "DK v2 Contact Role Supplement"] ;
+  fhir:CodeSystem.status [ fhir:value "active"] ;
+  fhir:CodeSystem.experimental [ fhir:value "false"^^xsd:boolean] ;
+  fhir:CodeSystem.date [ fhir:value "2026-12-09T19:38:05+01:00"^^xsd:dateTime] ;
+  fhir:CodeSystem.publisher [ fhir:value "HL7 Denmark"] ;
+  fhir:CodeSystem.contact [
+     fhir:index -1 ;
+     fhir:ContactDetail.name [ fhir:value "HL7 Denmark" ] ;
+     fhir:ContactDetail.telecom [
+       fhir:index -1 ;
+       fhir:ContactPoint.system [ fhir:value "url" ] ;
+       fhir:ContactPoint.value [ fhir:value "http://www.hl7.dk" ]
+     ], [
+       fhir:index -1 ;
+       fhir:ContactPoint.system [ fhir:value "email" ] ;
+       fhir:ContactPoint.value [ fhir:value "dk-affiliate@hl7.dk" ]
+     ]
+  ] ;
+  fhir:CodeSystem.description [ fhir:value "CodeSystem supplement with danish translations for Contact Role"] ;
+  fhir:CodeSystem.jurisdiction [
+     fhir:index -1 ;
+     fhir:CodeableConcept.coding [
+       fhir:index -1 ;
+       fhir:Coding.system [ fhir:value "urn:iso:std:iso:3166" ] ;
+       fhir:Coding.code [ fhir:value "DK" ] ;
+       fhir:Coding.display [ fhir:value "Denmark" ]
+     ]
+  ] ;
+  fhir:CodeSystem.content [ fhir:value "supplement"] ;
+  fhir:CodeSystem.supplements [
+     fhir:value "http://terminology.hl7.org/CodeSystem/v2-0131" ;
+     fhir:link <http://terminology.hl7.org/CodeSystem/v2-0131>
+  ] ;
+  fhir:CodeSystem.concept [
+     fhir:index -1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "BP" ] ;
+     fhir:CodeSystem.concept.designation [
+       fhir:index -1 ;
+       fhir:CodeSystem.concept.designation.language [ fhir:value "da" ] ;
+       fhir:CodeSystem.concept.designation.value [ fhir:value "Faktureringskontaktperson" ]
+     ]
+  ], [
+     fhir:index -1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "C" ] ;
+     fhir:CodeSystem.concept.designation [
+       fhir:index -1 ;
+       fhir:CodeSystem.concept.designation.language [ fhir:value "da" ] ;
+       fhir:CodeSystem.concept.designation.value [ fhir:value "Nødkontakt" ]
+     ]
+  ], [
+     fhir:index -1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "CP" ] ;
+     fhir:CodeSystem.concept.designation [
+       fhir:index -1 ;
+       fhir:CodeSystem.concept.designation.language [ fhir:value "da" ] ;
+       fhir:CodeSystem.concept.designation.value [ fhir:value "Kontaktperson" ]
+     ]
+  ], [
+     fhir:index -1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "E" ] ;
+     fhir:CodeSystem.concept.designation [
+       fhir:index -1 ;
+       fhir:CodeSystem.concept.designation.language [ fhir:value "da" ] ;
+       fhir:CodeSystem.concept.designation.value [ fhir:value "Arbejdsgiver" ]
+     ]
+  ], [
+     fhir:index -1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "EP" ] ;
+     fhir:CodeSystem.concept.designation [
+       fhir:index -1 ;
+       fhir:CodeSystem.concept.designation.language [ fhir:value "da" ] ;
+       fhir:CodeSystem.concept.designation.value [ fhir:value "Akut kontaktperson" ]
+     ]
+  ], [
+     fhir:index -1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "F" ] ;
+     fhir:CodeSystem.concept.designation [
+       fhir:index -1 ;
+       fhir:CodeSystem.concept.designation.language [ fhir:value "da" ] ;
+       fhir:CodeSystem.concept.designation.value [ fhir:value "Føderalt agentur" ]
+     ]
+  ], [
+     fhir:index -1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "I" ] ;
+     fhir:CodeSystem.concept.designation [
+       fhir:index -1 ;
+       fhir:CodeSystem.concept.designation.language [ fhir:value "da" ] ;
+       fhir:CodeSystem.concept.designation.value [ fhir:value "Forsikringsselskab" ]
+     ]
+  ], [
+     fhir:index -1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "N" ] ;
+     fhir:CodeSystem.concept.designation [
+       fhir:index -1 ;
+       fhir:CodeSystem.concept.designation.language [ fhir:value "da" ] ;
+       fhir:CodeSystem.concept.designation.value [ fhir:value "Pårørende" ]
+     ]
+  ], [
+     fhir:index -1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "O" ] ;
+     fhir:CodeSystem.concept.designation [
+       fhir:index -1 ;
+       fhir:CodeSystem.concept.designation.language [ fhir:value "da" ] ;
+       fhir:CodeSystem.concept.designation.value [ fhir:value "Andet" ]
+     ]
+  ], [
+     fhir:index -1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "PR" ] ;
+     fhir:CodeSystem.concept.designation [
+       fhir:index -1 ;
+       fhir:CodeSystem.concept.designation.language [ fhir:value "da" ] ;
+       fhir:CodeSystem.concept.designation.value [ fhir:value "Person, der forbereder henvisning" ]
+     ]
+  ], [
+     fhir:index -1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "S" ] ;
+     fhir:CodeSystem.concept.designation [
+       fhir:index -1 ;
+       fhir:CodeSystem.concept.designation.language [ fhir:value "da" ] ;
+       fhir:CodeSystem.concept.designation.value [ fhir:value "Statsagentur" ]
+     ]
+  ], [
+     fhir:index -1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "U" ] ;
+     fhir:CodeSystem.concept.designation [
+       fhir:index -1 ;
+       fhir:CodeSystem.concept.designation.language [ fhir:value "da" ] ;
+       fhir:CodeSystem.concept.designation.value [ fhir:value "Ukendt" ]
+     ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<http://hl7.dk/fhir/core/CodeSystem/v2-0131-supplement.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

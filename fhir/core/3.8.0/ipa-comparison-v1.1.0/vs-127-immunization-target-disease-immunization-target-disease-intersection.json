@@ -1,0 +1,40 @@
+{
+  "resourceType" : "ValueSet",
+  "id" : "e1c90317-2342-4c37-ad10-da55cd80f726-87",
+  "url" : "http://hl7.org/fhir/comparison/ValueSet/e1c90317-2342-4c37-ad10-da55cd80f726-87",
+  "name" : "IntersectionImmunizationTargetDiseaseCodesAndImmunizationTargetDiseaseCodes",
+  "title" : "Intersection of Immunization Target Disease Codes And Immunization Target Disease Codes",
+  "status" : "draft",
+  "date" : "2026-12-09T19:40:29+01:00",
+  "compose" : {
+    "include" : [{
+      "concept" : [{
+        "code" : "1857005"
+      },
+      {
+        "code" : "397430003"
+      },
+      {
+        "code" : "14189004"
+      },
+      {
+        "code" : "36989005"
+      },
+      {
+        "code" : "36653000"
+      },
+      {
+        "code" : "76902006"
+      },
+      {
+        "code" : "709410003"
+      },
+      {
+        "code" : "27836007"
+      },
+      {
+        "code" : "398102009"
+      }]
+    }]
+  }
+}

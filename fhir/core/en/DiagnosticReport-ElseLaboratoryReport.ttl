@@ -1,0 +1,84 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix loinc: <http://loinc.org/rdf#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix sct: <http://snomed.info/id/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<http://hl7.dk/fhir/core/DiagnosticReport/ElseLaboratoryReport> a fhir:DiagnosticReport ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "ElseLaboratoryReport"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "http://hl7.dk/fhir/core/StructureDefinition/dk-core-diagnostic-report" ;
+       fhir:index -1 ;
+       fhir:link <http://hl7.dk/fhir/core/StructureDefinition/dk-core-diagnostic-report>
+     ]
+  ] ;
+  fhir:Resource.language [ fhir:value "en"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ]
+  ] ;
+  fhir:DiagnosticReport.status [ fhir:value "final"] ;
+  fhir:DiagnosticReport.category [
+     fhir:index -1 ;
+     fhir:CodeableConcept.coding [
+       fhir:index -1 ;
+       a sct:394596001 ;
+       fhir:Coding.system [ fhir:value "http://snomed.info/sct" ] ;
+       fhir:Coding.version [ fhir:value "http://snomed.info/sct/554471000005108" ] ;
+       fhir:Coding.code [ fhir:value "394596001" ] ;
+       fhir:Coding.display [ fhir:value "klinisk biokemi" ]
+     ]
+  ], [
+     fhir:index -1 ;
+     fhir:CodeableConcept.coding [
+       fhir:index -1 ;
+       a loinc:18719-5 ;
+       fhir:Coding.system [ fhir:value "http://loinc.org" ] ;
+       fhir:Coding.code [ fhir:value "18719-5" ] ;
+       fhir:Coding.display [ fhir:value "Chemistry studies (set)" ]
+     ]
+  ] ;
+  fhir:DiagnosticReport.code [
+     fhir:CodeableConcept.coding [
+       fhir:index -1 ;
+       a loinc:11502-2 ;
+       fhir:Coding.system [ fhir:value "http://loinc.org" ] ;
+       fhir:Coding.code [ fhir:value "11502-2" ] ;
+       fhir:Coding.display [ fhir:value "Laboratory report" ]
+     ]
+  ] ;
+  fhir:DiagnosticReport.subject [
+     fhir:link <http://hl7.dk/fhir/core/Patient/else> ;
+     fhir:Reference.reference [ fhir:value "Patient/else" ]
+  ] ;
+  fhir:DiagnosticReport.effectiveDateTime [ fhir:value "2023-09-15T10:00:00.000Z"^^xsd:dateTime] ;
+  fhir:DiagnosticReport.performer [
+     fhir:index -1 ;
+     fhir:link <http://hl7.dk/fhir/core/Organization/KliniskBiokemiHBY> ;
+     fhir:Reference.reference [ fhir:value "Organization/KliniskBiokemiHBY" ]
+  ] ;
+  fhir:DiagnosticReport.result [
+     fhir:index -1 ;
+     fhir:link <http://hl7.dk/fhir/core/Observation/ElseINR> ;
+     fhir:Reference.reference [ fhir:value "Observation/ElseINR" ]
+  ], [
+     fhir:index -1 ;
+     fhir:link <http://hl7.dk/fhir/core/Observation/ElseKalium> ;
+     fhir:Reference.reference [ fhir:value "Observation/ElseKalium" ]
+  ], [
+     fhir:index -1 ;
+     fhir:link <http://hl7.dk/fhir/core/Observation/ElseNatrium> ;
+     fhir:Reference.reference [ fhir:value "Observation/ElseNatrium" ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<http://hl7.dk/fhir/core/DiagnosticReport/ElseLaboratoryReport.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

@@ -1,0 +1,45 @@
+{
+  "resourceType" : "ValueSet",
+  "id" : "dk-core-icpc2-codes",
+  "language" : "en",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: ValueSet dk-core-icpc2-codes</b></p><a name=\"dk-core-icpc2-codes\"> </a><a name=\"hcdk-core-icpc2-codes\"> </a><p>This ValueSet requires the Code system Supplement <code>http://hl7.dk/fhir/core/CodeSystem/icpc2E-DK</code>.</p><ul><li>Include all codes defined in <a href=\"http://terminology.hl7.org/6.5.0/CodeSystem-v3-icpc2E.html\"><code>http://hl7.org/fhir/sid/icpc-2</code></a><span title=\"Version is not explicitly stated. No matching Code System found\"> version Not Stated (use latest from terminology server)</span></li></ul></div>"
+  },
+  "extension" : [{
+    "url" : "http://hl7.org/fhir/StructureDefinition/valueset-supplement",
+    "valueCanonical" : "http://hl7.dk/fhir/core/CodeSystem/icpc2E-DK"
+  }],
+  "url" : "http://hl7.dk/fhir/core/ValueSet/dk-core-icpc2-codes",
+  "version" : "3.8.0",
+  "name" : "DkCoreIcpc2Codes",
+  "title" : "DK Core ICPC-2 Codes",
+  "status" : "active",
+  "experimental" : false,
+  "date" : "2026-12-09T19:50:48+01:00",
+  "publisher" : "HL7 Denmark",
+  "contact" : [{
+    "name" : "HL7 Denmark",
+    "telecom" : [{
+      "system" : "url",
+      "value" : "http://www.hl7.dk"
+    },
+    {
+      "system" : "email",
+      "value" : "dk-affiliate@hl7.dk"
+    }]
+  }],
+  "description" : "All codes from ICPC-2 (International Classification of Primary Care, second edition), used to code conditions and reasons for contact in primary care. ICPC-2 is copyright WONCA; this value set only references the code system and does not redistribute its content.",
+  "jurisdiction" : [{
+    "coding" : [{
+      "system" : "urn:iso:std:iso:3166",
+      "code" : "DK",
+      "display" : "Denmark"
+    }]
+  }],
+  "compose" : {
+    "include" : [{
+      "system" : "http://hl7.org/fhir/sid/icpc-2"
+    }]
+  }
+}

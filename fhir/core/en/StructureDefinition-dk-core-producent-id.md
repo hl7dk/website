@@ -1,0 +1,84 @@
+# Producent Id - HL7 FHIR Implementation Guide: DK Core v3.8.0
+
+## Data Type Profile: Producent Id 
+
+**Usages:**
+
+* Use this DataType Profile: [Danish Core Organization Profile](StructureDefinition-dk-core-organization.md)
+
+You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/hl7.fhir.dk.core|current/StructureDefinition/StructureDefinition-dk-core-producent-id.json)
+
+### Formal Views of Profile Content
+
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+
+ 
+
+Other representations of profile: [CSV](../StructureDefinition-dk-core-producent-id.csv), [Excel](../StructureDefinition-dk-core-producent-id.xlsx), [Schematron](../StructureDefinition-dk-core-producent-id.sch) 
+
+
+
+## Resource Content
+
+```json
+{
+  "resourceType" : "StructureDefinition",
+  "id" : "dk-core-producent-id",
+  "url" : "http://hl7.dk/fhir/core/StructureDefinition/dk-core-producent-id",
+  "version" : "3.8.0",
+  "name" : "ProducentId",
+  "title" : "Producent Id",
+  "status" : "active",
+  "date" : "2026-12-09T19:50:48+01:00",
+  "publisher" : "HL7 Denmark",
+  "contact" : [{
+    "name" : "HL7 Denmark",
+    "telecom" : [{
+      "system" : "url",
+      "value" : "http://www.hl7.dk"
+    },
+    {
+      "system" : "email",
+      "value" : "dk-affiliate@hl7.dk"
+    }]
+  }],
+  "description" : "Offical MedCom code describing the producer of lab results",
+  "jurisdiction" : [{
+    "coding" : [{
+      "system" : "urn:iso:std:iso:3166",
+      "code" : "DK",
+      "display" : "Denmark"
+    }]
+  }],
+  "fhirVersion" : "4.0.1",
+  "mapping" : [{
+    "identity" : "servd",
+    "uri" : "http://www.omg.org/spec/ServD/1.0/",
+    "name" : "ServD"
+  }],
+  "kind" : "complex-type",
+  "abstract" : false,
+  "type" : "Identifier",
+  "baseDefinition" : "http://hl7.org/fhir/StructureDefinition/Identifier",
+  "derivation" : "constraint",
+  "differential" : {
+    "element" : [{
+      "id" : "Identifier.use",
+      "path" : "Identifier.use",
+      "fixedCode" : "official"
+    },
+    {
+      "id" : "Identifier.system",
+      "path" : "Identifier.system",
+      "min" : 1,
+      "fixedUri" : "http://medcomfhir.dk/ig/terminology/CodeSystem/MedComProducentID"
+    },
+    {
+      "id" : "Identifier.value",
+      "path" : "Identifier.value",
+      "min" : 1
+    }]
+  }
+}
+
+```

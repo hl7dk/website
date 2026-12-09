@@ -5,6 +5,7 @@
   <meta>
     <profile value="http://hl7.dk/fhir/core/StructureDefinition/dk-core-patient"/>
     <security>
+      <system value="http://terminology.hl7.org/CodeSystem/v3-Confidentiality"/>
       <code value="R"/>
       <display value="Restricted"/>
     </security>

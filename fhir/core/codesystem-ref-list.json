@@ -1,18 +1,18 @@
 {
   "codeSystems" : [{
     "url" : "http://hl7.dk/fhir/core/CodeSystem/DkCoreProfessionGroupCodes",
-    "version" : "3.7.0",
+    "version" : "3.8.0",
     "status" : "active",
     "name" : "DkCoreProfessionGroupCodes",
     "title" : "DK Profession Group Codes",
-    "description" : "DK health ProfessionGroup codes as defined by https://www.retsinformation.dk/eli/lta/2019/731, and derived from http://autregwebservice.sst.dk/autregservice.asmx/GetAllProfessionGroups. Code (5176) was not uniqe, and have been converted to 5176a and 5176b",
+    "description" : "DK health ProfessionGroup codes as defined by https://www.retsinformation.dk/eli/lta/2024/1008, and derived from https://autregwebservice.stps.dk/autregservice.asmx/GetAllProfessionGroups",
     "uses" : {
     },
     "ValueSet-DkCoreProfessionGroupValueSet.html" : "DK Profession Group"
   },
   {
     "url" : "http://hl7.dk/fhir/core/CodeSystem/dk-core-d-ecpr-codes",
-    "version" : "3.7.0",
+    "version" : "3.8.0",
     "status" : "active",
     "name" : "DkCoreDeCPRCodes",
     "title" : "DK Decentralised eCPR Systems",
@@ -23,10 +23,10 @@
   },
   {
     "url" : "http://hl7.dk/fhir/core/CodeSystem/dk-core-municipality-codes",
-    "version" : "3.7.0",
+    "version" : "3.8.0",
     "status" : "active",
     "name" : "MunicipalityCodes",
-    "title" : "DK Municipality Codes",
+    "title" : "DK Municipality Code System",
     "description" : "Municipality codes as defined by https://danmarksadresser.dk/adressedata/kodelister/kommunekodeliste/ and https://sundhedsdatastyrelsen.dk/-/media/sds/filer/rammer-og-retningslinjer/patientregistrering/relaterede/kommuneklassifikation.pdf",
     "uses" : {
     },
@@ -34,7 +34,7 @@
   },
   {
     "url" : "http://hl7.dk/fhir/core/CodeSystem/dk-core-municipality-codes-greenland",
-    "version" : "3.7.0",
+    "version" : "3.8.0",
     "status" : "active",
     "name" : "GreenlandMunicipalityCodes",
     "title" : "DK Greenland Municipality Codes",
@@ -45,7 +45,7 @@
   },
   {
     "url" : "http://hl7.dk/fhir/core/CodeSystem/dk-marital-status",
-    "version" : "3.7.0",
+    "version" : "3.8.0",
     "status" : "active",
     "name" : "DkMaritalStatus",
     "title" : "DK Marital Statuses",
@@ -56,7 +56,7 @@
   },
   {
     "url" : "http://hl7.dk/fhir/core/CodeSystem/dk-relatedperson-relationshipcodes",
-    "version" : "3.7.0",
+    "version" : "3.8.0",
     "status" : "active",
     "name" : "DkRelatedPersonRelationshipCodes",
     "title" : "DK Related Person Relationship Codes",
@@ -64,6 +64,149 @@
     "uses" : {
     },
     "ValueSet-dk-core-RelatedPersonRelationshipTypes.html" : "DK Related Person Relationship Types"
+  },
+  {
+    "url" : "http://hl7.dk/fhir/core/CodeSystem/icd10-danish-extensions",
+    "version" : "2026-03-16",
+    "status" : "active",
+    "name" : "Icd10DanishExtensions",
+    "title" : "Danish extensions and deviations to ICD-10",
+    "description" : "Danish SKS diagnosis codes that are not part of plain ICD-10: finer-grained extensions under existing ICD-10 categories and Danish-only blocks. Generated from SKScomplete.txt diffed against http://hl7.org/fhir/sid/icd-10 version 2019-covid-expanded by scripts/sks_icd10_diff.py.",
+    "uses" : {
+    },
+    "ValueSet-dk-core-diagnosis-codes.html" : "DK Core Diagnosis Codes"
+  },
+  {
+    "url" : "http://hl7.org/fhir/address-type",
+    "version" : "4.0.1",
+    "status" : "active",
+    "name" : "AddressType",
+    "title" : "AddressType",
+    "description" : "The type of an address (physical / postal).",
+    "oids" : ["2.16.840.1.113883.4.642.4.70"],
+    "uses" : {
+    },
+    "ValueSet-dk-core-address-type.html" : "DK Core Address Type"
+  },
+  {
+    "url" : "http://hl7.org/fhir/address-use",
+    "version" : "4.0.1",
+    "status" : "active",
+    "name" : "AddressUse",
+    "title" : "AddressUse",
+    "description" : "The use of an address.",
+    "oids" : ["2.16.840.1.113883.4.642.4.68"],
+    "uses" : {
+    },
+    "ValueSet-dk-core-address-use.html" : "DK Core Address Use"
+  },
+  {
+    "url" : "http://hl7.org/fhir/administrative-gender",
+    "version" : "4.0.1",
+    "status" : "active",
+    "name" : "AdministrativeGender",
+    "title" : "AdministrativeGender",
+    "description" : "The gender of a person used for administrative purposes.",
+    "oids" : ["2.16.840.1.113883.4.642.4.2"],
+    "uses" : {
+    },
+    "ValueSet-dk-core-administrative-gender.html" : "DK Core Administrative Gender"
+  },
+  {
+    "url" : "http://hl7.org/fhir/care-team-status",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "CareTeamStatus",
+    "title" : "CareTeamStatus",
+    "description" : "Indicates the status of the care team.",
+    "oids" : ["2.16.840.1.113883.4.642.4.154"],
+    "uses" : {
+    },
+    "ValueSet-dk-core-care-team-status.html" : "DK Core Care Team Status"
+  },
+  {
+    "url" : "http://hl7.org/fhir/consent-state-codes",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "ConsentState",
+    "title" : "ConsentState",
+    "description" : "Indicates the state of the consent.",
+    "oids" : ["2.16.840.1.113883.4.642.4.756"],
+    "uses" : {
+    },
+    "ValueSet-dk-core-consent-state-codes.html" : "DK Core Consent State Codes"
+  },
+  {
+    "url" : "http://hl7.org/fhir/days-of-week",
+    "version" : "4.0.1",
+    "status" : "active",
+    "name" : "DaysOfWeek",
+    "title" : "DaysOfWeek",
+    "description" : "The days of the week.",
+    "oids" : ["2.16.840.1.113883.4.642.4.513"],
+    "uses" : {
+    },
+    "ValueSet-dk-core-days-of-week.html" : "DK Core Days Of Week"
+  },
+  {
+    "url" : "http://hl7.org/fhir/episode-of-care-status",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "EpisodeOfCareStatus",
+    "title" : "EpisodeOfCareStatus",
+    "description" : "The status of the episode of care.",
+    "oids" : ["2.16.840.1.113883.4.642.4.665"],
+    "uses" : {
+    },
+    "ValueSet-dk-core-episode-of-care-status.html" : "DK Core Episode Of Care Status"
+  },
+  {
+    "url" : "http://hl7.org/fhir/publication-status",
+    "version" : "4.0.1",
+    "status" : "active",
+    "name" : "PublicationStatus",
+    "title" : "PublicationStatus",
+    "description" : "The lifecycle status of an artifact.",
+    "oids" : ["2.16.840.1.113883.4.642.4.4"],
+    "uses" : {
+    },
+    "ValueSet-dk-core-publication-status.html" : "DK Core Publication Status"
+  },
+  {
+    "url" : "http://hl7.org/fhir/request-status",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "RequestStatus",
+    "title" : "RequestStatus",
+    "description" : "Codes identifying the lifecycle stage of a request.",
+    "oids" : ["2.16.840.1.113883.4.642.4.112"],
+    "uses" : {
+    },
+    "ValueSet-dk-core-request-status.html" : "DK Core Request Status"
+  },
+  {
+    "url" : "http://hl7.org/fhir/sid/icd-10",
+    "version" : "2.1.1",
+    "status" : "retired",
+    "name" : "Icd10",
+    "title" : "ICD-10",
+    "description" : "International Classification of Diseases revision 10 (ICD 10)",
+    "oids" : ["2.16.840.1.113883.6.3"],
+    "uses" : {
+    },
+    "ValueSet-dk-core-diagnosis-codes.html" : "DK Core Diagnosis Codes"
+  },
+  {
+    "url" : "http://hl7.org/fhir/sid/icpc-2",
+    "version" : "2.1.0",
+    "status" : "active",
+    "name" : "Icpc2E",
+    "title" : "International Classification of Primary Care, second edition (1998)",
+    "description" : "International Classification of Primary Care / prepared by the Classification Committee of the World Organization of National Colleges, Academies and Academic Associations of General Practitioners/Family Physicians (WONCA), known more briefly as the World",
+    "oids" : ["2.16.840.1.113883.6.139"],
+    "uses" : {
+    },
+    "ValueSet-dk-core-icpc2-codes.html" : "DK Core ICPC-2 Codes"
   },
   {
     "url" : "http://loinc.org",
@@ -75,9 +218,9 @@
     "oids" : ["2.16.840.1.113883.6.1"],
     "uses" : {
     },
+    "ValueSet-dk-core-LoincDiagnosticDocumentTypes.html" : "DK Core LOINC Diagnostic Document Types",
     "ValueSet-dk-core-LoincLabStudyTypes.html" : "DK Core Laboratory study types",
-    "ValueSet-dk-core-LoincBasicObservation.html" : "DK Core LOINC Basic Observations",
-    "ValueSet-dk-core-LoincDiagnosticDocumentTypes.html" : "DK Core LOINC Diagnostic Document Types"
+    "ValueSet-dk-core-LoincBasicObservation.html" : "DK Core LOINC Basic Observations"
   },
   {
     "url" : "http://npu-terminology.org",
@@ -101,33 +244,33 @@
     "oids" : ["2.16.840.1.113883.6.96"],
     "uses" : {
     },
-    "ValueSet-dk-core-TechniquesSCTCodes.html" : "DK TechniquesSCTCodes",
-    "ValueSet-sor-organization-type.html" : "DK SOR Organization Type",
-    "ValueSet-dk-core-servicerequest-codes.html" : "DK codes for ServiceRequest",
-    "ValueSet-dk-core-SCTBasicObservation.html" : "DK Core SNOMED CT Basic Observation",
     "http://hl7.org/fhir/R4/valueset-condition-code.html" : "Condition/Problem/Diagnosis Codes",
     "ValueSet-dk-core-practice-setting-code.html" : "DK SOR Practice Setting Code",
+    "ValueSet-dk-core-servicerequest-codes.html" : "DK codes for ServiceRequest",
+    "ValueSet-dk-core-SCTBasicObservation.html" : "DK Core SNOMED CT Basic Observation",
+    "ValueSet-sor-organization-type.html" : "DK SOR Organization Type",
+    "ValueSet-dk-core-TechniquesSCTCodes.html" : "DK TechniquesSCTCodes",
     "ValueSet-dk-core-SCTLaboratorySpecialities.html" : "SNOMED CT Laboratory Specialities"
   },
   {
-    "url" : "http://terminology.hl7.org/CodeSystem/v3-ActCode",
-    "version" : "2018-08-12",
+    "url" : "http://terminology.hl7.org/CodeSystem/v2-0131",
+    "version" : "3.0.0",
     "status" : "active",
-    "name" : "v3.ActCode",
-    "title" : "v3 Code System ActCode",
-    "description" : " A code specifying the particular kind of Act that the Act-instance represents within its class.  Constraints:\r\nThe kind of Act (e.g. physical examination, serum potassium, inpatient encounter, charge financial transaction, etc.) is specified with a code from one of several, typically external, coding systems.  The coding system will depend on the class of Act, such as LOINC for observations, etc. Conceptually, the Act.code must be a specialization of the Act.classCode. This is why the structure of ActClass domain should be reflected in the superstructure of the ActCode domain and then individual codes or externally referenced vocabularies subordinated under these domains that reflect the ActClass structure. Act.classCode and Act.code are not modifiers of each other but the Act.code concept should really imply the Act.classCode concept. For a negative example, it is not appropriate to use an Act.code \"potassium\" together with and Act.classCode for \"laboratory observation\" to somehow mean \"potassium laboratory observation\" and then use the same Act.code for \"potassium\" together with Act.classCode for \"medication\" to mean \"substitution of potassium\". This mutually modifying use of Act.code and Act.classCode is not permitted.",
-    "oids" : ["2.16.840.1.113883.5.4"],
+    "name" : "ContactRole2",
+    "title" : "contactRole2",
+    "description" : "Code system of concepts which specify a relationship role that the next of kin/associated parties plays with regard to the patient. Also used in referrals, for example, it may be necessary to identify the contact representative at the clinic that sent a referral. Used in HL7 Version 2 messaging in the NK1 and CTD segments after 2.5, when it replace 2.16.840.1.113883.18.57.",
+    "oids" : ["2.16.840.1.113883.18.58"],
     "uses" : {
     },
-    "http://terminology.hl7.org/7.1.0/ValueSet-v3-ActCode.html" : "v3 Code System ActCode"
+    "ValueSet-extended-patient-contactrelationship.html" : "DK Extended Patient Contact Relationship"
   },
   {
     "url" : "http://terminology.hl7.org/CodeSystem/v3-ActPriority",
-    "version" : "2018-08-12",
+    "version" : "5.0.0",
     "status" : "active",
-    "name" : "v3.ActPriority",
-    "title" : "v3 Code System ActPriority",
-    "description" : " A set of codes (e.g., for routine, emergency), specifying the urgency under which the Act happened, can happen, is happening, is intended to happen, or is requested/demanded to happen.",
+    "name" : "ActPriority",
+    "title" : "ActPriority",
+    "description" : "A set of codes (e.g., for routine, emergency), specifying the urgency under which the Act happened, can happen, is happening, is intended to happen, or is requested/demanded to happen.",
     "oids" : ["2.16.840.1.113883.5.7"],
     "uses" : {
     },
@@ -135,11 +278,11 @@
   },
   {
     "url" : "http://terminology.hl7.org/CodeSystem/v3-RoleCode",
-    "version" : "2018-08-12",
+    "version" : "4.0.0",
     "status" : "active",
-    "name" : "v3.RoleCode",
-    "title" : "v3 Code System RoleCode",
-    "description" : " A set of codes further specifying the kind of Role; specific classification codes for further qualifying RoleClass codes.",
+    "name" : "RoleCode",
+    "title" : "RoleCode",
+    "description" : "A set of codes further specifying the kind of Role; specific classification codes for further qualifying RoleClass codes.",
     "oids" : ["2.16.840.1.113883.5.111"],
     "uses" : {
     },
@@ -155,6 +298,18 @@
     "uses" : {
     },
     "ValueSet-dk-core-UCUM-BasicUnits.html" : "DK Core UCUM Basic Units"
+  },
+  {
+    "url" : "http://www.whocc.no/atc",
+    "version" : "2.0.1",
+    "status" : "active",
+    "name" : "WC",
+    "title" : "WHO ATC",
+    "description" : "WHO ATC",
+    "oids" : ["2.16.840.1.113883.6.73"],
+    "uses" : {
+    },
+    "ValueSet-dk-core-vaccine-atc-codes.html" : "DK Vaccine ATC Codes"
   },
   {
     "url" : "urn:iso:std:iso:11073:10101",
@@ -179,5 +334,18 @@
     "uses" : {
     },
     "ValueSet-dk-core-RegionalSubDivisionCodes.html" : "DK Regional Subdivision Codes"
+  },
+  {
+    "url" : "urn:oid:1.2.208.176.2.4",
+    "version" : "2026-03-16",
+    "status" : "draft",
+    "name" : "SKS",
+    "title" : "SKS - Sundhedsvaesenets Klassifikations System (Danish)",
+    "description" : "The Danish SKS classification as published in SKScomplete.txt, excluding the diagnosis (ICD-10) and ATC registers: surgical procedures, treatment/nursing procedures, supplementary codes (tillaegskoder), external causes, administrative markers, results and investigations. Diagnoses are covered by ICD-10 and the sks-icd10-deviations CodeSystem instead. A fragment of the SKS code system (urn:oid:1.2.208.176.2.4), generated by scripts/sks_icd10_diff.py.",
+    "oids" : ["1.2.208.176.2.4"],
+    "uses" : {
+    },
+    "ValueSet-dk-core-document-event-codes.html" : "DK Core Document Event Codes",
+    "ValueSet-dk-core-sks-observation-codes.html" : "DK Core SKS Observation Codes"
   }]
 }

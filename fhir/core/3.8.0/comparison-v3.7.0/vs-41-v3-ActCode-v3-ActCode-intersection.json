@@ -1,0 +1,9 @@
+{
+  "resourceType" : "ValueSet",
+  "id" : "b816dd42-8cea-41f3-8227-84b38901f483-120",
+  "url" : "http://hl7.org/fhir/comparison/ValueSet/b816dd42-8cea-41f3-8227-84b38901f483-120",
+  "name" : "IntersectionActCodeAndActCode",
+  "title" : "Intersection of v3 Code System ActCode And v3 Code System ActCode",
+  "status" : "active",
+  "date" : "2026-12-09T19:40:25+01:00"
+}

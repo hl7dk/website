@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Organization xmlns="http://hl7.org/fhir">
+  <id value="b08997bb-4476-4dd0-84dd-2e297f809364"/>
+  <meta>
+    <profile value="http://hl7.dk/fhir/core/StructureDefinition/dk-core-organization"/>
+  </meta>
+  <language value="en"/>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Generated Narrative: Organization b08997bb-4476-4dd0-84dd-2e297f809364</b></p><a name="b08997bb-4476-4dd0-84dd-2e297f809364"> </a><a name="hcb08997bb-4476-4dd0-84dd-2e297f809364"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"/><p style="margin-bottom: 0px">Profile: <a href="StructureDefinition-dk-core-organization.html">Danish Core Organization Profile</a></p></div><p style="border: 1px #661aff solid; background-color: #e6e6ff; padding: 10px;">Unnamed Organization (Pharmacy) (urn:oid:1.2.208.176.1.1#12345678901)</p><hr/><table class="grid"><tr><td style="background-color: #f3f5da" title="The kind(s) of organization that this is">Type:</td><td colspan="3"><span title="Codes:{http://snomed.info/sct 264372000}">Pharmacy</span></td></tr><tr><td style="background-color: #f3f5da" title="Other Ids (see the one above)">Other Ids:</td><td colspan="3"><ul><li><a href="NamingSystem-cvr.html" title="Det Centrale Virksomhedsregister (CVR) er statens stamregister for virksomhedsoplysninger.">DkCentralBusinessRegisterCvr</a>/26919991</li><li><code>https://kombit.dk/sts/organisation</code>/urn:uuid:a107fd1e-9f35-422c-9d1e-add097bbf4a6</li></ul></td></tr></table></div>
+  </text>
+  <identifier>
+    <system value="urn:oid:1.2.208.176.1.1"/>
+    <value value="12345678901"/>
+  </identifier>
+  <identifier>
+    <system value="http://cvr.dk"/>
+    <value value="26919991"/>
+  </identifier>
+  <identifier>
+    <system value="https://kombit.dk/sts/organisation"/>
+    <value value="urn:uuid:a107fd1e-9f35-422c-9d1e-add097bbf4a6"/>
+  </identifier>
+  <type>
+    <coding>
+      <system value="http://snomed.info/sct"/>
+      <version value="http://snomed.info/sct/554471000005108"/>
+      <code value="264372000"/>
+    </coding>
+  </type>
+</Organization>

@@ -1,0 +1,16 @@
+{
+  "resourceType" : "ValueSet",
+  "id" : "b816dd42-8cea-41f3-8227-84b38901f483-182",
+  "url" : "http://hl7.org/fhir/comparison/ValueSet/b816dd42-8cea-41f3-8227-84b38901f483-182",
+  "name" : "UnionMunicipalityCodesAndMunicipalityCodes",
+  "title" : "Union of DK Municipality Codes And DK Municipality Codes",
+  "status" : "active",
+  "date" : "2026-12-09T19:40:25+01:00",
+  "jurisdiction" : [{
+    "coding" : [{
+      "system" : "urn:iso:std:iso:3166",
+      "code" : "DK",
+      "display" : "Denmark"
+    }]
+  }]
+}

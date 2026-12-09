@@ -2,16 +2,17 @@
 
 <ImplementationGuide xmlns="http://hl7.org/fhir">
   <id value="hl7.fhir.dk.core"/>
+  <language value="en"/>
   <text>
-    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Generated Narrative: ImplementationGuide hl7.fhir.dk.core</b></p><a name="hl7.fhir.dk.core"> </a><a name="hchl7.fhir.dk.core"> </a><h2>DKCore</h2><p>The official URL for this implementation guide is: </p><pre>http://hl7.dk/fhir/core/ImplementationGuide/hl7.fhir.dk.core</pre><div><p>A FHIR Implementation Guide for the Danish common needs across healthcare sectors</p>
+    <status value="generated"/><div xml:lang="en" xmlns="http://www.w3.org/1999/xhtml" lang="en"><p class="res-header-id"><b>Generated Narrative: ImplementationGuide hl7.fhir.dk.core</b></p><a name="hl7.fhir.dk.core"> </a><a name="hchl7.fhir.dk.core"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px">Language: en</p></div><h2>DKCore</h2><p>The official URL for this implementation guide is: </p><pre>http://hl7.dk/fhir/core/ImplementationGuide/hl7.fhir.dk.core</pre><div><p>A FHIR Implementation Guide for the Danish common needs across healthcare sectors</p>
 </div></div>
   </text>
   <url value="http://hl7.dk/fhir/core/ImplementationGuide/hl7.fhir.dk.core"/>
-  <version value="3.7.0"/>
+  <version value="3.8.0"/>
   <name value="DKCore"/>
   <title value="HL7 FHIR Implementation Guide: DK Core"/>
   <status value="active"/>
-  <date value="2026-05-30T15:25:27+02:00"/>
+  <date value="2026-12-09T19:50:48+01:00"/>
   <publisher value="HL7 Denmark"/>
   <contact>
     <name value="HL7 Denmark"/>
@@ -41,7 +42,7 @@
     </extension>
     <uri value="http://terminology.hl7.org/ImplementationGuide/hl7.terminology"/>
     <packageId value="hl7.terminology.r4"/>
-    <version value="7.1.0"/>
+    <version value="7.5.0"/>
   </dependsOn>
   <dependsOn id="hl7_fhir_uv_xver_r5_r4">
     <uri value="http://hl7.org/fhir/uv/xver/ImplementationGuide/hl7.fhir.uv.xver-r5.r4"/>
@@ -51,12 +52,12 @@
   <dependsOn id="hl7_fhir_uv_extensions_r4">
     <uri value="http://hl7.org/fhir/extensions/ImplementationGuide/hl7.fhir.uv.extensions"/>
     <packageId value="hl7.fhir.uv.extensions.r4"/>
-    <version value="5.3.0"/>
+    <version value="5.4.0"/>
   </dependsOn>
   <dependsOn id="hl7_fhir_uv_phd">
     <uri value="http://hl7.org/fhir/uv/phd/ImplementationGuide/hl7.fhir.uv.phd"/>
     <packageId value="hl7.fhir.uv.phd"/>
-    <version value="2.0.0"/>
+    <version value="2.0.1"/>
   </dependsOn>
   <dependsOn id="hl7_fhir_uv_ipa">
     <uri value="http://hl7.org/fhir/uv/ipa/ImplementationGuide/hl7.fhir.uv.ipa"/>
@@ -66,272 +67,16 @@
   <dependsOn id="ihe_iti_mhd">
     <uri value="https://profiles.ihe.net/ITI/MHD/ImplementationGuide/ihe.iti.mhd"/>
     <packageId value="ihe.iti.mhd"/>
-    <version value="4.2.3"/>
+    <version value="4.2.5"/>
   </dependsOn>
   <definition>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="copyrightyear"/>
-      </extension>
-      <extension url="value">
-        <valueString value="2021+"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="releaselabel"/>
-      </extension>
-      <extension url="value">
-        <valueString value="release"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="show-inherited-invariants"/>
-      </extension>
-      <extension url="value">
-        <valueString value="false"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="ipa-comparison"/>
-      </extension>
-      <extension url="value">
-        <valueString value="{last}"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="special-url"/>
-      </extension>
-      <extension url="value">
-        <valueString value="urn:iso:std:iso:11073:10101"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="special-url"/>
-      </extension>
-      <extension url="value">
-        <valueString value="urn:oid:1.2.208.176.2.4"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="special-url"/>
-      </extension>
-      <extension url="value">
-        <valueString value="urn:oid:1.2.208.176.2.21"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="special-url"/>
-      </extension>
-      <extension url="value">
-        <valueString value="urn:oid:1.2.208.176.2.4.12"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="path-expansion-params"/>
-      </extension>
-      <extension url="value">
-        <valueString value="Parameters-expParam.json"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="autoload-resources"/>
-      </extension>
-      <extension url="value">
-        <valueString value="true"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="path-liquid"/>
-      </extension>
-      <extension url="value">
-        <valueString value="template/liquid"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="path-liquid"/>
-      </extension>
-      <extension url="value">
-        <valueString value="input/liquid"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="path-qa"/>
-      </extension>
-      <extension url="value">
-        <valueString value="temp/qa"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="path-temp"/>
-      </extension>
-      <extension url="value">
-        <valueString value="temp/pages"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="path-output"/>
-      </extension>
-      <extension url="value">
-        <valueString value="output"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="path-suppressed-warnings"/>
-      </extension>
-      <extension url="value">
-        <valueString value="input/ignoreWarnings.txt"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="path-history"/>
-      </extension>
-      <extension url="value">
-        <valueString value="http://hl7.dk/fhir/core/history.html"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="template-html"/>
-      </extension>
-      <extension url="value">
-        <valueString value="template-page.html"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="template-md"/>
-      </extension>
-      <extension url="value">
-        <valueString value="template-page-md.html"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="apply-contact"/>
-      </extension>
-      <extension url="value">
-        <valueString value="true"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="apply-context"/>
-      </extension>
-      <extension url="value">
-        <valueString value="true"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="apply-copyright"/>
-      </extension>
-      <extension url="value">
-        <valueString value="true"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="apply-jurisdiction"/>
-      </extension>
-      <extension url="value">
-        <valueString value="true"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="apply-license"/>
-      </extension>
-      <extension url="value">
-        <valueString value="true"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="apply-publisher"/>
-      </extension>
-      <extension url="value">
-        <valueString value="true"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="apply-version"/>
-      </extension>
-      <extension url="value">
-        <valueString value="true"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="apply-wg"/>
-      </extension>
-      <extension url="value">
-        <valueString value="true"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="active-tables"/>
-      </extension>
-      <extension url="value">
-        <valueString value="true"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="fmm-definition"/>
-      </extension>
-      <extension url="value">
-        <valueString value="http://hl7.org/fhir/versions.html#maturity"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="propagate-status"/>
-      </extension>
-      <extension url="value">
-        <valueString value="true"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="excludelogbinaryformat"/>
-      </extension>
-      <extension url="value">
-        <valueString value="true"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="tabbed-snapshots"/>
-      </extension>
-      <extension url="value">
-        <valueString value="true"/>
-      </extension>
-    </extension>
     <extension url="http://hl7.org/fhir/tools/StructureDefinition/expansion-parameters">
       <valueReference>
         <reference value="Parameters/expansion-parameters"/>
       </valueReference>
     </extension>
     <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-internal-dependency">
-      <valueCode value="hl7.fhir.uv.tools.r4#1.1.2"/>
+      <valueCode value="hl7.fhir.uv.tools.r4#1.3.1"/>
     </extension>
     <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
       <extension url="code">
@@ -407,6 +152,54 @@
     </extension>
     <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
       <extension url="code">
+        <valueCode value="suppress-mappings"/>
+      </extension>
+      <extension url="value">
+        <valueString value="http://hl7.org/fhir/fivews"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="suppress-mappings"/>
+      </extension>
+      <extension url="value">
+        <valueString value="http://hl7.org/fhir/workflow"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="suppress-mappings"/>
+      </extension>
+      <extension url="value">
+        <valueString value="http://hl7.org/v3"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="suppress-mappings"/>
+      </extension>
+      <extension url="value">
+        <valueString value="http://hl7.org/v3/cda"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="suppress-mappings"/>
+      </extension>
+      <extension url="value">
+        <valueString value="http://ihe.net/xds"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="suppress-mappings"/>
+      </extension>
+      <extension url="value">
+        <valueString value="http://hl7.org/v2"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
         <valueCode value="autoload-resources"/>
       </extension>
       <extension url="value">
@@ -415,7 +208,7 @@
     </extension>
     <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
       <extension url="code">
-        <valueCode value="path-liquid"/>
+        <valueCode value="path-liquid-template"/>
       </extension>
       <extension url="value">
         <valueString value="template/liquid"/>
@@ -423,10 +216,26 @@
     </extension>
     <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
       <extension url="code">
-        <valueCode value="path-liquid"/>
+        <valueCode value="path-liquid-template"/>
       </extension>
       <extension url="value">
         <valueString value="input/liquid"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="path-image-source"/>
+      </extension>
+      <extension url="value">
+        <valueString value="input/images-source"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="path-image-source"/>
+      </extension>
+      <extension url="value">
+        <valueString value="template/images-source"/>
       </extension>
     </extension>
     <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
@@ -587,6 +396,14 @@
       </extension>
       <extension url="value">
         <valueString value="true"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="i18n-default-lang"/>
+      </extension>
+      <extension url="value">
+        <valueString value="en"/>
       </extension>
     </extension>
     <resource>
@@ -800,6 +617,61 @@
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Immunization"/>
+      </extension>
+      <reference>
+        <reference value="Immunization/ChildImmunizationDiTeKiPolHib1"/>
+      </reference>
+      <name value="Child's DiTeKiPol-Hib vaccination, 3 months (dose 1)"/>
+      <description value="Dose 1 of DiTeKiPol-Hib in the childhood vaccination programme, given at 3 months. Referenced from the programme CarePlan."/>
+      <exampleCanonical value="http://hl7.dk/fhir/core/StructureDefinition/dk-core-immunization"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Immunization"/>
+      </extension>
+      <reference>
+        <reference value="Immunization/ChildImmunizationDiTeKiPolHib2"/>
+      </reference>
+      <name value="Child's DiTeKiPol-Hib vaccination, 5 months (dose 2)"/>
+      <description value="Dose 2 of DiTeKiPol-Hib in the childhood vaccination programme, given at 5 months. Referenced from the programme CarePlan."/>
+      <exampleCanonical value="http://hl7.dk/fhir/core/StructureDefinition/dk-core-immunization"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Immunization"/>
+      </extension>
+      <reference>
+        <reference value="Immunization/ChildImmunizationPneumococcal1"/>
+      </reference>
+      <name value="Child's pneumococcal vaccination, 3 months (dose 1)"/>
+      <description value="Dose 1 of the pneumococcal conjugate vaccine in the childhood vaccination programme, given at 3 months. Referenced from the programme CarePlan."/>
+      <exampleCanonical value="http://hl7.dk/fhir/core/StructureDefinition/dk-core-immunization"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Immunization"/>
+      </extension>
+      <reference>
+        <reference value="Immunization/ChildImmunizationPneumococcal2"/>
+      </reference>
+      <name value="Child's pneumococcal vaccination, 5 months (dose 2)"/>
+      <description value="Dose 2 of the pneumococcal conjugate vaccine in the childhood vaccination programme, given at 5 months. Referenced from the programme CarePlan."/>
+      <exampleCanonical value="http://hl7.dk/fhir/core/StructureDefinition/dk-core-immunization"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CarePlan"/>
+      </extension>
+      <reference>
+        <reference value="CarePlan/ChildhoodVaccinationProgramme"/>
+      </reference>
+      <name value="Childhood vaccination programme for an infant"/>
+      <description value="One plan for the whole Danish childhood vaccination programme (3, 5, 12 and 15 months, 4, 5 and 12 years). The doses already given are referenced as Immunization resources through activity.outcomeReference; the doses still to come are activities with status = scheduled, which is the basis for the reminders sent to the parents. The plan is a single programme, not one plan per dose."/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
         <valueString value="Observation"/>
       </extension>
       <reference>
@@ -818,28 +690,6 @@
       </reference>
       <name value="ConditionLastAssertedDate"/>
       <description value="Extension for the last date a Condition-instance was confirmed valid in its current state. E.g. with its current clinical- and verification status, stage and severity. Typically the last performed follow-up"/>
-      <exampleBoolean value="false"/>
-    </resource>
-    <resource>
-      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
-        <valueString value="NamingSystem"/>
-      </extension>
-      <reference>
-        <reference value="NamingSystem/cpr"/>
-      </reference>
-      <name value="cpr"/>
-      <description value="The Danish civil registration system (&quot;CPR&quot;) encompasses basic personal data about anyone with a civil registration number. A civil registration number shall be allocated to anyone who: 1) is registered in the national register in Denmark on the grounds of birth or relocation from abroad; 2) is included under Arbejdsmarkedets TillægsPension (ATP); 3) according to the tax authorities, is required to have a civil registration number for the purpose of tax processing in Denmark."/>
-      <exampleBoolean value="false"/>
-    </resource>
-    <resource>
-      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
-        <valueString value="NamingSystem"/>
-      </extension>
-      <reference>
-        <reference value="NamingSystem/cvr"/>
-      </reference>
-      <name value="cvr"/>
-      <description value="The Central Business Register (CVR) is the state's master register for business information. The register contains information about all Danish businesses, including their name, address, industry code, and other relevant details. The CVR is maintained by the Danish Business Authority (Erhvervsstyrelsen) and is used for various purposes, including taxation, business registration, and statistical analysis."/>
       <exampleBoolean value="false"/>
     </resource>
     <resource>
@@ -917,6 +767,28 @@
       </reference>
       <name value="Danish Core Encounter Profile"/>
       <description value="HL7 Denmark core profile for an encounter"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:resource"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/dk-core-endpoint"/>
+      </reference>
+      <name value="Danish Core Endpoint Profile"/>
+      <description value="HL7 Denmark core profile for an endpoint of a danish health organization. Carries the GLN ([DA] EAN-nummer / lokationsnummer), which identifies a point of communication rather than the organization itself."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:resource"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/dk-core-immunization"/>
+      </reference>
+      <name value="Danish Core Immunization Profile"/>
+      <description value="HL7 Denmark core profile for an administered vaccination, aligned with Det Danske Vaccinationsregister (DDV)"/>
       <exampleBoolean value="false"/>
     </resource>
     <resource>
@@ -1163,6 +1035,39 @@
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="NamingSystem"/>
+      </extension>
+      <reference>
+        <reference value="NamingSystem/cvr"/>
+      </reference>
+      <name value="DK Central Business Register (CVR)"/>
+      <description value="The Central Business Register (CVR) is the state's master register for business information. The register contains information about all Danish businesses, including their name, address, industry code, and other relevant details. The CVR is maintained by the Danish Business Authority (Erhvervsstyrelsen) and is used for various purposes, including taxation, business registration, and statistical analysis."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="NamingSystem"/>
+      </extension>
+      <reference>
+        <reference value="NamingSystem/sor"/>
+      </reference>
+      <name value="DK Central Healthcare Organization Registry (SOR)"/>
+      <description value="SOR is provided by the Danish Health Data Authority under the Danish Ministry of Health. The register holds organizations within the Danish health sector, their geographical and virtual addresses as well as codes for their identification and for EDI-communication. Danish Health Data Authority is responsible for issuing and publishing codes to identify organizations across health care sectors and related public and private services. SOR includes organizational data on hospitals, the primary care sector (physiotherapists, general practitioners, dentists etc.) and municipal health service organizations as well as non-health care organizations that need to be able to receive data from the former."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="NamingSystem"/>
+      </extension>
+      <reference>
+        <reference value="NamingSystem/cpr"/>
+      </reference>
+      <name value="DK Central Person Registry (CPR)"/>
+      <description value="The Danish civil registration system (&quot;CPR&quot;) encompasses basic personal data about anyone with a civil registration number. A civil registration number shall be allocated to anyone who: 1) is registered in the national register in Denmark on the grounds of birth or relocation from abroad; 2) is included under Arbejdsmarkedets TillægsPension (ATP); 3) according to the tax authorities, is required to have a civil registration number for the purpose of tax processing in Denmark."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
         <valueString value="ValueSet"/>
       </extension>
       <reference>
@@ -1181,6 +1086,116 @@
       </reference>
       <name value="DK Consent State Supplement"/>
       <description value="Indicates the state of the consent"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/dk-core-address-type"/>
+      </reference>
+      <name value="DK Core Address Type"/>
+      <description value="FHIR address-type value set with the Danish designation supplement applied."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/dk-core-address-use"/>
+      </reference>
+      <name value="DK Core Address Use"/>
+      <description value="FHIR address-use value set with the Danish designation supplement applied."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/dk-core-administrative-gender"/>
+      </reference>
+      <name value="DK Core Administrative Gender"/>
+      <description value="FHIR administrative-gender value set with the Danish designation supplement applied."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/dk-core-care-team-status"/>
+      </reference>
+      <name value="DK Core Care Team Status"/>
+      <description value="FHIR care-team-status value set with the Danish designation supplement applied."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/dk-core-consent-state-codes"/>
+      </reference>
+      <name value="DK Core Consent State Codes"/>
+      <description value="FHIR consent-state-codes value set with the Danish designation supplement applied."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/dk-core-days-of-week"/>
+      </reference>
+      <name value="DK Core Days Of Week"/>
+      <description value="FHIR days-of-week value set with the Danish designation supplement applied."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/dk-core-diagnosis-codes"/>
+      </reference>
+      <name value="DK Core Diagnosis Codes"/>
+      <description value="Diagnosis codes usable in Denmark: international ICD-10 together with the Danish SKS-specific deviations and extensions to ICD-10 (codes that are not part of plain ICD-10). Excludes the non-codable ICD-10 grouping concepts (chapters and blocks)."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/dk-core-document-event-codes"/>
+      </reference>
+      <name value="DK Core Document Event Codes"/>
+      <description value="SKS 'Forløbselement label' codes (the ALAL hierarchy) identifying the clinical area / care pathway a document relates to, for use in DocumentReference.context.event."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/dk-core-episode-of-care-status"/>
+      </reference>
+      <name value="DK Core Episode Of Care Status"/>
+      <description value="FHIR episode-of-care-status value set with the Danish designation supplement applied."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/dk-core-icpc2-codes"/>
+      </reference>
+      <name value="DK Core ICPC-2 Codes"/>
+      <description value="All codes from ICPC-2 (International Classification of Primary Care, second edition), used to code conditions and reasons for contact in primary care. ICPC-2 is copyright WONCA; this value set only references the code system and does not redistribute its content."/>
       <exampleBoolean value="false"/>
     </resource>
     <resource>
@@ -1247,6 +1262,39 @@
       </reference>
       <name value="DK Core NPU Basic Observation"/>
       <description value="NPU codes for Basic Observations usable in Denmark"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/dk-core-publication-status"/>
+      </reference>
+      <name value="DK Core Publication Status"/>
+      <description value="FHIR publication-status value set with the Danish designation supplement applied."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/dk-core-request-status"/>
+      </reference>
+      <name value="DK Core Request Status"/>
+      <description value="FHIR request-status value set with the Danish designation supplement applied."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/dk-core-sks-observation-codes"/>
+      </reference>
+      <name value="DK Core SKS Observation Codes"/>
+      <description value="SKS codes usable as observation/investigation codes: the procedure (pro), investigation (und) and result (res) registers of the Danish SKS classification. Diagnosis (dia) and ATC registers are deliberately excluded."/>
       <exampleBoolean value="false"/>
     </resource>
     <resource>
@@ -1361,6 +1409,17 @@
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/dk-core-municipality-codes"/>
+      </reference>
+      <name value="DK Municipality Code System"/>
+      <description value="Municipality codes as defined by https://danmarksadresser.dk/adressedata/kodelister/kommunekodeliste/ and https://sundhedsdatastyrelsen.dk/-/media/sds/filer/rammer-og-retningslinjer/patientregistrering/relaterede/kommuneklassifikation.pdf"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
         <valueString value="ValueSet"/>
       </extension>
       <reference>
@@ -1368,17 +1427,6 @@
       </reference>
       <name value="DK Municipality Codes"/>
       <description value="Municipality codes used in Denmark"/>
-      <exampleBoolean value="false"/>
-    </resource>
-    <resource>
-      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
-        <valueString value="CodeSystem"/>
-      </extension>
-      <reference>
-        <reference value="CodeSystem/dk-core-municipality-codes"/>
-      </reference>
-      <name value="DK Municipality Codes"/>
-      <description value="Municipality codes as defined by https://danmarksadresser.dk/adressedata/kodelister/kommunekodeliste/ and https://sundhedsdatastyrelsen.dk/-/media/sds/filer/rammer-og-retningslinjer/patientregistrering/relaterede/kommuneklassifikation.pdf"/>
       <exampleBoolean value="false"/>
     </resource>
     <resource>
@@ -1422,7 +1470,7 @@
         <reference value="CodeSystem/DkCoreProfessionGroupCodes"/>
       </reference>
       <name value="DK Profession Group Codes"/>
-      <description value="DK health ProfessionGroup codes as defined by https://www.retsinformation.dk/eli/lta/2019/731, and derived from http://autregwebservice.sst.dk/autregservice.asmx/GetAllProfessionGroups. Code (5176) was not uniqe, and have been converted to 5176a and 5176b"/>
+      <description value="DK health ProfessionGroup codes as defined by https://www.retsinformation.dk/eli/lta/2024/1008, and derived from https://autregwebservice.stps.dk/autregservice.asmx/GetAllProfessionGroups"/>
       <exampleBoolean value="false"/>
     </resource>
     <resource>
@@ -1548,6 +1596,17 @@
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/dk-core-vaccine-atc-codes"/>
+      </reference>
+      <name value="DK Vaccine ATC Codes"/>
+      <description value="WHO ATC codes for vaccines, being the codes that descend from J07, which is the root supertype concept for vaccines in the ATC classification."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
         <valueString value="Patient"/>
       </extension>
       <reference>
@@ -1661,10 +1720,32 @@
         <valueString value="Condition"/>
       </extension>
       <reference>
+        <reference value="Condition/ElseHypertension"/>
+      </reference>
+      <name value="Else essentiel hypertension (ICD-10)"/>
+      <description value="Else, forhøjet blodtryk. Viser hvordan en diagnose udtrykkes med en almindelig international ICD-10-kode i ICD10Diagnosis-slicet."/>
+      <exampleCanonical value="http://hl7.dk/fhir/core/StructureDefinition/dk-core-condition"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Condition"/>
+      </extension>
+      <reference>
         <reference value="Condition/ElseGraviditet"/>
       </reference>
       <name value="Else Graviditet"/>
       <description value="Else Graviditet, tilstandskode som indberettes ifm Elses ambulante forløb (fx jordemoder), og ved eventuel indlæggelse i graviditeten"/>
+      <exampleCanonical value="http://hl7.dk/fhir/core/StructureDefinition/dk-core-condition"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Condition"/>
+      </extension>
+      <reference>
+        <reference value="Condition/ElseSalmonellaArthritis"/>
+      </reference>
+      <name value="Else salmonella-artritis (dansk ICD-10-udvidelse)"/>
+      <description value="Else, salmonella-artritis. Viser brug af en dansk SKS-specifik ICD-10-udvidelse (icd10-danish-extensions#A02.2A) sammen med den overordnede internationale ICD-10-kode (A02.2)."/>
       <exampleCanonical value="http://hl7.dk/fhir/core/StructureDefinition/dk-core-condition"/>
     </resource>
     <resource>
@@ -1680,6 +1761,50 @@
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Observation"/>
+      </extension>
+      <reference>
+        <reference value="Observation/ElseBloodPressure"/>
+      </reference>
+      <name value="Else's blood pressure"/>
+      <description value="Example of a blood pressure measurement for the patient Else"/>
+      <exampleCanonical value="http://hl7.dk/fhir/core/StructureDefinition/dk-core-basic-observation"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Observation"/>
+      </extension>
+      <reference>
+        <reference value="Observation/ElseBodyTemperature"/>
+      </reference>
+      <name value="Else's body temperature"/>
+      <description value="Example of a body temperature measurement for the patient Else"/>
+      <exampleCanonical value="http://hl7.dk/fhir/core/StructureDefinition/dk-core-basic-observation"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Observation"/>
+      </extension>
+      <reference>
+        <reference value="Observation/ElseHeartRate"/>
+      </reference>
+      <name value="Else's heart rate"/>
+      <description value="Example of a heart rate measurement for the patient Else"/>
+      <exampleCanonical value="http://hl7.dk/fhir/core/StructureDefinition/dk-core-basic-observation"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Observation"/>
+      </extension>
+      <reference>
+        <reference value="Observation/ElseINR"/>
+      </reference>
+      <name value="Else's INR"/>
+      <description value="Example of an INR laboratory result for the patient Else"/>
+      <exampleCanonical value="http://hl7.dk/fhir/core/StructureDefinition/dk-core-observation"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
         <valueString value="DiagnosticReport"/>
       </extension>
       <reference>
@@ -1688,6 +1813,50 @@
       <name value="Else's Laboratory report using EHDS value sets"/>
       <description value="An example of clinical chemistry report."/>
       <exampleCanonical value="http://hl7.dk/fhir/core/StructureDefinition/dk-core-diagnostic-report"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Observation"/>
+      </extension>
+      <reference>
+        <reference value="Observation/ElseConsciousness"/>
+      </reference>
+      <name value="Else's level of consciousness"/>
+      <description value="Example of a level of consciousness (ACVPU) assessment for the patient Else"/>
+      <exampleCanonical value="http://hl7.dk/fhir/core/StructureDefinition/dk-core-observation"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Observation"/>
+      </extension>
+      <reference>
+        <reference value="Observation/ElseKalium"/>
+      </reference>
+      <name value="Else's potassium"/>
+      <description value="Example of a potassium (kalium) laboratory result for the patient Else"/>
+      <exampleCanonical value="http://hl7.dk/fhir/core/StructureDefinition/dk-core-observation"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Observation"/>
+      </extension>
+      <reference>
+        <reference value="Observation/ElseRespirationRate"/>
+      </reference>
+      <name value="Else's respiration rate"/>
+      <description value="Example of a respiration rate measurement for the patient Else"/>
+      <exampleCanonical value="http://hl7.dk/fhir/core/StructureDefinition/dk-core-basic-observation"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Observation"/>
+      </extension>
+      <reference>
+        <reference value="Observation/ElseNatrium"/>
+      </reference>
+      <name value="Else's sodium"/>
+      <description value="Example of a sodium (natrium) laboratory result for the patient Else"/>
+      <exampleCanonical value="http://hl7.dk/fhir/core/StructureDefinition/dk-core-observation"/>
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
@@ -1716,29 +1885,10 @@
         <valueString value="Observation"/>
       </extension>
       <reference>
-        <reference value="Observation/ElseBloodPressure"/>
+        <reference value="Observation/ElsesTOBSscore"/>
       </reference>
-      <name value="ElseBloodPressure"/>
-      <exampleCanonical value="http://hl7.dk/fhir/core/StructureDefinition/dk-core-basic-observation"/>
-    </resource>
-    <resource>
-      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
-        <valueString value="Observation"/>
-      </extension>
-      <reference>
-        <reference value="Observation/ElseBodyTemperature"/>
-      </reference>
-      <name value="ElseBodyTemperature"/>
-      <exampleCanonical value="http://hl7.dk/fhir/core/StructureDefinition/dk-core-basic-observation"/>
-    </resource>
-    <resource>
-      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
-        <valueString value="Observation"/>
-      </extension>
-      <reference>
-        <reference value="Observation/ElseConsciousness"/>
-      </reference>
-      <name value="ElseConsciousness"/>
+      <name value="Else's TOBS score"/>
+      <description value="Example of a TOBS (early warning) score for the patient Else"/>
       <exampleCanonical value="http://hl7.dk/fhir/core/StructureDefinition/dk-core-observation"/>
     </resource>
     <resource>
@@ -1746,39 +1896,10 @@
         <valueString value="Observation"/>
       </extension>
       <reference>
-        <reference value="Observation/ElseHeartRate"/>
+        <reference value="Observation/ElseUrinStix"/>
       </reference>
-      <name value="ElseHeartRate"/>
-      <exampleCanonical value="http://hl7.dk/fhir/core/StructureDefinition/dk-core-basic-observation"/>
-    </resource>
-    <resource>
-      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
-        <valueString value="Observation"/>
-      </extension>
-      <reference>
-        <reference value="Observation/ElseINR"/>
-      </reference>
-      <name value="ElseINR"/>
-      <exampleCanonical value="http://hl7.dk/fhir/core/StructureDefinition/dk-core-observation"/>
-    </resource>
-    <resource>
-      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
-        <valueString value="Observation"/>
-      </extension>
-      <reference>
-        <reference value="Observation/ElseKalium"/>
-      </reference>
-      <name value="ElseKalium"/>
-      <exampleCanonical value="http://hl7.dk/fhir/core/StructureDefinition/dk-core-observation"/>
-    </resource>
-    <resource>
-      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
-        <valueString value="Observation"/>
-      </extension>
-      <reference>
-        <reference value="Observation/ElseNatrium"/>
-      </reference>
-      <name value="ElseNatrium"/>
+      <name value="Else's urine dipstick"/>
+      <description value="Example of a urine dipstick result for the patient Else"/>
       <exampleCanonical value="http://hl7.dk/fhir/core/StructureDefinition/dk-core-observation"/>
     </resource>
     <resource>
@@ -1794,36 +1915,6 @@
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
-        <valueString value="Observation"/>
-      </extension>
-      <reference>
-        <reference value="Observation/ElseRespirationRate"/>
-      </reference>
-      <name value="ElseRespirationRate"/>
-      <exampleCanonical value="http://hl7.dk/fhir/core/StructureDefinition/dk-core-basic-observation"/>
-    </resource>
-    <resource>
-      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
-        <valueString value="Observation"/>
-      </extension>
-      <reference>
-        <reference value="Observation/ElsesTOBSscore"/>
-      </reference>
-      <name value="ElsesTOBSscore"/>
-      <exampleCanonical value="http://hl7.dk/fhir/core/StructureDefinition/dk-core-observation"/>
-    </resource>
-    <resource>
-      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
-        <valueString value="Observation"/>
-      </extension>
-      <reference>
-        <reference value="Observation/ElseUrinStix"/>
-      </reference>
-      <name value="ElseUrinStix"/>
-      <exampleCanonical value="http://hl7.dk/fhir/core/StructureDefinition/dk-core-observation"/>
-    </resource>
-    <resource>
-      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
         <valueString value="Organization"/>
       </extension>
       <reference>
@@ -1832,6 +1923,17 @@
       <name value="Example hospital department"/>
       <description value="Example hospital department with the orthopedic surgery specialty"/>
       <exampleCanonical value="http://hl7.dk/fhir/core/StructureDefinition/dk-core-organization"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Endpoint"/>
+      </extension>
+      <reference>
+        <reference value="Endpoint/OrthopedicDepartmentEndpoint"/>
+      </reference>
+      <name value="Example hospital department endpoint"/>
+      <description value="Endpoint identified by GLN, managed by the example hospital department"/>
+      <exampleCanonical value="http://hl7.dk/fhir/core/StructureDefinition/dk-core-endpoint"/>
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
@@ -1970,6 +2072,17 @@
         <valueString value="Patient"/>
       </extension>
       <reference>
+        <reference value="Patient/ChildImmunizationPatient"/>
+      </reference>
+      <name value="Fictional infant used in the childhood vaccination programme example"/>
+      <description value="Fictional infant (born 2026-04-15) used in the childhood vaccination programme example."/>
+      <exampleCanonical value="http://hl7.dk/fhir/core/StructureDefinition/dk-core-patient"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Patient"/>
+      </extension>
+      <reference>
         <reference value="Patient/GitteNancy"/>
       </reference>
       <name value="Gitte Nancy Test Berggren - datter af Kirsten"/>
@@ -2039,7 +2152,7 @@
         <reference value="Condition/JohnFracture"/>
       </reference>
       <name value="John fraktur"/>
-      <description value="Johns fraktur-diagnose, udskrivningsdiagnose fra hospitalet med tillægskode"/>
+      <description value="Johns fraktur-diagnose, udskrivningsdiagnose fra hospitalet med tillægskode. Diagnosekoden (DS721) og tillægskoden (TUL1) angives som to separate codings, ikke som den sammensatte SKS-notation DS721+TUL1."/>
       <exampleCanonical value="http://hl7.dk/fhir/core/StructureDefinition/dk-core-condition"/>
     </resource>
     <resource>
@@ -2077,12 +2190,35 @@
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Immunization"/>
+      </extension>
+      <reference>
+        <reference value="Immunization/JohnImmunizationCitizenReported"/>
+      </reference>
+      <name value="John's citizen-reported vaccination"/>
+      <description value="Example DkCoreImmunization for a vaccination administered abroad and subsequently reported by the citizen. In DDV this is IsPrevious = true with VaccinationCredibility = 'Oprettet af borger', which is carried as primarySource = false together with reportOrigin - not as a free-text note. Because the citizen is the source, no performer and no batch number are available."/>
+      <exampleCanonical value="http://hl7.dk/fhir/core/StructureDefinition/dk-core-immunization"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Immunization"/>
+      </extension>
+      <reference>
+        <reference value="Immunization/JohnImmunizationInfluvac"/>
+      </reference>
+      <name value="John's Influvac vaccination"/>
+      <description value="Example DkCoreImmunization derived from a DDV Vaccination record for influenza (Influvac). The performer is only known as free text, so it is carried in performer.actor.display."/>
+      <exampleCanonical value="http://hl7.dk/fhir/core/StructureDefinition/dk-core-immunization"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
         <valueString value="Observation"/>
       </extension>
       <reference>
         <reference value="Observation/ObservationOxySatBasicObservationOrg"/>
       </reference>
       <name value="John's oxygen saturation measurement (Basic observation)"/>
+      <description value="Example of an oxygen saturation measurement for the patient John, using the basic observation profile"/>
       <exampleCanonical value="http://hl7.dk/fhir/core/StructureDefinition/dk-core-basic-observation"/>
     </resource>
     <resource>
@@ -2095,6 +2231,17 @@
       <name value="John's oxygen saturation measurement (Observation)"/>
       <description value="This example suggests a way to handle the oxygen saturation case, where the original measurement&#xA;was reported in '%' by a device or typed in manually, and then 'translated' to the NPU system,&#xA;which requires the value to be unitless."/>
       <exampleCanonical value="http://hl7.dk/fhir/core/StructureDefinition/dk-core-observation"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Immunization"/>
+      </extension>
+      <reference>
+        <reference value="Immunization/JohnImmunizationNegativeConsent"/>
+      </reference>
+      <name value="John's privatmarkerede vaccination"/>
+      <description value="Example DkCoreImmunization for a DDV Vaccination where NegativeConsentIndicator = true. The vaccination is still effectuated (status = completed); the citizen has private-marked it, so it carries a Restricted confidentiality security label and is only visible via værdispring or consent. Private-marking does not reduce the data completeness of the record - it carries performer, lotNumber and notes on equal footing with every other registration - and the performer is here given as a structured reference rather than free text."/>
+      <exampleCanonical value="http://hl7.dk/fhir/core/StructureDefinition/dk-core-immunization"/>
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
@@ -2411,7 +2558,8 @@
       <reference>
         <reference value="Observation/MaxBloodPressure"/>
       </reference>
-      <name value="MaxBloodPressure"/>
+      <name value="Max's blood pressure"/>
+      <description value="Example of a blood pressure measurement for the patient Max"/>
       <exampleCanonical value="http://hl7.dk/fhir/core/StructureDefinition/dk-core-basic-observation"/>
     </resource>
     <resource>
@@ -2421,18 +2569,9 @@
       <reference>
         <reference value="Observation/MaxBodyTemperature"/>
       </reference>
-      <name value="MaxBodyTemperature"/>
+      <name value="Max's body temperature"/>
+      <description value="Example of a body temperature measurement for the patient Max"/>
       <exampleCanonical value="http://hl7.dk/fhir/core/StructureDefinition/dk-core-basic-observation"/>
-    </resource>
-    <resource>
-      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
-        <valueString value="Observation"/>
-      </extension>
-      <reference>
-        <reference value="Observation/MaxConsciousness"/>
-      </reference>
-      <name value="MaxConsciousness"/>
-      <exampleCanonical value="http://hl7.dk/fhir/core/StructureDefinition/dk-core-observation"/>
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
@@ -2441,7 +2580,8 @@
       <reference>
         <reference value="Observation/MaxGlasgowComaScale"/>
       </reference>
-      <name value="MaxGlasgowComaScale"/>
+      <name value="Max's Glasgow Coma Scale"/>
+      <description value="Example of a Glasgow Coma Scale assessment for the patient Max"/>
       <exampleCanonical value="http://hl7.dk/fhir/core/StructureDefinition/dk-core-observation"/>
     </resource>
     <resource>
@@ -2451,7 +2591,30 @@
       <reference>
         <reference value="Observation/MaxHeartRate"/>
       </reference>
-      <name value="MaxHeartRate"/>
+      <name value="Max's heart rate"/>
+      <description value="Example of a heart rate measurement for the patient Max"/>
+      <exampleCanonical value="http://hl7.dk/fhir/core/StructureDefinition/dk-core-basic-observation"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Observation"/>
+      </extension>
+      <reference>
+        <reference value="Observation/MaxConsciousness"/>
+      </reference>
+      <name value="Max's level of consciousness"/>
+      <description value="Example of a level of consciousness (ACVPU) assessment for the patient Max"/>
+      <exampleCanonical value="http://hl7.dk/fhir/core/StructureDefinition/dk-core-observation"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Observation"/>
+      </extension>
+      <reference>
+        <reference value="Observation/MaxSaturation"/>
+      </reference>
+      <name value="Max's oxygen saturation"/>
+      <description value="Example of an oxygen saturation measurement for the patient Max"/>
       <exampleCanonical value="http://hl7.dk/fhir/core/StructureDefinition/dk-core-basic-observation"/>
     </resource>
     <resource>
@@ -2461,17 +2624,8 @@
       <reference>
         <reference value="Observation/MaxRespirationRate"/>
       </reference>
-      <name value="MaxRespirationRate"/>
-      <exampleCanonical value="http://hl7.dk/fhir/core/StructureDefinition/dk-core-basic-observation"/>
-    </resource>
-    <resource>
-      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
-        <valueString value="Observation"/>
-      </extension>
-      <reference>
-        <reference value="Observation/MaxSaturation"/>
-      </reference>
-      <name value="MaxSaturation"/>
+      <name value="Max's respiration rate"/>
+      <description value="Example of a respiration rate measurement for the patient Max"/>
       <exampleCanonical value="http://hl7.dk/fhir/core/StructureDefinition/dk-core-basic-observation"/>
     </resource>
     <resource>
@@ -2481,7 +2635,8 @@
       <reference>
         <reference value="Observation/MaxVitalSignsPanel"/>
       </reference>
-      <name value="MaxVitalSignsPanel"/>
+      <name value="Max's vital signs panel"/>
+      <description value="Example of a vital signs panel grouping the vital signs observations for the patient Max"/>
       <exampleCanonical value="http://hl7.dk/fhir/core/StructureDefinition/dk-core-basic-observation"/>
     </resource>
     <resource>
@@ -2722,7 +2877,8 @@
       <reference>
         <reference value="Location/neuroradiologyUnit"/>
       </reference>
-      <name value="neuroradiologyUnit"/>
+      <name value="Neuroradiology unit"/>
+      <description value="Example of a hospital unit (neuroradiology) represented as a Location"/>
       <exampleCanonical value="http://hl7.dk/fhir/core/StructureDefinition/dk-core-location"/>
     </resource>
     <resource>
@@ -2963,8 +3119,8 @@
       <reference>
         <reference value="ServiceRequest/MaxServiceRequest"/>
       </reference>
-      <name value="Request for nursing care of John."/>
-      <description value="Request for nursing care of John."/>
+      <name value="Request for nursing care of Max."/>
+      <description value="Request for nursing care of Max."/>
       <exampleCanonical value="http://hl7.dk/fhir/core/StructureDefinition/dk-core-person-servicerequest"/>
     </resource>
     <resource>
@@ -3068,6 +3224,17 @@
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CarePlan"/>
+      </extension>
+      <reference>
+        <reference value="CarePlan/SeasonalVaccinationProgramme65Plus"/>
+      </reference>
+      <name value="Seasonal vaccination programme for a person aged 65+"/>
+      <description value="The seasonal offer (influenza and COVID-19) to people aged 65 and over, implemented as one programme with a short lifetime. Influenza has been given - it references the existing JohnImmunizationInfluvac example - while COVID-19 is still offered. The two vaccines may be given at the same visit, as two separate injections. When the season ends, or the recommendation is no longer relevant, the plan is closed (status = completed or revoked), which corresponds to centrally assigned recommended vaccinations being cleaned up. The season period is illustrative."/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
         <valueString value="Practitioner"/>
       </extension>
       <reference>
@@ -3097,17 +3264,6 @@
       </reference>
       <name value="SNOMED CT Laboratory Specialities"/>
       <description value="SNOMED CT codes for Laboratory Specialities. Note that this is the set of accepted specialities in Europe"/>
-      <exampleBoolean value="false"/>
-    </resource>
-    <resource>
-      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
-        <valueString value="NamingSystem"/>
-      </extension>
-      <reference>
-        <reference value="NamingSystem/sor"/>
-      </reference>
-      <name value="sor"/>
-      <description value="SOR is provided by the Danish Health Data Authority under the Danish Ministry of Health. The register holds organizations within the Danish health sector, their geographical and virtual addresses as well as codes for their identification and for EDI-communication. Danish Health Data Authority is responsible for issuing and publishing codes to identify organizations across health care sectors and related public and private services. SOR includes organizational data on hospitals, the primary care sector (physiotherapists, general practitioners, dentists etc.) and municipal health service organizations as well as non-health care organizations that need to be able to receive data from the former."/>
       <exampleBoolean value="false"/>
     </resource>
     <resource>
@@ -3199,59 +3355,38 @@
       <exampleCanonical value="http://hl7.dk/fhir/core/StructureDefinition/dk-core-patient"/>
     </resource>
     <page>
-      <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-        <valueUrl value="toc.html"/>
-      </extension>
       <nameUrl value="toc.html"/>
       <title value="Table of Contents"/>
       <generation value="html"/>
       <page>
-        <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-          <valueUrl value="index.html"/>
-        </extension>
         <nameUrl value="index.html"/>
         <title value="Home"/>
         <generation value="markdown"/>
       </page>
       <page>
-        <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-          <valueUrl value="downloads.html"/>
-        </extension>
         <nameUrl value="downloads.html"/>
         <title value="Downloads"/>
         <generation value="markdown"/>
       </page>
       <page>
-        <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-          <valueUrl value="extensions.html"/>
-        </extension>
         <nameUrl value="extensions.html"/>
         <title value="Extensions"/>
         <generation value="html"/>
       </page>
       <page>
-        <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-          <valueUrl value="guidance.html"/>
-        </extension>
         <nameUrl value="guidance.html"/>
         <title value="Guidance"/>
         <generation value="markdown"/>
       </page>
       <page>
-        <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-          <valueUrl value="profiles.html"/>
-        </extension>
         <nameUrl value="profiles.html"/>
         <title value="Profiles"/>
         <generation value="html"/>
       </page>
       <page>
-        <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-          <valueUrl value="terminology.html"/>
-        </extension>
         <nameUrl value="terminology.html"/>
         <title value="Terminology"/>
-        <generation value="html"/>
+        <generation value="markdown"/>
       </page>
     </page>
     <parameter>
@@ -3304,7 +3439,7 @@
     </parameter>
     <parameter>
       <code value="path-pages"/>
-      <value value="template/config"/>
+      <value value="input/assets"/>
     </parameter>
     <parameter>
       <code value="path-pages"/>

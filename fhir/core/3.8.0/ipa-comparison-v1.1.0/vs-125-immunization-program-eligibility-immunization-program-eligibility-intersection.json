@@ -1,0 +1,9 @@
+{
+  "resourceType" : "ValueSet",
+  "id" : "e1c90317-2342-4c37-ad10-da55cd80f726-81",
+  "url" : "http://hl7.org/fhir/comparison/ValueSet/e1c90317-2342-4c37-ad10-da55cd80f726-81",
+  "name" : "IntersectionImmunizationProgramEligibilityAndImmunizationProgramEligibility",
+  "title" : "Intersection of Immunization Program Eligibility And Immunization Program Eligibility",
+  "status" : "draft",
+  "date" : "2026-12-09T19:40:29+01:00"
+}

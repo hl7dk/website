@@ -1,0 +1,210 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Group xmlns="http://hl7.org/fhir">
+  <id value="BerggrenFamily"/>
+  <text>
+    <status value="extensions"/><div xmlns="http://www.w3.org/1999/xhtml">
+  <table class="narrative-table">
+    <tbody>
+<tr>
+
+
+<th colspan="2" scope="row" class="row-header"><a name="metadata"> </a>Metadata</th>
+
+
+</tr>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<tr>
+
+
+<th scope="row" class="row-header">Type</th>
+
+
+
+<td class="content-container">Person</td>
+
+
+</tr>
+
+
+<tr>
+
+
+<th scope="row" class="row-header">Actual</th>
+
+
+
+<td class="content-container">true</td>
+
+
+</tr>
+
+
+
+
+
+<tr>
+
+
+<th scope="row" class="row-header">Quantity</th>
+
+
+
+<td class="content-container">12</td>
+
+
+</tr>
+
+
+
+
+<tr>
+  <th colspan="2" scope="row" class="row-header">Generated using version 0.5.6 of the sample-content-ig Liquid templates</th>
+</tr>
+
+    </tbody>
+  </table>
+</div>
+  </text>
+  <type value="person"/>
+  <actual value="true"/>
+  <name value="Berggren familien"/>
+  <quantity value="12"/>
+  <member>
+    <entity>
+      <reference value="Patient/Aage"/>
+      <display value="Åge Test Berggren (bedstefar/oldefar)"/>
+    </entity>
+  </member>
+  <member>
+    <entity>
+      <reference value="Patient/NancyAnn"/>
+      <display value="Nancy Ann Test Berggren (bedstemor)"/>
+    </entity>
+  </member>
+  <member>
+    <entity>
+      <reference value="Patient/Bruno"/>
+      <display value="Bruno Test Elmer (Nancys bror)"/>
+    </entity>
+  </member>
+  <member>
+    <entity>
+      <reference value="Patient/MaxBerggren"/>
+      <display value="Max Test Berggren (Nancys søn)"/>
+    </entity>
+  </member>
+  <member>
+    <entity>
+      <reference value="Patient/RuddiBerggren"/>
+      <display value="Ruddi Test Berggren (Nancys søn)"/>
+    </entity>
+  </member>
+  <member>
+    <entity>
+      <reference value="Patient/KirstenBerggren"/>
+      <display value="Kirsten Test Berggren (Nancys datter)"/>
+    </entity>
+  </member>
+  <member>
+    <entity>
+      <reference value="Patient/BritaBerggren"/>
+      <display value="Brita Test Berggren (Nancys datter)"/>
+    </entity>
+  </member>
+  <member>
+    <entity>
+      <reference value="Patient/PiaBerggren"/>
+      <display value="Pia Test Berggren (Kirstens datter)"/>
+    </entity>
+  </member>
+  <member>
+    <entity>
+      <reference value="Patient/GitteNancy"/>
+      <display value="Gitte Nancy Test Berggren (Kirstens datter)"/>
+    </entity>
+  </member>
+  <member>
+    <entity>
+      <reference value="Patient/LarsBerggren"/>
+      <display value="Lars Test Berggren (Kirstens søn)"/>
+    </entity>
+  </member>
+  <member>
+    <entity>
+      <reference value="Patient/RikkeBerggren"/>
+      <display value="Rikke Test Berggren (Kirstens datter)"/>
+    </entity>
+  </member>
+  <member>
+    <entity>
+      <reference value="Patient/AyaBerggren"/>
+      <display value="Aya Test Berggren (Kirstens datter)"/>
+    </entity>
+  </member>
+</Group>

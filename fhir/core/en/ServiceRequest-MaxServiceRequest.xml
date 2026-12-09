@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<ServiceRequest xmlns="http://hl7.org/fhir">
+  <id value="MaxServiceRequest"/>
+  <meta>
+    <profile value="http://hl7.dk/fhir/core/StructureDefinition/dk-core-person-servicerequest"/>
+  </meta>
+  <language value="en"/>
+  <text>
+    <status value="generated"/>
+  </text>
+  <status value="active"/>
+  <intent value="plan"/>
+  <category>
+    <coding>
+      <system value="http://snomed.info/sct"/>
+      <version value="http://snomed.info/sct/554471000005108"/>
+      <code value="658161000005107"/>
+      <display value="hjemmesygepleje"/>
+    </coding>
+  </category>
+  <priority value="routine"/>
+  <code>
+    <coding>
+      <system value="http://snomed.info/sct"/>
+      <version value="http://snomed.info/sct/554471000005108"/>
+      <code value="225358003"/>
+      <display value="sårbehandling og -pleje"/>
+    </coding>
+  </code>
+  <orderDetail>
+    <coding>
+      <system value="http://snomed.info/sct"/>
+      <version value="http://snomed.info/sct/554471000005108"/>
+      <code value="410379003"/>
+      <display value="overvågning af forbindingskift/sårpleje"/>
+    </coding>
+  </orderDetail>
+  <subject>
+    <reference value="Patient/Max"/>
+  </subject>
+</ServiceRequest>

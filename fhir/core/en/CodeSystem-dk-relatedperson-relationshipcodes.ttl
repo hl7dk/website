@@ -1,0 +1,88 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<http://hl7.dk/fhir/core/CodeSystem/dk-relatedperson-relationshipcodes> a fhir:CodeSystem ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "dk-relatedperson-relationshipcodes"] ;
+  fhir:Resource.language [ fhir:value "en"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem dk-relatedperson-relationshipcodes</b></p><a name=\"dk-relatedperson-relationshipcodes\"> </a><a name=\"hcdk-relatedperson-relationshipcodes\"> </a><p>This case-insensitive code system <code>http://hl7.dk/fhir/core/CodeSystem/dk-relatedperson-relationshipcodes</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td><td><b>Dansk (Danish, da)</b></td></tr><tr><td style=\"white-space:nowrap\">PARAUTH<a name=\"dk-relatedperson-relationshipcodes-PARAUTH\"> </a></td><td>Parental authority</td><td>The player of the role holds parental authority over the scoping person.</td><td>Forældremyndighedsindehaver</td></tr><tr><td style=\"white-space:nowrap\">PRICARE<a name=\"dk-relatedperson-relationshipcodes-PRICARE\"> </a></td><td>Primary caretaker</td><td>The player of the role is the primary caretaker of the scoping person.</td><td>Primær omsorgsperson</td></tr><tr><td style=\"white-space:nowrap\">PROCON<a name=\"dk-relatedperson-relationshipcodes-PROCON\"> </a></td><td>Professional contact</td><td>A professional acting as a contact of the scoping person.</td><td>Professionel kontakt</td></tr></table></div>"
+  ] ;
+  fhir:CodeSystem.url [ fhir:value "http://hl7.dk/fhir/core/CodeSystem/dk-relatedperson-relationshipcodes"] ;
+  fhir:CodeSystem.version [ fhir:value "3.8.0"] ;
+  fhir:CodeSystem.name [ fhir:value "DkRelatedPersonRelationshipCodes"] ;
+  fhir:CodeSystem.title [ fhir:value "DK Related Person Relationship Codes"] ;
+  fhir:CodeSystem.status [ fhir:value "active"] ;
+  fhir:CodeSystem.experimental [ fhir:value "false"^^xsd:boolean] ;
+  fhir:CodeSystem.date [ fhir:value "2026-12-09T19:50:48+01:00"^^xsd:dateTime] ;
+  fhir:CodeSystem.publisher [ fhir:value "HL7 Denmark"] ;
+  fhir:CodeSystem.contact [
+     fhir:index -1 ;
+     fhir:ContactDetail.name [ fhir:value "HL7 Denmark" ] ;
+     fhir:ContactDetail.telecom [
+       fhir:index -1 ;
+       fhir:ContactPoint.system [ fhir:value "url" ] ;
+       fhir:ContactPoint.value [ fhir:value "http://www.hl7.dk" ]
+     ], [
+       fhir:index -1 ;
+       fhir:ContactPoint.system [ fhir:value "email" ] ;
+       fhir:ContactPoint.value [ fhir:value "dk-affiliate@hl7.dk" ]
+     ]
+  ] ;
+  fhir:CodeSystem.description [ fhir:value "DK Related Person Relationship Codes"] ;
+  fhir:CodeSystem.jurisdiction [
+     fhir:index -1 ;
+     fhir:CodeableConcept.coding [
+       fhir:index -1 ;
+       fhir:Coding.system [ fhir:value "urn:iso:std:iso:3166" ] ;
+       fhir:Coding.code [ fhir:value "DK" ] ;
+       fhir:Coding.display [ fhir:value "Denmark" ]
+     ]
+  ] ;
+  fhir:CodeSystem.caseSensitive [ fhir:value "false"^^xsd:boolean] ;
+  fhir:CodeSystem.content [ fhir:value "complete"] ;
+  fhir:CodeSystem.count [ fhir:value "3"^^xsd:nonNegativeInteger] ;
+  fhir:CodeSystem.concept [
+     fhir:index -1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "PARAUTH" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Parental authority" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "The player of the role holds parental authority over the scoping person." ] ;
+     fhir:CodeSystem.concept.designation [
+       fhir:index -1 ;
+       fhir:CodeSystem.concept.designation.language [ fhir:value "da" ] ;
+       fhir:CodeSystem.concept.designation.value [ fhir:value "Forældremyndighedsindehaver" ]
+     ]
+  ], [
+     fhir:index -1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "PRICARE" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Primary caretaker" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "The player of the role is the primary caretaker of the scoping person." ] ;
+     fhir:CodeSystem.concept.designation [
+       fhir:index -1 ;
+       fhir:CodeSystem.concept.designation.language [ fhir:value "da" ] ;
+       fhir:CodeSystem.concept.designation.value [ fhir:value "Primær omsorgsperson" ]
+     ]
+  ], [
+     fhir:index -1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "PROCON" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Professional contact" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "A professional acting as a contact of the scoping person." ] ;
+     fhir:CodeSystem.concept.designation [
+       fhir:index -1 ;
+       fhir:CodeSystem.concept.designation.language [ fhir:value "da" ] ;
+       fhir:CodeSystem.concept.designation.value [ fhir:value "Professionel kontakt" ]
+     ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<http://hl7.dk/fhir/core/CodeSystem/dk-relatedperson-relationshipcodes.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

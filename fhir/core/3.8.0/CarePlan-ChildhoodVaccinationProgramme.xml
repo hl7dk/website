@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<CarePlan xmlns="http://hl7.org/fhir">
+  <id value="ChildhoodVaccinationProgramme"/>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Generated Narrative: CarePlan ChildhoodVaccinationProgramme</b></p><a name="ChildhoodVaccinationProgramme"> </a><a name="hcChildhoodVaccinationProgramme"> </a><p><b>status</b>: Active</p><p><b>intent</b>: Plan</p><p><b>category</b>: <span title="Codes:">Vaccination programme</span></p><p><b>title</b>: Børnevaccinationsprogrammet</p><p><b>description</b>: Danish childhood vaccination programme as described by Statens Serum Institut</p><p><b>subject</b>: <a href="Patient-ChildImmunizationPatient.html">Sofie Berggren (official) Female, DoB: 2026-04-15 ( urn:oid:1.2.208.176.1.2#DkCentralPersonRegistryCpr#1504260005)</a></p><p><b>period</b>: 2026-04-15 --&gt; 2039-09-15</p><p><b>author</b>: Statens Serum Institut</p><blockquote><p><b>activity</b></p><p><b>outcomeReference</b>: </p><ul><li><a href="Immunization-ChildImmunizationDiTeKiPolHib1.html">Immunization: identifier = http://vaccinationsregister.dk/schemas/2013/12/01/VaccinationIdentifier#32300000001; status = completed; vaccineCode = DiTeKiPol-Hib; occurrence[x] = 2026-07-15 10:15:00+0200; recorded = 2026-07-15 10:20:00+0200; primarySource = true</a></li><li><a href="Immunization-ChildImmunizationPneumococcal1.html">Immunization: identifier = http://vaccinationsregister.dk/schemas/2013/12/01/VaccinationIdentifier#32300000002; status = completed; vaccineCode = Pneumokok konjugeret vaccine; occurrence[x] = 2026-07-15 10:15:00+0200; recorded = 2026-07-15 10:20:00+0200; primarySource = true</a></li></ul></blockquote><blockquote><p><b>activity</b></p><p><b>outcomeReference</b>: </p><ul><li><a href="Immunization-ChildImmunizationDiTeKiPolHib2.html">Immunization: identifier = http://vaccinationsregister.dk/schemas/2013/12/01/VaccinationIdentifier#32300000003; status = completed; vaccineCode = DiTeKiPol-Hib; occurrence[x] = 2026-09-16 09:40:00+0200; recorded = 2026-09-16 09:45:00+0200; primarySource = true</a></li><li><a href="Immunization-ChildImmunizationPneumococcal2.html">Immunization: identifier = http://vaccinationsregister.dk/schemas/2013/12/01/VaccinationIdentifier#32300000004; status = completed; vaccineCode = Pneumokok konjugeret vaccine; occurrence[x] = 2026-09-16 09:40:00+0200; recorded = 2026-09-16 09:45:00+0200; primarySource = true</a></li></ul></blockquote><blockquote><p><b>activity</b></p><h3>Details</h3><table class="grid"><tr><td style="display: none">-</td><td><b>Kind</b></td><td><b>Code</b></td><td><b>Status</b></td><td><b>Scheduled[x]</b></td><td><b>Product[x]</b></td></tr><tr><td style="display: none">*</td><td>ServiceRequest</td><td><span title="Codes:">DiTeKiPol-Hib dose 3</span></td><td>Scheduled</td><td>2027-04-15 --&gt; (ongoing)</td><td><span title="Codes:{http://www.whocc.no/atc J07CA06}">diphtheria-haemophilus influenzae B-pertussis-poliomyelitis-tetanus</span></td></tr></table></blockquote><blockquote><p><b>activity</b></p><h3>Details</h3><table class="grid"><tr><td style="display: none">-</td><td><b>Kind</b></td><td><b>Code</b></td><td><b>Status</b></td><td><b>Scheduled[x]</b></td><td><b>Product[x]</b></td></tr><tr><td style="display: none">*</td><td>ServiceRequest</td><td><span title="Codes:">Pneumococcal conjugate vaccine dose 3</span></td><td>Scheduled</td><td>2027-04-15 --&gt; (ongoing)</td><td><span title="Codes:{http://www.whocc.no/atc J07AL02}">pneumococcus, purified polysaccharides antigen conjugated</span></td></tr></table></blockquote><blockquote><p><b>activity</b></p><h3>Details</h3><table class="grid"><tr><td style="display: none">-</td><td><b>Kind</b></td><td><b>Code</b></td><td><b>Status</b></td><td><b>Scheduled[x]</b></td><td><b>Product[x]</b></td></tr><tr><td style="display: none">*</td><td>ServiceRequest</td><td><span title="Codes:">MFR dose 1 (measles, mumps, rubella)</span></td><td>Scheduled</td><td>2027-07-15 --&gt; (ongoing)</td><td><span title="Codes:{http://www.whocc.no/atc J07BD52}">measles, combinations with mumps and rubella, live attenuated</span></td></tr></table></blockquote><blockquote><p><b>activity</b></p><h3>Details</h3><table class="grid"><tr><td style="display: none">-</td><td><b>Kind</b></td><td><b>Code</b></td><td><b>Status</b></td><td><b>Scheduled[x]</b></td><td><b>Product[x]</b></td></tr><tr><td style="display: none">*</td><td>ServiceRequest</td><td><span title="Codes:">MFR dose 2</span></td><td>Scheduled</td><td>2030-04-15 --&gt; (ongoing)</td><td><span title="Codes:{http://www.whocc.no/atc J07BD52}">measles, combinations with mumps and rubella, live attenuated</span></td></tr></table></blockquote><blockquote><p><b>activity</b></p><h3>Details</h3><table class="grid"><tr><td style="display: none">-</td><td><b>Kind</b></td><td><b>Code</b></td><td><b>Status</b></td><td><b>Scheduled[x]</b></td><td><b>Product[x]</b></td></tr><tr><td style="display: none">*</td><td>ServiceRequest</td><td><span title="Codes:">DiTeKiPol revaccination</span></td><td>Scheduled</td><td>2031-04-15 --&gt; (ongoing)</td><td><span title="Codes:{http://www.whocc.no/atc J07CA02}">diphtheria-pertussis-poliomyelitis-tetanus</span></td></tr></table></blockquote><blockquote><p><b>activity</b></p><h3>Details</h3><table class="grid"><tr><td style="display: none">-</td><td><b>Kind</b></td><td><b>Code</b></td><td><b>Status</b></td><td><b>Scheduled[x]</b></td><td><b>Product[x]</b></td></tr><tr><td style="display: none">*</td><td>ServiceRequest</td><td><span title="Codes:">HPV dose 1</span></td><td>Scheduled</td><td>2038-04-15 --&gt; (ongoing)</td><td><span title="Codes:{http://www.whocc.no/atc J07BM03}">papillomavirus (human types 6, 11, 16, 18, 31, 33, 45, 52, 58)</span></td></tr></table></blockquote><blockquote><p><b>activity</b></p><h3>Details</h3><table class="grid"><tr><td style="display: none">-</td><td><b>Kind</b></td><td><b>Code</b></td><td><b>Status</b></td><td><b>Scheduled[x]</b></td><td><b>Product[x]</b></td></tr><tr><td style="display: none">*</td><td>ServiceRequest</td><td><span title="Codes:">HPV dose 2</span></td><td>Scheduled</td><td>2038-09-15 --&gt; 2039-05-15</td><td><span title="Codes:{http://www.whocc.no/atc J07BM03}">papillomavirus (human types 6, 11, 16, 18, 31, 33, 45, 52, 58)</span></td></tr></table></blockquote></div>
+  </text>
+  <status value="active"/>
+  <intent value="plan"/>
+  <category>
+    <text value="Vaccination programme"/>
+  </category>
+  <title value="Børnevaccinationsprogrammet"/>
+  <description value="Danish childhood vaccination programme as described by Statens Serum Institut"/>
+  <subject>
+    <reference value="Patient/ChildImmunizationPatient"/>
+  </subject>
+  <period>
+    <start value="2026-04-15"/>
+    <end value="2039-09-15"/>
+  </period>
+  <author>
+    <display value="Statens Serum Institut"/>
+  </author>
+  <activity>
+    <outcomeReference>
+      <reference value="Immunization/ChildImmunizationDiTeKiPolHib1"/>
+    </outcomeReference>
+    <outcomeReference>
+      <reference value="Immunization/ChildImmunizationPneumococcal1"/>
+    </outcomeReference>
+  </activity>
+  <activity>
+    <outcomeReference>
+      <reference value="Immunization/ChildImmunizationDiTeKiPolHib2"/>
+    </outcomeReference>
+    <outcomeReference>
+      <reference value="Immunization/ChildImmunizationPneumococcal2"/>
+    </outcomeReference>
+  </activity>
+  <activity>
+    <detail>
+      <kind value="ServiceRequest"/>
+      <code>
+        <text value="DiTeKiPol-Hib dose 3"/>
+      </code>
+      <status value="scheduled"/>
+      <scheduledPeriod>
+        <start value="2027-04-15"/>
+      </scheduledPeriod>
+      <productCodeableConcept>
+        <coding>
+          <system value="http://www.whocc.no/atc"/>
+          <code value="J07CA06"/>
+          <display value="diphtheria-haemophilus influenzae B-pertussis-poliomyelitis-tetanus"/>
+        </coding>
+      </productCodeableConcept>
+    </detail>
+  </activity>
+  <activity>
+    <detail>
+      <kind value="ServiceRequest"/>
+      <code>
+        <text value="Pneumococcal conjugate vaccine dose 3"/>
+      </code>
+      <status value="scheduled"/>
+      <scheduledPeriod>
+        <start value="2027-04-15"/>
+      </scheduledPeriod>
+      <productCodeableConcept>
+        <coding>
+          <system value="http://www.whocc.no/atc"/>
+          <code value="J07AL02"/>
+          <display value="pneumococcus, purified polysaccharides antigen conjugated"/>
+        </coding>
+      </productCodeableConcept>
+    </detail>
+  </activity>
+  <activity>
+    <detail>
+      <kind value="ServiceRequest"/>
+      <code>
+        <text value="MFR dose 1 (measles, mumps, rubella)"/>
+      </code>
+      <status value="scheduled"/>
+      <scheduledPeriod>
+        <start value="2027-07-15"/>
+      </scheduledPeriod>
+      <productCodeableConcept>
+        <coding>
+          <system value="http://www.whocc.no/atc"/>
+          <code value="J07BD52"/>
+          <display value="measles, combinations with mumps and rubella, live attenuated"/>
+        </coding>
+      </productCodeableConcept>
+    </detail>
+  </activity>
+  <activity>
+    <detail>
+      <kind value="ServiceRequest"/>
+      <code>
+        <text value="MFR dose 2"/>
+      </code>
+      <status value="scheduled"/>
+      <scheduledPeriod>
+        <start value="2030-04-15"/>
+      </scheduledPeriod>
+      <productCodeableConcept>
+        <coding>
+          <system value="http://www.whocc.no/atc"/>
+          <code value="J07BD52"/>
+          <display value="measles, combinations with mumps and rubella, live attenuated"/>
+        </coding>
+      </productCodeableConcept>
+    </detail>
+  </activity>
+  <activity>
+    <detail>
+      <kind value="ServiceRequest"/>
+      <code>
+        <text value="DiTeKiPol revaccination"/>
+      </code>
+      <status value="scheduled"/>
+      <scheduledPeriod>
+        <start value="2031-04-15"/>
+      </scheduledPeriod>
+      <productCodeableConcept>
+        <coding>
+          <system value="http://www.whocc.no/atc"/>
+          <code value="J07CA02"/>
+          <display value="diphtheria-pertussis-poliomyelitis-tetanus"/>
+        </coding>
+      </productCodeableConcept>
+    </detail>
+  </activity>
+  <activity>
+    <detail>
+      <kind value="ServiceRequest"/>
+      <code>
+        <text value="HPV dose 1"/>
+      </code>
+      <status value="scheduled"/>
+      <scheduledPeriod>
+        <start value="2038-04-15"/>
+      </scheduledPeriod>
+      <productCodeableConcept>
+        <coding>
+          <system value="http://www.whocc.no/atc"/>
+          <code value="J07BM03"/>
+          <display value="papillomavirus (human types 6, 11, 16, 18, 31, 33, 45, 52, 58)"/>
+        </coding>
+      </productCodeableConcept>
+    </detail>
+  </activity>
+  <activity>
+    <detail>
+      <kind value="ServiceRequest"/>
+      <code>
+        <text value="HPV dose 2"/>
+      </code>
+      <status value="scheduled"/>
+      <scheduledPeriod>
+        <start value="2038-09-15"/>
+        <end value="2039-05-15"/>
+      </scheduledPeriod>
+      <productCodeableConcept>
+        <coding>
+          <system value="http://www.whocc.no/atc"/>
+          <code value="J07BM03"/>
+          <display value="papillomavirus (human types 6, 11, 16, 18, 31, 33, 45, 52, 58)"/>
+        </coding>
+      </productCodeableConcept>
+    </detail>
+  </activity>
+</CarePlan>

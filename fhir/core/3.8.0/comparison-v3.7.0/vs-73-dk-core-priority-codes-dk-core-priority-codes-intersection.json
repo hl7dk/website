@@ -1,0 +1,29 @@
+{
+  "resourceType" : "ValueSet",
+  "id" : "b816dd42-8cea-41f3-8227-84b38901f483-216",
+  "url" : "http://hl7.org/fhir/comparison/ValueSet/b816dd42-8cea-41f3-8227-84b38901f483-216",
+  "name" : "IntersectionDkCorePriorityCodesAndDkCorePriorityCodes",
+  "title" : "Intersection of DK priority codes And DK priority codes",
+  "status" : "active",
+  "date" : "2026-12-09T19:40:25+01:00",
+  "jurisdiction" : [{
+    "coding" : [{
+      "system" : "urn:iso:std:iso:3166",
+      "code" : "DK",
+      "display" : "Denmark"
+    }]
+  }],
+  "compose" : {
+    "include" : [{
+      "valueSet" : ["http://hl7.org/fhir/ValueSet/request-priority"]
+    }],
+    "exclude" : [{
+      "concept" : [{
+        "code" : "urgent"
+      },
+      {
+        "code" : "stat"
+      }]
+    }]
+  }
+}

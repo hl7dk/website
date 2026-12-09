@@ -1,0 +1,61 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<http://hl7.dk/fhir/core/Encounter/0c5e4905-5c2e-4254-8837-770c3724cd13> a fhir:Encounter ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "0c5e4905-5c2e-4254-8837-770c3724cd13"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "http://hl7.dk/fhir/core/StructureDefinition/dk-core-encounter" ;
+       fhir:index 0 ;
+       fhir:link <http://hl7.dk/fhir/core/StructureDefinition/dk-core-encounter>
+     ]
+  ] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "extensions" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: Encounter 0c5e4905-5c2e-4254-8837-770c3724cd13</b></p><a name=\"0c5e4905-5c2e-4254-8837-770c3724cd13\"> </a><a name=\"hc0c5e4905-5c2e-4254-8837-770c3724cd13\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-dk-core-encounter.html\">Danish Core Encounter Profile</a></p></div><p><b>PlannedStartDate</b>: 2025-11-14 09:00:00+0100</p><p><b>PlannedEndDate</b>: 2025-11-15</p><p><b>CareProvider</b>: <a href=\"Organization-19f9ee18-7677-4caf-88fe-8f6df2f2906e.html\">Ortopædkirurgisk sengeafsnit (Surgical ward) (urn:oid:1.2.208.176.1.1#12345678901)</a></p><p><b>status</b>: In Progress</p><p><b>class</b>: <a href=\"http://terminology.hl7.org/7.5.0/CodeSystem-v3-ActCode.html#v3-ActCode-IMP\">ActCode: IMP</a> (inpatient encounter)</p><p><b>subject</b>: <a href=\"Patient-283.html\">Schwendlund Test Mosebryggersen(official) Male, DoB: 1958-08-01 ( urn:oid:1.2.208.176.1.2#DkCentralPersonRegistryCpr#0108589995 (use: official))</a></p><p><b>period</b>: 2025-11-14 08:50:00+0100 --&gt; (ongoing)</p><p><b>serviceProvider</b>: <a href=\"Organization-8510eec9-180b-4e9c-95b6-02fad9f853d3.html\">Ortopædkirurgisk sengeafdeling (Surgical ward) (urn:oid:1.2.208.176.1.1#12345678901)</a></p></div>"
+  ] ;
+  fhir:DomainResource.extension [
+     fhir:index 0 ;
+     fhir:Extension.url [ fhir:value "http://hl7.dk/fhir/core/StructureDefinition/dk-core-planned-start-date" ] ;
+     fhir:Extension.valueDateTime [ fhir:value "2025-11-14T09:00:00.0000+01:00"^^xsd:dateTime ]
+  ], [
+     fhir:index 1 ;
+     fhir:Extension.url [ fhir:value "http://hl7.dk/fhir/core/StructureDefinition/dk-core-planned-end-date" ] ;
+     fhir:Extension.valueDateTime [ fhir:value "2025-11-15"^^xsd:date ]
+  ], [
+     fhir:index 2 ;
+     fhir:Extension.url [ fhir:value "http://hl7.dk/fhir/core/StructureDefinition/dk-core-care-provider" ] ;
+     fhir:Extension.valueReference [
+       fhir:link <http://hl7.dk/fhir/core/Organization/19f9ee18-7677-4caf-88fe-8f6df2f2906e> ;
+       fhir:Reference.reference [ fhir:value "Organization/19f9ee18-7677-4caf-88fe-8f6df2f2906e" ]
+     ]
+  ] ;
+  fhir:Encounter.status [ fhir:value "in-progress"] ;
+  fhir:Encounter.class [
+     fhir:Coding.system [ fhir:value "http://terminology.hl7.org/CodeSystem/v3-ActCode" ] ;
+     fhir:Coding.code [ fhir:value "IMP" ]
+  ] ;
+  fhir:Encounter.subject [
+     fhir:link <http://hl7.dk/fhir/core/Patient/283> ;
+     fhir:Reference.reference [ fhir:value "Patient/283" ]
+  ] ;
+  fhir:Encounter.period [
+     fhir:Period.start [ fhir:value "2025-11-14T08:50:00.0000+01:00"^^xsd:dateTime ]
+  ] ;
+  fhir:Encounter.serviceProvider [
+     fhir:link <http://hl7.dk/fhir/core/Organization/8510eec9-180b-4e9c-95b6-02fad9f853d3> ;
+     fhir:Reference.reference [ fhir:value "Organization/8510eec9-180b-4e9c-95b6-02fad9f853d3" ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<http://hl7.dk/fhir/core/Encounter/0c5e4905-5c2e-4254-8837-770c3724cd13.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

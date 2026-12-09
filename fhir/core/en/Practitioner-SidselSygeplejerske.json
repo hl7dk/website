@@ -1,0 +1,34 @@
+{
+  "resourceType" : "Practitioner",
+  "id" : "SidselSygeplejerske",
+  "meta" : {
+    "profile" : ["http://hl7.dk/fhir/core/StructureDefinition/dk-core-practitioner"]
+  },
+  "language" : "en",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: Practitioner SidselSygeplejerske</b></p><a name=\"SidselSygeplejerske\"> </a><a name=\"hcSidselSygeplejerske\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-dk-core-practitioner.html\">Danish Core Practitioner Profile</a></p></div><p style=\"border: 1px #661aff solid; background-color: #e6e6ff; padding: 10px;\">Sidsel Andersen</p><hr/><table class=\"grid\"><tr><td style=\"background-color: #f3f5da\" title=\"Certification, licensure, or training pertaining to the provision of care\">Qualification:</td><td colspan=\"3\"><span title=\"Codes:{http://hl7.dk/fhir/core/CodeSystem/DkCoreProfessionGroupCodes 5166}\">Sygeplejerske</span><ul><li>Identifier: <code>https://autregweb.sst.dk</code>/CBDJ6</li><li>Valid Period: 2010-06-01 --&gt; 2028-12-31</li></ul></td></tr></table></div>"
+  },
+  "name" : [{
+    "text" : "Sidsel Andersen",
+    "family" : "Andersen",
+    "given" : ["Sidsel"]
+  }],
+  "qualification" : [{
+    "identifier" : [{
+      "system" : "https://autregweb.sst.dk",
+      "value" : "CBDJ6"
+    }],
+    "code" : {
+      "coding" : [{
+        "system" : "http://hl7.dk/fhir/core/CodeSystem/DkCoreProfessionGroupCodes",
+        "code" : "5166",
+        "display" : "Sygeplejerske"
+      }]
+    },
+    "period" : {
+      "start" : "2010-06-01",
+      "end" : "2028-12-31"
+    }
+  }]
+}

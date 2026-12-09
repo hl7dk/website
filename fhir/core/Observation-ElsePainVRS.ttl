@@ -1,6 +1,5 @@
 @prefix fhir: <http://hl7.org/fhir/> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
-@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix sct: <http://snomed.info/id/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
@@ -9,58 +8,60 @@
 
 <http://hl7.dk/fhir/core/Observation/ElsePainVRS> a fhir:Observation ;
   fhir:nodeRole fhir:treeRoot ;
-  fhir:id [ fhir:v "ElsePainVRS"] ; # 
-  fhir:meta [
-     fhir:profile ( [
-       fhir:v "http://hl7.dk/fhir/core/StructureDefinition/dk-core-observation"^^xsd:anyURI ;
-       fhir:l <http://hl7.dk/fhir/core/StructureDefinition/dk-core-observation>
-     ] )
-  ] ; # 
-  fhir:text [
-     fhir:status [ fhir:v "generated" ] ;
-     fhir:div [ fhir:v "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: Observation ElsePainVRS</b></p><a name=\"ElsePainVRS\"> </a><a name=\"hcElsePainVRS\"> </a><div style=\"display: inline-block; background-color: #d9e0e7; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-dk-core-observation.html\">Danish Core Observation Profile</a></p></div><p><b>status</b>: Final</p><p><b>code</b>: <span title=\"Codes:{http://snomed.info/sct 1144798005}\">smerteintensitetsscore på verbal smerteskala</span></p><p><b>subject</b>: <a href=\"Patient-else.html\">Else Test Lauridsen(official) Female, DoB: 1991-02-02 ( urn:oid:1.2.208.176.1.2#DK Central Person Registry (CPR)#0201919990)</a></p><p><b>effective</b>: 2020-06-01</p><p><b>value</b>: <span title=\"Codes:{http://localSystem.dk d253770d-ce0b-4320-9806-b8fbe9e5af8a}, {http://snomed.info/sct 76948002}\">Severe pain (finding)</span></p></div>"^^rdf:XMLLiteral ]
-  ] ; # 
-  fhir:status [ fhir:v "final"] ; # 
-  fhir:code [
-     fhir:coding ( [
+  fhir:Resource.id [ fhir:value "ElsePainVRS"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "http://hl7.dk/fhir/core/StructureDefinition/dk-core-observation" ;
+       fhir:index 0 ;
+       fhir:link <http://hl7.dk/fhir/core/StructureDefinition/dk-core-observation>
+     ]
+  ] ;
+  fhir:Resource.language [ fhir:value "da"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\" xml:lang=\"da\" lang=\"da\"><p class=\"res-header-id\"><b>Generated Narrative: Observation ElsePainVRS</b></p><a name=\"ElsePainVRS\"> </a><a name=\"hcElsePainVRS\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Language: da</p><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-dk-core-observation.html\">Danish Core Observation Profile</a></p></div><p><b>status</b>: Final</p><p><b>code</b>: <span title=\"Codes:{http://snomed.info/sct 1144798005}\">smerteintensitetsscore på verbal smerteskala</span></p><p><b>subject</b>: <a href=\"Patient-else.html\">Else Test Lauridsen(official) Female, DoB: 1991-02-02 ( urn:oid:1.2.208.176.1.2#DkCentralPersonRegistryCpr#0201919990)</a></p><p><b>effective</b>: 2020-06-01</p><p><b>performer</b>: <a href=\"Practitioner-SidselSygeplejerske.html\">Sidsel Andersen</a></p><p><b>value</b>: <span title=\"Codes:{http://localSystem.dk d253770d-ce0b-4320-9806-b8fbe9e5af8a}, {http://snomed.info/sct 76948002}\">Svære smerter</span></p></div>"
+  ] ;
+  fhir:Observation.status [ fhir:value "final"] ;
+  fhir:Observation.code [
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
        a sct:1144798005 ;
-       fhir:system [
-         fhir:v "http://snomed.info/sct"^^xsd:anyURI ;
-         fhir:l <http://snomed.info/sct>
-       ] ;
-       fhir:version [ fhir:v "http://snomed.info/sct/554471000005108" ] ;
-       fhir:code [ fhir:v "1144798005" ] ;
-       fhir:display [ fhir:v "smerteintensitetsscore på verbal smerteskala" ]
-     ] )
-  ] ; # 
-  fhir:subject [
-     fhir:l <http://hl7.dk/fhir/core/Patient/else> ;
-     fhir:reference [ fhir:v "Patient/else" ]
-  ] ; # 
-  fhir:effective [
-     a fhir:DateTime ;
-     fhir:v "2020-06-01"^^xsd:date
-  ] ; # 
-  fhir:value [
-     a fhir:CodeableConcept ;
-     fhir:coding ( [
-       fhir:system [
-         fhir:v "http://localSystem.dk"^^xsd:anyURI ;
-         fhir:l <http://localSystem.dk>
-       ] ;
-       fhir:code [ fhir:v "d253770d-ce0b-4320-9806-b8fbe9e5af8a" ] ;
-       fhir:userSelected [ fhir:v true ]
-     ] [
+       fhir:Coding.system [ fhir:value "http://snomed.info/sct" ] ;
+       fhir:Coding.version [ fhir:value "http://snomed.info/sct/554471000005108" ] ;
+       fhir:Coding.code [ fhir:value "1144798005" ] ;
+       fhir:Coding.display [ fhir:value "smerteintensitetsscore på verbal smerteskala" ]
+     ]
+  ] ;
+  fhir:Observation.subject [
+     fhir:link <http://hl7.dk/fhir/core/Patient/else> ;
+     fhir:Reference.reference [ fhir:value "Patient/else" ]
+  ] ;
+  fhir:Observation.effectiveDateTime [ fhir:value "2020-06-01"^^xsd:date] ;
+  fhir:Observation.performer [
+     fhir:index 0 ;
+     fhir:link <http://hl7.dk/fhir/core/Practitioner/SidselSygeplejerske> ;
+     fhir:Reference.reference [ fhir:value "Practitioner/SidselSygeplejerske" ]
+  ] ;
+  fhir:Observation.valueCodeableConcept [
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "http://localSystem.dk" ] ;
+       fhir:Coding.code [ fhir:value "d253770d-ce0b-4320-9806-b8fbe9e5af8a" ] ;
+       fhir:Coding.userSelected [ fhir:value "true"^^xsd:boolean ]
+     ], [
+       fhir:index 1 ;
        a sct:76948002 ;
-       fhir:system [
-         fhir:v "http://snomed.info/sct"^^xsd:anyURI ;
-         fhir:l <http://snomed.info/sct>
-       ] ;
-       fhir:version [ fhir:v "http://snomed.info/sct/554471000005108" ] ;
-       fhir:code [ fhir:v "76948002" ] ;
-       fhir:display [ fhir:v "Severe pain (finding)" ]
-     ] )
-  ] . # 
+       fhir:Coding.system [ fhir:value "http://snomed.info/sct" ] ;
+       fhir:Coding.version [ fhir:value "http://snomed.info/sct/554471000005108" ] ;
+       fhir:Coding.code [ fhir:value "76948002" ] ;
+       fhir:Coding.display [ fhir:value "Svære smerter" ]
+     ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<http://hl7.dk/fhir/core/Observation/ElsePainVRS.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
 
 # -------------------------------------------------------------------------------------
 

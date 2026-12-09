@@ -1,7 +1,6 @@
 @prefix fhir: <http://hl7.org/fhir/> .
-@prefix loinc: <https://loinc.org/rdf/> .
+@prefix loinc: <http://loinc.org/rdf#> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
-@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix sct: <http://snomed.info/id/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
@@ -10,73 +9,77 @@
 
 <http://hl7.dk/fhir/core/DiagnosticReport/ElseLaboratoryReport> a fhir:DiagnosticReport ;
   fhir:nodeRole fhir:treeRoot ;
-  fhir:id [ fhir:v "ElseLaboratoryReport"] ; # 
-  fhir:meta [
-     fhir:profile ( [
-       fhir:v "http://hl7.dk/fhir/core/StructureDefinition/dk-core-diagnostic-report"^^xsd:anyURI ;
-       fhir:l <http://hl7.dk/fhir/core/StructureDefinition/dk-core-diagnostic-report>
-     ] )
-  ] ; # 
-  fhir:text [
-     fhir:status [ fhir:v "generated" ] ;
-     fhir:div [ fhir:v "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: DiagnosticReport ElseLaboratoryReport</b></p><a name=\"ElseLaboratoryReport\"> </a><a name=\"hcElseLaboratoryReport\"> </a><div style=\"display: inline-block; background-color: #d9e0e7; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-dk-core-diagnostic-report.html\">Danish Core Diagnostic Report Profile</a></p></div><h2><span title=\"Codes:{http://loinc.org 11502-2}\">Laboratory report</span> (<span title=\"Codes:{http://snomed.info/sct 394596001}\">klinisk biokemi</span>, <span title=\"Codes:{http://loinc.org 18719-5}\">Chemistry studies (set)</span>) </h2><table class=\"grid\"><tr><td>Subject</td><td>Else Test Lauridsen(official) Female, DoB: 1991-02-02 ( urn:oid:1.2.208.176.1.2#DK Central Person Registry (CPR)#0201919990)</td></tr><tr><td>When For</td><td>2023-09-15 10:00:00+0000</td></tr><tr><td>Performer</td><td> <a href=\"Organization-KliniskBiokemiHBY.html\">Organization: identifier = urn:oid:1.2.208.176.1.1#275871000016006</a></td></tr></table><p><b>Report Details</b></p><table class=\"grid\"><tr><td><b>Code</b></td><td><b>Value</b></td><td><b>Flags</b></td><td><b>When For</b></td></tr><tr><td><a href=\"Observation-ElseINR.html\"><span title=\"Codes:{http://npu-terminology.org NPU01685}\">P—Coagulation, tissue factor-induced; rel.time(actual/norm;INR;IRP 67/40;proc.) = ?</span></a></td><td>1 1<span style=\"background: LightGoldenRodYellow\"> (Details: UCUM  code1 = '1')</span></td><td>Final</td><td>2023-09-15 09:15:00+0000</td></tr><tr><td><a href=\"Observation-ElseKalium.html\"><span title=\"Codes:{http://npu-terminology.org NPU03230}\">P—Potassium ion; subst.c. = ? mmol/L</span></a></td><td>3 mmol/L<span style=\"background: LightGoldenRodYellow\"> (Details: UCUM  codemmol/L = 'mmol/L')</span></td><td>Final</td><td>2023-09-15 09:15:00+0000</td></tr><tr><td><a href=\"Observation-ElseNatrium.html\"><span title=\"Codes:{http://npu-terminology.org NPU03429}\">P—Sodium ion; subst.c. = ? mmol/L</span></a></td><td>150 mmol/L<span style=\"background: LightGoldenRodYellow\"> (Details: UCUM  codemmol/L = 'mmol/L')</span></td><td>Final</td><td>2023-09-15 09:15:00+0000</td></tr></table></div>"^^rdf:XMLLiteral ]
-  ] ; # 
-  fhir:status [ fhir:v "final"] ; # 
-  fhir:category ( [
-     fhir:coding ( [
+  fhir:Resource.id [ fhir:value "ElseLaboratoryReport"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "http://hl7.dk/fhir/core/StructureDefinition/dk-core-diagnostic-report" ;
+       fhir:index 0 ;
+       fhir:link <http://hl7.dk/fhir/core/StructureDefinition/dk-core-diagnostic-report>
+     ]
+  ] ;
+  fhir:Resource.language [ fhir:value "da"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\" xml:lang=\"da\" lang=\"da\"><p class=\"res-header-id\"><b>Generated Narrative: DiagnosticReport ElseLaboratoryReport</b></p><a name=\"ElseLaboratoryReport\"> </a><a name=\"hcElseLaboratoryReport\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Language: da</p><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-dk-core-diagnostic-report.html\">Danish Core Diagnostic Report Profile</a></p></div><h2><span title=\"Codes:{http://loinc.org 11502-2}\">Laboratory report</span> (<span title=\"Codes:{http://snomed.info/sct 394596001}\">klinisk biokemi</span>, <span title=\"Codes:{http://loinc.org 18719-5}\">Chemistry studies (set)</span>) </h2><table class=\"grid\"><tr><td>Subject</td><td>Else Test Lauridsen(official) Female, DoB: 1991-02-02 ( urn:oid:1.2.208.176.1.2#DkCentralPersonRegistryCpr#0201919990)</td></tr><tr><td>Relevant Time</td><td>2023-09-15 10:00:00+0000</td></tr><tr><td>Performer</td><td> <a href=\"Organization-KliniskBiokemiHBY.html\">Unnamed Organization (urn:oid:1.2.208.176.1.1#275871000016006)</a></td></tr></table><p><b>Report Details</b></p><table class=\"grid\"><tr><td><b>Code</b></td><td><b>Value</b></td><td><b>Flags</b></td><td><b>Relevant Time</b></td></tr><tr><td><a href=\"Observation-ElseINR.html\"><span title=\"Codes:{http://npu-terminology.org NPU01685}\">P—Coagulation, tissue factor-induced; rel.time(actual/norm;INR;IRP 67/40;proc.) = ?</span></a></td><td>1 1<span style=\"background: LightGoldenRodYellow\"> (Details: UCUM  code1 = '1')</span></td><td>Final</td><td>2023-09-15 09:15:00+0000</td></tr><tr><td><a href=\"Observation-ElseKalium.html\"><span title=\"Codes:{http://npu-terminology.org NPU03230}\">P—Potassium ion; subst.c. = ? mmol/L</span></a></td><td>3 mmol/L<span style=\"background: LightGoldenRodYellow\"> (Details: UCUM  codemmol/L = 'mmol/L')</span></td><td>Final</td><td>2023-09-15 09:15:00+0000</td></tr><tr><td><a href=\"Observation-ElseNatrium.html\"><span title=\"Codes:{http://npu-terminology.org NPU03429}\">P—Sodium ion; subst.c. = ? mmol/L</span></a></td><td>150 mmol/L<span style=\"background: LightGoldenRodYellow\"> (Details: UCUM  codemmol/L = 'mmol/L')</span></td><td>Final</td><td>2023-09-15 09:15:00+0000</td></tr></table></div>"
+  ] ;
+  fhir:DiagnosticReport.status [ fhir:value "final"] ;
+  fhir:DiagnosticReport.category [
+     fhir:index 0 ;
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
        a sct:394596001 ;
-       fhir:system [
-         fhir:v "http://snomed.info/sct"^^xsd:anyURI ;
-         fhir:l <http://snomed.info/sct>
-       ] ;
-       fhir:version [ fhir:v "http://snomed.info/sct/554471000005108" ] ;
-       fhir:code [ fhir:v "394596001" ] ;
-       fhir:display [ fhir:v "klinisk biokemi" ]
-     ] )
-  ] [
-     fhir:coding ( [
+       fhir:Coding.system [ fhir:value "http://snomed.info/sct" ] ;
+       fhir:Coding.version [ fhir:value "http://snomed.info/sct/554471000005108" ] ;
+       fhir:Coding.code [ fhir:value "394596001" ] ;
+       fhir:Coding.display [ fhir:value "klinisk biokemi" ]
+     ]
+  ], [
+     fhir:index 1 ;
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
        a loinc:18719-5 ;
-       fhir:system [
-         fhir:v "http://loinc.org"^^xsd:anyURI ;
-         fhir:l <http://loinc.org>
-       ] ;
-       fhir:code [ fhir:v "18719-5" ] ;
-       fhir:display [ fhir:v "Chemistry studies (set)" ]
-     ] )
-  ] ) ; # 
-  fhir:code [
-     fhir:coding ( [
+       fhir:Coding.system [ fhir:value "http://loinc.org" ] ;
+       fhir:Coding.code [ fhir:value "18719-5" ] ;
+       fhir:Coding.display [ fhir:value "Chemistry studies (set)" ]
+     ]
+  ] ;
+  fhir:DiagnosticReport.code [
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
        a loinc:11502-2 ;
-       fhir:system [
-         fhir:v "http://loinc.org"^^xsd:anyURI ;
-         fhir:l <http://loinc.org>
-       ] ;
-       fhir:code [ fhir:v "11502-2" ] ;
-       fhir:display [ fhir:v "Laboratory report" ]
-     ] )
-  ] ; # 
-  fhir:subject [
-     fhir:l <http://hl7.dk/fhir/core/Patient/else> ;
-     fhir:reference [ fhir:v "Patient/else" ]
-  ] ; # 
-  fhir:effective [
-     a fhir:DateTime ;
-     fhir:v "2023-09-15T10:00:00.000Z"^^xsd:dateTime
-  ] ; # 
-  fhir:performer ( [
-     fhir:l <http://hl7.dk/fhir/core/Organization/KliniskBiokemiHBY> ;
-     fhir:reference [ fhir:v "Organization/KliniskBiokemiHBY" ]
-  ] ) ; # 
-  fhir:result ( [
-     fhir:l <http://hl7.dk/fhir/core/Observation/ElseINR> ;
-     fhir:reference [ fhir:v "Observation/ElseINR" ]
-  ] [
-     fhir:l <http://hl7.dk/fhir/core/Observation/ElseKalium> ;
-     fhir:reference [ fhir:v "Observation/ElseKalium" ]
-  ] [
-     fhir:l <http://hl7.dk/fhir/core/Observation/ElseNatrium> ;
-     fhir:reference [ fhir:v "Observation/ElseNatrium" ]
-  ] ) . # 
+       fhir:Coding.system [ fhir:value "http://loinc.org" ] ;
+       fhir:Coding.code [ fhir:value "11502-2" ] ;
+       fhir:Coding.display [ fhir:value "Laboratory report" ]
+     ]
+  ] ;
+  fhir:DiagnosticReport.subject [
+     fhir:link <http://hl7.dk/fhir/core/Patient/else> ;
+     fhir:Reference.reference [ fhir:value "Patient/else" ]
+  ] ;
+  fhir:DiagnosticReport.effectiveDateTime [ fhir:value "2023-09-15T10:00:00.000Z"^^xsd:dateTime] ;
+  fhir:DiagnosticReport.performer [
+     fhir:index 0 ;
+     fhir:link <http://hl7.dk/fhir/core/Organization/KliniskBiokemiHBY> ;
+     fhir:Reference.reference [ fhir:value "Organization/KliniskBiokemiHBY" ]
+  ] ;
+  fhir:DiagnosticReport.result [
+     fhir:index 0 ;
+     fhir:link <http://hl7.dk/fhir/core/Observation/ElseINR> ;
+     fhir:Reference.reference [ fhir:value "Observation/ElseINR" ]
+  ], [
+     fhir:index 1 ;
+     fhir:link <http://hl7.dk/fhir/core/Observation/ElseKalium> ;
+     fhir:Reference.reference [ fhir:value "Observation/ElseKalium" ]
+  ], [
+     fhir:index 2 ;
+     fhir:link <http://hl7.dk/fhir/core/Observation/ElseNatrium> ;
+     fhir:Reference.reference [ fhir:value "Observation/ElseNatrium" ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<http://hl7.dk/fhir/core/DiagnosticReport/ElseLaboratoryReport.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
 
 # -------------------------------------------------------------------------------------
 

@@ -1,0 +1,18 @@
+{
+  "resourceType" : "ValueSet",
+  "id" : "e1c90317-2342-4c37-ad10-da55cd80f726-21",
+  "url" : "http://hl7.org/fhir/comparison/ValueSet/e1c90317-2342-4c37-ad10-da55cd80f726-21",
+  "name" : "IntersectionPatientContactRelationshipAndExtendedPatientContactRelationship",
+  "title" : "Intersection of Patient Contact Relationship  And DK Extended Patient Contact Relationship",
+  "status" : "active",
+  "date" : "2026-12-09T19:40:29+01:00",
+  "compose" : {
+    "include" : [{
+      "filter" : [{
+        "property" : "concept",
+        "op" : "is-not-a",
+        "value" : "O"
+      }]
+    }]
+  }
+}

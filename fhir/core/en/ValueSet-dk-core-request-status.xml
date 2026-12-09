@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<ValueSet xmlns="http://hl7.org/fhir">
+  <id value="dk-core-request-status"/>
+  <language value="en"/>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Generated Narrative: ValueSet dk-core-request-status</b></p><a name="dk-core-request-status"> </a><a name="hcdk-core-request-status"> </a><p>This ValueSet requires the Code system Supplement <a href="CodeSystem-request-status-dk-supplement.html">DK Request Status Supplement</a>.</p><ul><li>Include all codes defined in <a href="http://hl7.org/fhir/R4/codesystem-request-status.html"><code>http://hl7.org/fhir/request-status</code></a><span title="Version is explicitly stated to be 4.0.1"> version &#x1F4CD;4.0.1</span></li></ul></div>
+  </text>
+  <extension url="http://hl7.org/fhir/StructureDefinition/valueset-supplement">
+    <valueCanonical value="http://hl7.dk/fhir/core/CodeSystem/request-status-dk-supplement"/>
+  </extension>
+  <url value="http://hl7.dk/fhir/core/ValueSet/dk-core-request-status"/>
+  <version value="3.8.0"/>
+  <name value="DkCoreRequestStatus"/>
+  <title value="DK Core Request Status"/>
+  <status value="active"/>
+  <experimental value="false"/>
+  <date value="2026-12-09T19:50:48+01:00"/>
+  <publisher value="HL7 Denmark"/>
+  <contact>
+    <name value="HL7 Denmark"/>
+    <telecom>
+      <system value="url"/>
+      <value value="http://www.hl7.dk"/>
+    </telecom>
+    <telecom>
+      <system value="email"/>
+      <value value="dk-affiliate@hl7.dk"/>
+    </telecom>
+  </contact>
+  <description value="FHIR request-status value set with the Danish designation supplement applied."/>
+  <jurisdiction>
+    <coding>
+      <system value="urn:iso:std:iso:3166"/>
+      <code value="DK"/>
+      <display value="Denmark"/>
+    </coding>
+  </jurisdiction>
+  <compose>
+    <include>
+      <system value="http://hl7.org/fhir/request-status"/>
+      <version value="4.0.1"/>
+    </include>
+  </compose>
+</ValueSet>

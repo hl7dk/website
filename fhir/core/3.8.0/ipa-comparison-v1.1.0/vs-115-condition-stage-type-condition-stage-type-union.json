@@ -1,0 +1,30 @@
+{
+  "resourceType" : "ValueSet",
+  "id" : "e1c90317-2342-4c37-ad10-da55cd80f726-50",
+  "url" : "http://hl7.org/fhir/comparison/ValueSet/e1c90317-2342-4c37-ad10-da55cd80f726-50",
+  "name" : "UnionConditionStageTypeAndConditionStageType",
+  "title" : "Union of Condition Stage Type And Condition Stage Type",
+  "status" : "draft",
+  "date" : "2026-12-09T19:40:29+01:00",
+  "compose" : {
+    "include" : [{
+      "concept" : [{
+        "code" : "261023001",
+        "display" : "Pathological staging (qualifier value)"
+      }]
+    },
+    {
+      "concept" : [{
+        "code" : "260998006",
+        "display" : "Clinical staging (qualifier value)"
+      }]
+    },
+    {
+      "filter" : [{
+        "property" : "concept",
+        "op" : "is-a",
+        "value" : "254291000"
+      }]
+    }]
+  }
+}

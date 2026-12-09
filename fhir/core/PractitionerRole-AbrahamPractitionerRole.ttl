@@ -1,60 +1,83 @@
 @prefix fhir: <http://hl7.org/fhir/> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
-@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix sct: <http://snomed.info/id/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 # - resource -------------------------------------------------------------------
 
 <http://hl7.dk/fhir/core/PractitionerRole/AbrahamPractitionerRole> a fhir:PractitionerRole ;
   fhir:nodeRole fhir:treeRoot ;
-  fhir:id [ fhir:v "AbrahamPractitionerRole"] ; # 
-  fhir:meta [
-     fhir:profile ( [
-       fhir:v "http://hl7.dk/fhir/core/StructureDefinition/dk-core-practitioner-role"^^xsd:anyURI ;
-       fhir:l <http://hl7.dk/fhir/core/StructureDefinition/dk-core-practitioner-role>
-     ] )
-  ] ; # 
-  fhir:text [
-     fhir:status [ fhir:v "generated" ] ;
-     fhir:div [ fhir:v "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: PractitionerRole AbrahamPractitionerRole</b></p><a name=\"AbrahamPractitionerRole\"> </a><a name=\"hcAbrahamPractitionerRole\"> </a><div style=\"display: inline-block; background-color: #d9e0e7; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-dk-core-practitioner-role.html\">Danish Core PractitionerRole Profile</a></p></div><p><b>active</b>: true</p><p><b>practitioner</b>: <a href=\"Practitioner-AbrahamLaege.html\">Practitioner Abraham Murakami</a></p><p><b>organization</b>: <a href=\"Organization-CenterForDiabetes.html\">Organization: identifier = urn:oid:1.2.208.176.1.1#633271000016006,http://cvr.dk#DK Central Business Register (CVR)#64942212; type = Health center</a></p><p><b>code</b>: <span title=\"Codes:{http://terminology.hl7.org/CodeSystem/v2-0286 PP}\">Primary Care Provider</span></p><p><b>specialty</b>: <span title=\"Codes:{http://snomed.info/sct/554471000005108 408443003}\">408443003</span></p><blockquote><p><b>availableTime</b></p><p><b>daysOfWeek</b>: Monday, Tuesday, Wednesday</p><p><b>availableStartTime</b>: 09:00:00</p><p><b>availableEndTime</b>: 15:30:00</p></blockquote><blockquote><p><b>availableTime</b></p><p><b>daysOfWeek</b>: Thursday, Friday</p><p><b>availableStartTime</b>: 09:00:00</p><p><b>availableEndTime</b>: 12:00:00</p></blockquote></div>"^^rdf:XMLLiteral ]
-  ] ; # 
-  fhir:active [ fhir:v true] ; # 
-  fhir:practitioner [
-     fhir:l <http://hl7.dk/fhir/core/Practitioner/AbrahamLaege> ;
-     fhir:reference [ fhir:v "Practitioner/AbrahamLaege" ]
-  ] ; # 
-  fhir:organization [
-     fhir:l <http://hl7.dk/fhir/core/Organization/CenterForDiabetes> ;
-     fhir:reference [ fhir:v "Organization/CenterForDiabetes" ]
-  ] ; # 
-  fhir:code ( [
-     fhir:coding ( [
-       fhir:system [
-         fhir:v "http://terminology.hl7.org/CodeSystem/v2-0286"^^xsd:anyURI ;
-         fhir:l <http://terminology.hl7.org/CodeSystem/v2-0286>
-       ] ;
-       fhir:code [ fhir:v "PP" ]
-     ] )
-  ] ) ; # 
-  fhir:specialty ( [
-     fhir:coding ( [
-       fhir:system [
-         fhir:v "http://snomed.info/sct/554471000005108"^^xsd:anyURI ;
-         fhir:l <http://snomed.info/sct/554471000005108>
-       ] ;
-       fhir:code [ fhir:v "408443003" ]
-     ] )
-  ] ) ; # 
-  fhir:availableTime ( [
-     fhir:daysOfWeek ( [ fhir:v "mon" ] [ fhir:v "tue" ] [ fhir:v "wed" ] ) ;
-     fhir:availableStartTime [ fhir:v "09:00:00"^^xsd:time ] ;
-     fhir:availableEndTime [ fhir:v "15:30:00"^^xsd:time ]
-  ] [
-     fhir:daysOfWeek ( [ fhir:v "thu" ] [ fhir:v "fri" ] ) ;
-     fhir:availableStartTime [ fhir:v "09:00:00"^^xsd:time ] ;
-     fhir:availableEndTime [ fhir:v "12:00:00"^^xsd:time ]
-  ] ) . # 
+  fhir:Resource.id [ fhir:value "AbrahamPractitionerRole"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "http://hl7.dk/fhir/core/StructureDefinition/dk-core-practitioner-role" ;
+       fhir:index 0 ;
+       fhir:link <http://hl7.dk/fhir/core/StructureDefinition/dk-core-practitioner-role>
+     ]
+  ] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: PractitionerRole AbrahamPractitionerRole</b></p><a name=\"AbrahamPractitionerRole\"> </a><a name=\"hcAbrahamPractitionerRole\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-dk-core-practitioner-role.html\">Danish Core PractitionerRole Profile</a></p></div><p style=\"border: 1px #661aff solid; background-color: #e6e6ff; padding: 10px;\">Abraham Murakami: Primary Care Provider at Unnamed Organization (Health center) (urn:oid:1.2.208.176.1.1#633271000016006)</p><hr/><table class=\"grid\"><tr><td style=\"background-color: #f3f5da\" title=\"Record is active\">Active:</td><td colspan=\"3\">true</td></tr><tr><td style=\"background-color: #f3f5da\" title=\"The practitioner who is able to provide the services in this role\">Practitioner:</td><td colspan=\"3\"><a href=\"Practitioner-AbrahamLaege.html\">Abraham Murakami</a></td></tr><tr><td style=\"background-color: #f3f5da\" title=\"The organization where the practitioner performs the roles\">Organization:</td><td colspan=\"3\"><a href=\"Organization-CenterForDiabetes.html\">Unnamed Organization (Health center) (urn:oid:1.2.208.176.1.1#633271000016006)</a></td></tr><tr><td style=\"background-color: #f3f5da\" title=\"Roles which this practitioner is authorized to perform for the organization\">Role:</td><td colspan=\"3\"><span title=\"Codes:{http://terminology.hl7.org/CodeSystem/v2-0286 PP}\">Primary Care Provider</span></td></tr><tr><td style=\"background-color: #f3f5da\" title=\"The specialties of the practitioner in this role\">Specialty:</td><td colspan=\"3\"><span title=\"Codes:{http://snomed.info/sct 408443003}\">General medical practice</span></td></tr><tr><td style=\"background-color: #f3f5da\" title=\"When the practitioner is (and is not) available in this role\">Availability:</td><td colspan=\"3\"><ul><li>Monday, Tuesday, Wednesday: 09:00:00 - 15:30:00</li><li>Thursday, Friday: 09:00:00 - 12:00:00</li></ul></td></tr></table></div>"
+  ] ;
+  fhir:PractitionerRole.active [ fhir:value "true"^^xsd:boolean] ;
+  fhir:PractitionerRole.practitioner [
+     fhir:link <http://hl7.dk/fhir/core/Practitioner/AbrahamLaege> ;
+     fhir:Reference.reference [ fhir:value "Practitioner/AbrahamLaege" ]
+  ] ;
+  fhir:PractitionerRole.organization [
+     fhir:link <http://hl7.dk/fhir/core/Organization/CenterForDiabetes> ;
+     fhir:Reference.reference [ fhir:value "Organization/CenterForDiabetes" ]
+  ] ;
+  fhir:PractitionerRole.code [
+     fhir:index 0 ;
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "http://terminology.hl7.org/CodeSystem/v2-0286" ] ;
+       fhir:Coding.code [ fhir:value "PP" ]
+     ]
+  ] ;
+  fhir:PractitionerRole.specialty [
+     fhir:index 0 ;
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       a sct:408443003 ;
+       fhir:Coding.system [ fhir:value "http://snomed.info/sct" ] ;
+       fhir:Coding.version [ fhir:value "http://snomed.info/sct/554471000005108" ] ;
+       fhir:Coding.code [ fhir:value "408443003" ]
+     ]
+  ] ;
+  fhir:PractitionerRole.availableTime [
+     fhir:index 0 ;
+     fhir:PractitionerRole.availableTime.daysOfWeek [
+       fhir:value "mon" ;
+       fhir:index 0
+     ], [
+       fhir:value "tue" ;
+       fhir:index 1
+     ], [
+       fhir:value "wed" ;
+       fhir:index 2
+     ] ;
+     fhir:PractitionerRole.availableTime.availableStartTime [ fhir:value "09:00:00"^^xsd:time ] ;
+     fhir:PractitionerRole.availableTime.availableEndTime [ fhir:value "15:30:00"^^xsd:time ]
+  ], [
+     fhir:index 1 ;
+     fhir:PractitionerRole.availableTime.daysOfWeek [
+       fhir:value "thu" ;
+       fhir:index 0
+     ], [
+       fhir:value "fri" ;
+       fhir:index 1
+     ] ;
+     fhir:PractitionerRole.availableTime.availableStartTime [ fhir:value "09:00:00"^^xsd:time ] ;
+     fhir:PractitionerRole.availableTime.availableEndTime [ fhir:value "12:00:00"^^xsd:time ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<http://hl7.dk/fhir/core/PractitionerRole/AbrahamPractitionerRole.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
 
 # -------------------------------------------------------------------------------------
 

@@ -1,0 +1,26 @@
+{
+  "resourceType" : "ValueSet",
+  "id" : "e1c90317-2342-4c37-ad10-da55cd80f726-92",
+  "url" : "http://hl7.org/fhir/comparison/ValueSet/e1c90317-2342-4c37-ad10-da55cd80f726-92",
+  "name" : "UnionDocumentReferenceStatusAndDocumentReferenceStats",
+  "title" : "Union of DocumentReferenceStatus And MHD DocumentReference status codes",
+  "status" : "draft",
+  "date" : "2026-12-09T19:40:29+01:00",
+  "jurisdiction" : [{
+    "coding" : [{
+      "system" : "http://unstats.un.org/unsd/methods/m49/m49.htm",
+      "code" : "001",
+      "display" : "World"
+    }]
+  }],
+  "compose" : {
+    "include" : [{
+      "concept" : [{
+        "code" : "current"
+      },
+      {
+        "code" : "superseded"
+      }]
+    }]
+  }
+}

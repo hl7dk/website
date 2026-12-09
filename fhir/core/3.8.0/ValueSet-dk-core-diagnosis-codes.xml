@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<ValueSet xmlns="http://hl7.org/fhir">
+  <id value="dk-core-diagnosis-codes"/>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Generated Narrative: ValueSet dk-core-diagnosis-codes</b></p><a name="dk-core-diagnosis-codes"> </a><a name="hcdk-core-diagnosis-codes"> </a><p>This ValueSet requires the Code system Supplement <code>http://hl7.dk/fhir/core/CodeSystem/icd10-da</code>.</p><p>This value set includes codes based on the following rules:</p><ul><li>Include all codes defined in <a href="http://terminology.hl7.org/6.5.0/CodeSystem-icd10.html"><code>http://hl7.org/fhir/sid/icd-10</code></a><span title="Version is not explicitly stated. No matching Code System found"> version Not Stated (use latest from terminology server)</span></li><li>Include all codes defined in <a href="https://tx-nordics.fhir.org/fhir/r4"><code>http://hl7.dk/fhir/core/CodeSystem/icd10-danish-extensions</code></a><span title="Version is not explicitly stated. When building this specification, the most recent version 2026-03-16 has been used" class="xhtPieceDeEmphasized"> version ⏿2026-03-16</span></li></ul><p>This value set excludes codes based on the following rules:</p><ul><li>Exclude codes from<a href="http://terminology.hl7.org/6.5.0/CodeSystem-icd10.html"><code>http://hl7.org/fhir/sid/icd-10</code></a><span title="Version is not explicitly stated. No matching Code System found"> version Not Stated (use latest from terminology server)</span> where kind  = chapter</li><li>Exclude codes from<a href="http://terminology.hl7.org/6.5.0/CodeSystem-icd10.html"><code>http://hl7.org/fhir/sid/icd-10</code></a><span title="Version is not explicitly stated. No matching Code System found"> version Not Stated (use latest from terminology server)</span> where kind  = block</li></ul></div>
+  </text>
+  <extension url="http://hl7.org/fhir/StructureDefinition/valueset-supplement">
+    <valueCanonical value="http://hl7.dk/fhir/core/CodeSystem/icd10-da"/>
+  </extension>
+  <url value="http://hl7.dk/fhir/core/ValueSet/dk-core-diagnosis-codes"/>
+  <version value="3.8.0"/>
+  <name value="DkCoreDiagnosisCodes"/>
+  <title value="DK Core Diagnosis Codes"/>
+  <status value="active"/>
+  <experimental value="false"/>
+  <date value="2026-12-09T19:38:05+01:00"/>
+  <publisher value="HL7 Denmark"/>
+  <contact>
+    <name value="HL7 Denmark"/>
+    <telecom>
+      <system value="url"/>
+      <value value="http://www.hl7.dk"/>
+    </telecom>
+    <telecom>
+      <system value="email"/>
+      <value value="dk-affiliate@hl7.dk"/>
+    </telecom>
+  </contact>
+  <description value="Diagnosis codes usable in Denmark: international ICD-10 together with the Danish SKS-specific deviations and extensions to ICD-10 (codes that are not part of plain ICD-10). Excludes the non-codable ICD-10 grouping concepts (chapters and blocks)."/>
+  <jurisdiction>
+    <coding>
+      <system value="urn:iso:std:iso:3166"/>
+      <code value="DK"/>
+      <display value="Denmark"/>
+    </coding>
+  </jurisdiction>
+  <compose>
+    <include>
+      <system value="http://hl7.org/fhir/sid/icd-10"/>
+    </include>
+    <include>
+      <system value="http://hl7.dk/fhir/core/CodeSystem/icd10-danish-extensions"/>
+    </include>
+    <exclude>
+      <system value="http://hl7.org/fhir/sid/icd-10"/>
+      <filter>
+        <property value="kind"/>
+        <op value="="/>
+        <value value="chapter"/>
+      </filter>
+    </exclude>
+    <exclude>
+      <system value="http://hl7.org/fhir/sid/icd-10"/>
+      <filter>
+        <property value="kind"/>
+        <op value="="/>
+        <value value="block"/>
+      </filter>
+    </exclude>
+  </compose>
+</ValueSet>

@@ -1,0 +1,29 @@
+{
+  "resourceType" : "ValueSet",
+  "id" : "b816dd42-8cea-41f3-8227-84b38901f483-177",
+  "url" : "http://hl7.org/fhir/comparison/ValueSet/b816dd42-8cea-41f3-8227-84b38901f483-177",
+  "name" : "IntersectionLoincDiagnosticDocumentTypesAndLoincDiagnosticDocumentTypes",
+  "title" : "Intersection of DK Core LOINC Diagnostic Document Types And DK Core LOINC Diagnostic Document Types",
+  "status" : "active",
+  "date" : "2026-12-09T19:40:25+01:00",
+  "jurisdiction" : [{
+    "coding" : [{
+      "system" : "urn:iso:std:iso:3166",
+      "code" : "DK",
+      "display" : "Denmark"
+    }]
+  }],
+  "compose" : {
+    "include" : [{
+      "concept" : [{
+        "code" : "11502-2"
+      },
+      {
+        "code" : "53576-5"
+      },
+      {
+        "code" : "11506-3"
+      }]
+    }]
+  }
+}

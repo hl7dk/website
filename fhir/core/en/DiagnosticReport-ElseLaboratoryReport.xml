@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<DiagnosticReport xmlns="http://hl7.org/fhir">
+  <id value="ElseLaboratoryReport"/>
+  <meta>
+    <profile value="http://hl7.dk/fhir/core/StructureDefinition/dk-core-diagnostic-report"/>
+  </meta>
+  <language value="en"/>
+  <text>
+    <status value="generated"/>
+  </text>
+  <status value="final"/>
+  <category>
+    <coding>
+      <system value="http://snomed.info/sct"/>
+      <version value="http://snomed.info/sct/554471000005108"/>
+      <code value="394596001"/>
+      <display value="klinisk biokemi"/>
+    </coding>
+  </category>
+  <category>
+    <coding>
+      <system value="http://loinc.org"/>
+      <code value="18719-5"/>
+      <display value="Chemistry studies (set)"/>
+    </coding>
+  </category>
+  <code>
+    <coding>
+      <system value="http://loinc.org"/>
+      <code value="11502-2"/>
+      <display value="Laboratory report"/>
+    </coding>
+  </code>
+  <subject>
+    <reference value="Patient/else"/>
+  </subject>
+  <effectiveDateTime value="2023-09-15T10:00:00.000Z"/>
+  <performer>
+    <reference value="Organization/KliniskBiokemiHBY"/>
+  </performer>
+  <result>
+    <reference value="Observation/ElseINR"/>
+  </result>
+  <result>
+    <reference value="Observation/ElseKalium"/>
+  </result>
+  <result>
+    <reference value="Observation/ElseNatrium"/>
+  </result>
+</DiagnosticReport>

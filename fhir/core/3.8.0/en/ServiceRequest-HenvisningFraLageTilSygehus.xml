@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<ServiceRequest xmlns="http://hl7.org/fhir">
+  <id value="HenvisningFraLageTilSygehus"/>
+  <language value="en"/>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Generated Narrative: ServiceRequest HenvisningFraLageTilSygehus</b></p><a name="HenvisningFraLageTilSygehus"> </a><a name="hcHenvisningFraLageTilSygehus"> </a><p><b>status</b>: Active</p><p><b>intent</b>: Proposal</p><p><b>priority</b>: ASAP</p><p><b>subject</b>: <a href="Patient-john.html">Johnny Male, DoB: 1960-01-02 ( urn:oid:1.2.208.176.1.2#DkCentralPersonRegistryCpr#0201609995)</a></p><p><b>authoredOn</b>: 2021-05-01</p><p><b>requester</b>: <a href="Organization-LaegerneHasserisBymidte.html">Lægerne Hasseris Bymidte (GP (general practitioner) site) (urn:oid:1.2.208.176.1.1#61741000016007)</a></p><p><b>reasonCode</b>: <span title="Codes:">John henvises til onkologisk specialundersøgelse hurtigts muligt pga mistanke om modermærkekræft</span></p><p><b>reasonReference</b>: <a href="Condition-JohnMelanoma.html">Condition Malignant melanoma of skin</a></p></div>
+  </text>
+  <status value="active"/>
+  <intent value="proposal"/>
+  <priority value="asap"/>
+  <subject>
+    <reference value="Patient/john"/>
+  </subject>
+  <authoredOn value="2021-05-01"/>
+  <requester>
+    <reference value="Organization/LaegerneHasserisBymidte"/>
+  </requester>
+  <reasonCode>
+    <text value="John henvises til onkologisk specialundersøgelse hurtigts muligt pga mistanke om modermærkekræft"/>
+  </reasonCode>
+  <reasonReference>
+    <reference value="Condition/JohnMelanoma"/>
+  </reasonReference>
+</ServiceRequest>
